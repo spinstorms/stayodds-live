@@ -26,7 +26,7 @@
   <noscript><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" /></noscript>
   <script>if(window.self!==window.top||location.search.includes("embed=1"))document.documentElement.classList.add("is-embedded");</script>
   <style>.site-header{background:#071323!important;}html.is-embedded .site-header,html.is-embedded .site-footer,html.is-embedded .hub-back-link{display:none!important;}</style>
-  <link rel="stylesheet" href="/assets/styles.min.css?v=47" />
+  <link rel="stylesheet" href="/assets/styles.min.css?v=48" />
   <link rel="stylesheet" href="/assets/stayodds-hotel.css?v=7" />
   <script data-goatcounter="https://stayodds.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <script type="text/javascript">
@@ -865,7 +865,7 @@
 
     const shareCardState = {"hotel": {"id": "one-and-only-cape-town", "name": "One&Only Cape Town", "location": "V&A Waterfront, Cape Town", "country": "South Africa", "brand": "One&Only", "priceRange": "", "standout": "Excellent, attentive staff and concierge service • Prime V&A Waterfront location with Table Mountain views", "watchOut": "High prices / poor value for money • Room soundproofing / external noise and occasional hot-water delay", "keyFacts": {"poolHeating": "Heated pool confirmed", "beachOrReef": "Direct beachfront / coastal access", "renovationYear": null, "transferLogistics": "Airport transfers available (nearest code: CPT)"}, "thumbnail": "assets/card-photos/one-and-only-cape-town.webp", "cardPhoto": "assets/card-photos/one-and-only-cape-town.webp", "videoId": "", "coverageType": "Global Directory", "propertyStatus": null}, "odds": {"greatStayOdds": 92, "statusBadge": "Strong Agreement", "tierLabel": "Global Directory", "firstHand": false, "visited": false, "personalScoreLabel": null, "critic100": 89, "scoredEditorial": [{"sourceName": "Fat Voyage", "rawScore": "18/20", "normalized100": 90}, {"sourceName": "The Luxury Travel Expert", "rawScore": "8.8/10", "normalized100": 88}], "unverifiedEditorial": [], "editorialCount": 2, "youtubeCount": 3, "verifiedGuest": {"rating": 9.4, "scale": 10}, "officialAwards": [{"label": "Forbes Four-Star"}, {"label": "LaListe Top 1000 2026: 91.5/100"}], "opinionGap": {"title": "Critics & Awards vs. Real Guest Score", "headline": "Tight agreement (-5 pts) — 2 published critics and real guests agree.", "deltaLabel": "-5 pts"}}};
     document.getElementById("shareHotelCardBtn")?.addEventListener("click", async () => {
-      const mod = await import("/assets/stayodds-share-card.js?v=11");
+      const mod = await import("/assets/stayodds-share-card.js?v=12");
       mod.openSingleHotelShareModal(shareCardState.hotel, shareCardState.odds);
       if (typeof window.trackEvent === "function") {
         window.trackEvent("open_share_card", "single_hotel", shareCardState.hotel.name);

@@ -26,7 +26,7 @@
   <noscript><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" /></noscript>
   <script>if(window.self!==window.top||location.search.includes("embed=1"))document.documentElement.classList.add("is-embedded");</script>
   <style>.site-header{background:#071323!important;}html.is-embedded .site-header,html.is-embedded .site-footer,html.is-embedded .hub-back-link{display:none!important;}</style>
-  <link rel="stylesheet" href="/assets/styles.min.css?v=47" />
+  <link rel="stylesheet" href="/assets/styles.min.css?v=48" />
   <link rel="stylesheet" href="/assets/stayodds-hotel.css?v=7" />
   <script data-goatcounter="https://stayodds.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <script type="text/javascript">
@@ -865,7 +865,7 @@
 
     const shareCardState = {"hotel": {"id": "four-seasons-hotel-gresham-palace-budapest", "name": "Four Seasons Hotel Gresham Palace Budapest", "location": "Budapest", "country": "Hungary", "brand": "Four Seasons", "priceRange": "", "standout": "High service quality • Beautiful location", "watchOut": "Room service food quality • Noise from nightclub", "keyFacts": {"poolHeating": "Infinity pool on property", "beachOrReef": "", "renovationYear": null, "transferLogistics": "Airport transfers available (nearest code: BUD)"}, "thumbnail": "assets/thumbs/four-seasons-hotel-gresham-palace-budapest.webp", "cardPhoto": "", "videoId": "", "coverageType": "Global Directory", "propertyStatus": null}, "odds": {"greatStayOdds": 90, "statusBadge": "Opinions Differ", "tierLabel": "Global Directory", "firstHand": false, "visited": false, "personalScoreLabel": null, "critic100": 80, "scoredEditorial": [{"sourceName": "The Telegraph", "rawScore": "8/10", "normalized100": 80}], "unverifiedEditorial": [], "editorialCount": 1, "youtubeCount": 3, "verifiedGuest": {"rating": 9.6, "scale": 10}, "officialAwards": [{"label": "Forbes Five-Star"}, {"label": "2 MICHELIN Keys"}, {"label": "LaListe Top 1000 2026: 94/100"}], "opinionGap": {"title": "Critics & Awards vs. Real Guest Score", "headline": "Real guests rated this +16 pts higher than The Telegraph.", "deltaLabel": "-16 pts"}}};
     document.getElementById("shareHotelCardBtn")?.addEventListener("click", async () => {
-      const mod = await import("/assets/stayodds-share-card.js?v=11");
+      const mod = await import("/assets/stayodds-share-card.js?v=12");
       mod.openSingleHotelShareModal(shareCardState.hotel, shareCardState.odds);
       if (typeof window.trackEvent === "function") {
         window.trackEvent("open_share_card", "single_hotel", shareCardState.hotel.name);

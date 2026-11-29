@@ -26,7 +26,7 @@
   <noscript><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" /></noscript>
   <script>if(window.self!==window.top||location.search.includes("embed=1"))document.documentElement.classList.add("is-embedded");</script>
   <style>.site-header{background:#071323!important;}html.is-embedded .site-header,html.is-embedded .site-footer,html.is-embedded .hub-back-link{display:none!important;}</style>
-  <link rel="stylesheet" href="/assets/styles.min.css?v=47" />
+  <link rel="stylesheet" href="/assets/styles.min.css?v=48" />
   <link rel="stylesheet" href="/assets/stayodds-hotel.css?v=7" />
   <script data-goatcounter="https://stayodds.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <script type="text/javascript">
@@ -865,7 +865,7 @@
 
     const shareCardState = {"hotel": {"id": "ett-hem-stockholm", "name": "Ett Hem", "location": "Lärkstaden, Stockholm", "country": "Sweden", "brand": "Independent", "priceRange": "£700+/night", "standout": "Design-world icon styled by Ilse Crawford across three 1910 Arts & Crafts townhouses where guests are welcomed like friends into open kitchens, walled gardens, a sauna, and candlelit communal dining — a cult r/chubbytravel favorite", "watchOut": "Only 22 rooms in a residential neighborhood (~15–20 min walk to central waterfront) with a deliberate home-like informality rather than traditional 24-hour grand-hotel facilities", "keyFacts": {"poolHeating": "Full-service spa & wellness", "beachOrReef": "", "renovationYear": 2022, "transferLogistics": "Approx. 40 minutes from Stockholm Arlanda Airport (ARN)"}, "thumbnail": "assets/thumbs/ett-hem-stockholm.webp", "cardPhoto": "", "videoId": "", "coverageType": "Global Directory", "propertyStatus": null}, "odds": {"greatStayOdds": 94, "statusBadge": "Strong Agreement", "tierLabel": "Global Directory", "firstHand": false, "visited": false, "personalScoreLabel": null, "critic100": 90, "scoredEditorial": [{"sourceName": "The Telegraph", "rawScore": "9/10", "normalized100": 90}], "unverifiedEditorial": [], "editorialCount": 1, "youtubeCount": 3, "verifiedGuest": {"rating": 9.6, "scale": 10}, "officialAwards": [{"label": "LaListe Top 1000 2026: 90.5/100"}], "opinionGap": {"title": "Critics & Awards vs. Real Guest Score", "headline": "Real guests rated this +6 pts higher than The Telegraph.", "deltaLabel": "-6 pts"}}};
     document.getElementById("shareHotelCardBtn")?.addEventListener("click", async () => {
-      const mod = await import("/assets/stayodds-share-card.js?v=11");
+      const mod = await import("/assets/stayodds-share-card.js?v=12");
       mod.openSingleHotelShareModal(shareCardState.hotel, shareCardState.odds);
       if (typeof window.trackEvent === "function") {
         window.trackEvent("open_share_card", "single_hotel", shareCardState.hotel.name);

@@ -26,7 +26,7 @@
   <noscript><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" /></noscript>
   <script>if(window.self!==window.top||location.search.includes("embed=1"))document.documentElement.classList.add("is-embedded");</script>
   <style>.site-header{background:#071323!important;}html.is-embedded .site-header,html.is-embedded .site-footer,html.is-embedded .hub-back-link{display:none!important;}</style>
-  <link rel="stylesheet" href="/assets/styles.min.css?v=47" />
+  <link rel="stylesheet" href="/assets/styles.min.css?v=48" />
   <link rel="stylesheet" href="/assets/stayodds-hotel.css?v=7" />
   <script data-goatcounter="https://stayodds.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <script type="text/javascript">
@@ -865,7 +865,7 @@
 
     const shareCardState = {"hotel": {"id": "monasterio-belmond-cusco", "name": "Monasterio, A Belmond Hotel, Cusco", "location": "Cusco", "country": "Peru", "brand": "Belmond", "priceRange": "£450+/night", "standout": "Atmospheric 16th-century former monastery built atop Inca stone foundations two blocks from Plaza de Armas, featuring a gilded Baroque chapel, tranquil cloister courtyard, optional oxygen-enriched rooms, and operatic candlelit dining at El Tupay", "watchOut": "Cusco sits at 11,150 ft elevation (altitude adjustment needed — oxygen-enriched rooms cost extra; next-door all-suite sister Belmond Palacio Nazarenas includes oxygen and Cusco's only heated outdoor pool)", "keyFacts": {"poolHeating": "Full-service spa & wellness", "beachOrReef": "Historic Andean city sanctuary two blocks from Cusco's Plaza de Armas (no pool)", "renovationYear": null, "transferLogistics": "Approx. 20 minutes from Cusco Alejandro Velasco Astete Airport (CUZ)"}, "thumbnail": "assets/thumbs/monasterio-belmond-cusco.webp", "cardPhoto": "", "videoId": "", "coverageType": "Global Directory", "propertyStatus": null}, "odds": {"greatStayOdds": 94, "statusBadge": "Strong Agreement", "tierLabel": "Global Directory", "firstHand": false, "visited": false, "personalScoreLabel": null, "critic100": 90, "scoredEditorial": [{"sourceName": "The Telegraph", "rawScore": "9/10", "normalized100": 90}], "unverifiedEditorial": [], "editorialCount": 2, "youtubeCount": 2, "verifiedGuest": {"rating": 9.6, "scale": 10}, "officialAwards": [{"label": "Forbes Four-Star"}, {"label": "LaListe Top 1000 2026: 98/100"}], "opinionGap": {"title": "Critics & Awards vs. Real Guest Score", "headline": "Real guests rated this +6 pts higher than The Telegraph.", "deltaLabel": "-6 pts"}}};
     document.getElementById("shareHotelCardBtn")?.addEventListener("click", async () => {
-      const mod = await import("/assets/stayodds-share-card.js?v=11");
+      const mod = await import("/assets/stayodds-share-card.js?v=12");
       mod.openSingleHotelShareModal(shareCardState.hotel, shareCardState.odds);
       if (typeof window.trackEvent === "function") {
         window.trackEvent("open_share_card", "single_hotel", shareCardState.hotel.name);

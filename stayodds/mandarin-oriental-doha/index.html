@@ -26,7 +26,7 @@
   <noscript><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" /></noscript>
   <script>if(window.self!==window.top||location.search.includes("embed=1"))document.documentElement.classList.add("is-embedded");</script>
   <style>.site-header{background:#071323!important;}html.is-embedded .site-header,html.is-embedded .site-footer,html.is-embedded .hub-back-link{display:none!important;}</style>
-  <link rel="stylesheet" href="/assets/styles.min.css?v=47" />
+  <link rel="stylesheet" href="/assets/styles.min.css?v=48" />
   <link rel="stylesheet" href="/assets/stayodds-hotel.css?v=7" />
   <script data-goatcounter="https://stayodds.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <script type="text/javascript">
@@ -865,7 +865,7 @@
 
     const shareCardState = {"hotel": {"id": "mandarin-oriental-doha", "name": "Mandarin Oriental, Doha", "location": "Doha", "country": "Qatar", "brand": "Mandarin Oriental", "priceRange": "", "standout": "Exceptional service • Beautiful location", "watchOut": "Room insulation issues • Value for room size compared to price", "keyFacts": {"poolHeating": "Indoor & outdoor pools", "beachOrReef": "", "renovationYear": null, "transferLogistics": "Nearest airport code: DOH"}, "thumbnail": "assets/thumbs/mandarin-oriental-doha.webp", "cardPhoto": "", "videoId": "", "coverageType": "Global Directory", "propertyStatus": null}, "odds": {"greatStayOdds": 95, "statusBadge": "1 Data Source", "tierLabel": "Global Directory", "firstHand": false, "visited": false, "personalScoreLabel": null, "critic100": null, "scoredEditorial": [], "unverifiedEditorial": [], "editorialCount": 1, "youtubeCount": 3, "verifiedGuest": {"rating": 9.5, "scale": 10}, "officialAwards": [{"label": "1 MICHELIN Key"}, {"label": "Forbes Five-Star"}, {"label": "LaListe Top 1000 2026: 96.5/100"}], "opinionGap": {"title": "Critics & Awards vs. Real Guest Score", "headline": "Recognised with 1 MICHELIN Key • Forbes Five-Star • LaListe Top 1000 2026: 96.5/100 — compare with real guest reviews below.", "deltaLabel": "—"}}};
     document.getElementById("shareHotelCardBtn")?.addEventListener("click", async () => {
-      const mod = await import("/assets/stayodds-share-card.js?v=11");
+      const mod = await import("/assets/stayodds-share-card.js?v=12");
       mod.openSingleHotelShareModal(shareCardState.hotel, shareCardState.odds);
       if (typeof window.trackEvent === "function") {
         window.trackEvent("open_share_card", "single_hotel", shareCardState.hotel.name);

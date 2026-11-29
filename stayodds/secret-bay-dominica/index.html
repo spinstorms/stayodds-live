@@ -26,7 +26,7 @@
   <noscript><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" /></noscript>
   <script>if(window.self!==window.top||location.search.includes("embed=1"))document.documentElement.classList.add("is-embedded");</script>
   <style>.site-header{background:#071323!important;}html.is-embedded .site-header,html.is-embedded .site-footer,html.is-embedded .hub-back-link{display:none!important;}</style>
-  <link rel="stylesheet" href="/assets/styles.min.css?v=47" />
+  <link rel="stylesheet" href="/assets/styles.min.css?v=48" />
   <link rel="stylesheet" href="/assets/stayodds-hotel.css?v=7" />
   <script data-goatcounter="https://stayodds.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <script type="text/javascript">
@@ -865,7 +865,7 @@
 
     const shareCardState = {"hotel": {"id": "secret-bay-dominica", "name": "Secret Bay", "location": "Portsmouth, Dominica", "country": "Dominica", "brand": "Relais & Châteaux", "priceRange": "£1,050+/night", "standout": "Six-star Relais & Châteaux rainforest clifftop sanctuary of sustainable hardwood villas — every villa has a private plunge pool, dedicated villa host, no-menu farm-to-table chef dining at Zing Zing, and access to Dominica's boiling lakes, waterfalls & sperm whales", "watchOut": "Reaching Dominica involves regional island hops or limited direct flights + a scenic 60-min winding drive from DOM airport; secluded dark-sand cove beaches are secondary to rainforest/cliff drama", "keyFacts": {"poolHeating": "Private / plunge pools listed", "beachOrReef": "Two secluded clifftop coves (Tibay & Secret Beach) with kayaking & reef snorkeling", "renovationYear": 2023, "transferLogistics": "Approx. 60 minutes by car from Douglas-Charles Airport (DOM)"}, "thumbnail": "assets/thumbs/secret-bay-dominica.webp", "cardPhoto": "", "videoId": "", "coverageType": "Global Directory", "propertyStatus": null}, "odds": {"greatStayOdds": 91, "statusBadge": "Opinions Differ", "tierLabel": "Global Directory", "firstHand": false, "visited": false, "personalScoreLabel": null, "critic100": 80, "scoredEditorial": [{"sourceName": "The Telegraph", "rawScore": "8/10", "normalized100": 80}], "unverifiedEditorial": [], "editorialCount": 2, "youtubeCount": 3, "verifiedGuest": {"rating": 9.7, "scale": 10}, "officialAwards": [{"label": "2 MICHELIN Keys"}, {"label": "LaListe Top 1000 2026: 90/100"}], "opinionGap": {"title": "Critics & Awards vs. Real Guest Score", "headline": "Real guests rated this +17 pts higher than The Telegraph.", "deltaLabel": "-17 pts"}}};
     document.getElementById("shareHotelCardBtn")?.addEventListener("click", async () => {
-      const mod = await import("/assets/stayodds-share-card.js?v=11");
+      const mod = await import("/assets/stayodds-share-card.js?v=12");
       mod.openSingleHotelShareModal(shareCardState.hotel, shareCardState.odds);
       if (typeof window.trackEvent === "function") {
         window.trackEvent("open_share_card", "single_hotel", shareCardState.hotel.name);

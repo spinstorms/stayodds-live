@@ -26,7 +26,7 @@
   <noscript><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" /></noscript>
   <script>if(window.self!==window.top||location.search.includes("embed=1"))document.documentElement.classList.add("is-embedded");</script>
   <style>.site-header{background:#071323!important;}html.is-embedded .site-header,html.is-embedded .site-footer,html.is-embedded .hub-back-link{display:none!important;}</style>
-  <link rel="stylesheet" href="/assets/styles.min.css?v=47" />
+  <link rel="stylesheet" href="/assets/styles.min.css?v=48" />
   <link rel="stylesheet" href="/assets/stayodds-hotel.css?v=7" />
   <script data-goatcounter="https://stayodds.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <script type="text/javascript">
@@ -865,7 +865,7 @@
 
     const shareCardState = {"hotel": {"id": "rosewood-miramar-beach", "name": "Rosewood Miramar Beach", "location": "Montecito, California", "country": "United States", "brand": "Rosewood", "priceRange": "£1,200+/night", "standout": "Forbes Five-Star California coastal flagship directly on Miramar Beach featuring Beach House suites literally over the sand, Michelin-starred Caruso's dining, two pools (adults-only Manor & family Cabana), and effortless Montecito luxury", "watchOut": "Active coastal Amtrak train tracks cut right across the resort estate between the Manor lawn and beachfront buildings (brief daytime horn/rumble)", "keyFacts": {"poolHeating": "Outdoor pool (heating not listed)", "beachOrReef": "Direct powdery Miramar Beach Pacific frontage with calm cove water", "renovationYear": null, "transferLogistics": "Approx. 20 minutes from Santa Barbara Airport (SBA) or 90 minutes from LAX"}, "thumbnail": "assets/thumbs/rosewood-miramar-beach.webp", "cardPhoto": "", "videoId": "", "coverageType": "Global Directory", "propertyStatus": null}, "odds": {"greatStayOdds": 90, "statusBadge": "Mostly Aligned", "tierLabel": "Global Directory", "firstHand": false, "visited": false, "personalScoreLabel": null, "critic100": 83, "scoredEditorial": [{"sourceName": "The Telegraph", "rawScore": "8/10", "normalized100": 80}, {"sourceName": "Fat Voyage", "rawScore": "17/20", "normalized100": 85}], "unverifiedEditorial": [], "editorialCount": 3, "youtubeCount": 3, "verifiedGuest": {"rating": 9.3, "scale": 10}, "officialAwards": [{"label": "Forbes Five-Star"}, {"label": "2 MICHELIN Keys"}, {"label": "LaListe Top 1000 2026: 97.5/100"}], "opinionGap": {"title": "Critics & Awards vs. Real Guest Score", "headline": "Real guests rated this +10 pts higher than 2 published critics.", "deltaLabel": "-10 pts"}}};
     document.getElementById("shareHotelCardBtn")?.addEventListener("click", async () => {
-      const mod = await import("/assets/stayodds-share-card.js?v=11");
+      const mod = await import("/assets/stayodds-share-card.js?v=12");
       mod.openSingleHotelShareModal(shareCardState.hotel, shareCardState.odds);
       if (typeof window.trackEvent === "function") {
         window.trackEvent("open_share_card", "single_hotel", shareCardState.hotel.name);

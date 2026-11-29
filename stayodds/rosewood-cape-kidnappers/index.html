@@ -26,7 +26,7 @@
   <noscript><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" /></noscript>
   <script>if(window.self!==window.top||location.search.includes("embed=1"))document.documentElement.classList.add("is-embedded");</script>
   <style>.site-header{background:#071323!important;}html.is-embedded .site-header,html.is-embedded .site-footer,html.is-embedded .hub-back-link{display:none!important;}</style>
-  <link rel="stylesheet" href="/assets/styles.min.css?v=47" />
+  <link rel="stylesheet" href="/assets/styles.min.css?v=48" />
   <link rel="stylesheet" href="/assets/stayodds-hotel.css?v=7" />
   <script data-goatcounter="https://stayodds.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <script type="text/javascript">
@@ -865,7 +865,7 @@
 
     const shareCardState = {"hotel": {"id": "rosewood-cape-kidnappers", "name": "Rosewood Cape Kidnappers", "location": "Hawke's Bay", "country": "New Zealand", "brand": "Rosewood Hotels & Resorts", "priceRange": "£1,200+/night (Half-Board)", "standout": "Iconic 6,000-acre coastal sheep-and-cattle farm lodge perched atop dramatic Hawke's Bay cliffs — home to Tom Doak's world-ranked clifftop golf course, exclusive nocturnal Kiwi Discovery Walks, gannet colony, and top-tier Hawke's Bay wines", "watchOut": "Remote rural peninsula ~40 min from Napier (NPE) with rugged cliffs rather than a swimming beach; wind can be fierce on the exposed clifftop golf course", "keyFacts": {"poolHeating": "Infinity pool on property", "beachOrReef": "6,000-acre dramatic clifftop coastal farm overlooking Hawke's Bay (heated infinity pool)", "renovationYear": null, "transferLogistics": "Approx. 40 minutes from Napier / Hawke's Bay Airport (NPE)"}, "thumbnail": "assets/thumbs/rosewood-cape-kidnappers.webp", "cardPhoto": "", "videoId": "", "coverageType": "Global Directory", "propertyStatus": null}, "odds": {"greatStayOdds": 95, "statusBadge": "1 Data Source", "tierLabel": "Global Directory", "firstHand": false, "visited": false, "personalScoreLabel": null, "critic100": null, "scoredEditorial": [], "unverifiedEditorial": [], "editorialCount": 1, "youtubeCount": 1, "verifiedGuest": {"rating": 9.5, "scale": 10}, "officialAwards": [{"label": "LaListe Top 1000 2026: 94.5/100"}, {"label": "Forbes Four-Star"}, {"label": "2 MICHELIN Keys"}], "opinionGap": {"title": "Critics & Awards vs. Real Guest Score", "headline": "Recognised with LaListe Top 1000 2026: 94.5/100 • Forbes Four-Star • 2 MICHELIN Keys — compare with real guest reviews below.", "deltaLabel": "—"}}};
     document.getElementById("shareHotelCardBtn")?.addEventListener("click", async () => {
-      const mod = await import("/assets/stayodds-share-card.js?v=11");
+      const mod = await import("/assets/stayodds-share-card.js?v=12");
       mod.openSingleHotelShareModal(shareCardState.hotel, shareCardState.odds);
       if (typeof window.trackEvent === "function") {
         window.trackEvent("open_share_card", "single_hotel", shareCardState.hotel.name);

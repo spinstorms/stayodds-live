@@ -26,7 +26,7 @@
   <noscript><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" /></noscript>
   <script>if(window.self!==window.top||location.search.includes("embed=1"))document.documentElement.classList.add("is-embedded");</script>
   <style>.site-header{background:#071323!important;}html.is-embedded .site-header,html.is-embedded .site-footer,html.is-embedded .hub-back-link{display:none!important;}</style>
-  <link rel="stylesheet" href="/assets/styles.min.css?v=47" />
+  <link rel="stylesheet" href="/assets/styles.min.css?v=48" />
   <link rel="stylesheet" href="/assets/stayodds-hotel.css?v=7" />
   <script data-goatcounter="https://stayodds.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <script type="text/javascript">
@@ -860,7 +860,7 @@
 
     const shareCardState = {"hotel": {"id": "blackberry-farm-tennessee", "name": "Blackberry Farm", "location": "Walland, Tennessee", "country": "United States", "brand": "Relais & Châteaux", "priceRange": "£1,500+/night (Meals Included)", "standout": "Iconic 4,200-acre Great Smoky Mountains culinary estate routinely voted r/FATTravel's #1 US luxury resort — featuring James Beard-winning Foothills Cuisine at The Barn, a legendary wine cellar, fly fishing, and warm Southern hospitality with three daily meals included", "watchOut": "Books out many months ahead (especially autumn foliage); activities like private tastings and spa treatments add quickly on top of the high meal-inclusive room rate", "keyFacts": {"poolHeating": "Full-service spa & wellness", "beachOrReef": "", "renovationYear": null, "transferLogistics": "Approx. 30 minutes from Knoxville McGhee Tyson Airport (TYS)"}, "thumbnail": "assets/thumbs/blackberry-farm-tennessee.webp", "cardPhoto": "", "videoId": "", "coverageType": "Global Directory", "propertyStatus": null}, "odds": {"greatStayOdds": 94, "statusBadge": "1 Data Source", "tierLabel": "Global Directory", "firstHand": false, "visited": false, "personalScoreLabel": null, "critic100": null, "scoredEditorial": [], "unverifiedEditorial": [], "editorialCount": 0, "youtubeCount": 3, "verifiedGuest": {"rating": 9.4, "scale": 10}, "officialAwards": [{"label": "2 MICHELIN Keys"}, {"label": "LaListe Top 1000 2026: 94/100"}], "opinionGap": {"title": "Critics & Awards vs. Real Guest Score", "headline": "Recognised with 2 MICHELIN Keys • LaListe Top 1000 2026: 94/100 — compare with real guest reviews below.", "deltaLabel": "—"}}};
     document.getElementById("shareHotelCardBtn")?.addEventListener("click", async () => {
-      const mod = await import("/assets/stayodds-share-card.js?v=11");
+      const mod = await import("/assets/stayodds-share-card.js?v=12");
       mod.openSingleHotelShareModal(shareCardState.hotel, shareCardState.odds);
       if (typeof window.trackEvent === "function") {
         window.trackEvent("open_share_card", "single_hotel", shareCardState.hotel.name);
