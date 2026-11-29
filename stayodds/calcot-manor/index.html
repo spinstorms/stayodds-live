@@ -154,7 +154,7 @@
             
           </div>
           
-          
+          <p class="photo-credit" style="font-size:11.5px;color:var(--ink-muted,#76736c);margin:6px 2px 0;"><a href="https://commons.wikimedia.org/wiki/File:Calcotmanordown.jpg" target="_blank" rel="noopener" style="color:inherit;">Photo: Anlace at English Wikipedia, CC BY-SA 3.0 via Wikimedia Commons</a></p>
           <div class="detail-hero-badges">
             <span class="tag tag-slate">Global Directory</span>
             <span class="tag tag-slate" id="heroStatusBadge">Global Directory</span>
@@ -214,7 +214,7 @@
             <a href="https://getyourguide.tpx.lu/q0UlPSkz" target="_blank" rel="sponsored noopener noreferrer">GetYourGuide &nearr;</a>
             <a href="https://viator.tpx.lu/ByHwSqC5" target="_blank" rel="sponsored noopener noreferrer">Viator &nearr;</a>
           </div>
-          
+          <section class="so2-highlights" aria-label="Videos and awards"><span class="so2-hl-label">Watch &amp; awards</span><a class="so2-chip is-video" href="#more-reviews" data-open-tab="reviews">&#9654; 3 more video reviews</a></section>
         </div>
       </section>
       <div id="full-details" style="scroll-margin-top:84px"></div>
@@ -234,7 +234,7 @@
       <section class="so2-tabs" data-so2-tabs id="more-reviews">
         <div class="so2-tablist" role="tablist">
           <button type="button" role="tab" aria-selected="true" data-tab="comments">Guest comments</button>
-          <button type="button" role="tab" aria-selected="false" data-tab="reviews">Reviews, awards &amp; videos</button>
+          <button type="button" role="tab" aria-selected="false" data-tab="reviews">Reviews, awards &amp; videos <span class="so2-count">3</span></button>
           <button type="button" role="tab" aria-selected="false" data-tab="nearby">Compare nearby</button>
           <button type="button" role="tab" aria-selected="false" data-tab="score">How the score works</button>
         </div>
@@ -282,10 +282,10 @@
           <div class="detail-panel">
             <div class="detail-panel-head">
               <h3>Linked YouTube Video Reviews</h3>
-              <span class="tag">0 linked</span>
+              <span class="tag">3 linked</span>
             </div>
             <div class="channel-breakdown-list" style="margin-top:12px;">
-              <p class="detail-panel-sub">No video tours linked yet — we only feature full hotel walkthroughs we have personally checked.</p>
+              <article class="channel-row"><div class="channel-row-head"><div><span class="tag">Review</span><h4><a href="https://www.youtube.com/watch?v=YiwMaJ0QS2o" target="_blank" rel="noopener noreferrer">Where Jess Travels ↗</a></h4></div></div><p class="channel-takeaway">Video: &quot;Calcot Manor &amp; Spa, The Cotswolds - FULL HOTEL TOUR! | Spa, Restaurants, Rooms, Food &amp; Pool&quot;</p></article><article class="channel-row"><div class="channel-row-head"><div><span class="tag">Review</span><h4><a href="https://www.youtube.com/watch?v=Z4JZaYhrGUU" target="_blank" rel="noopener noreferrer">Isobel Celine ↗</a></h4></div></div><p class="channel-takeaway">Video: &quot;Girls Trip to the Cotswolds | Calcot Manor Spa, Tetbury &amp; Daylesford Organic | Slow Living Vlog&quot;</p></article><article class="channel-row"><div class="channel-row-head"><div><span class="tag">Review</span><h4><a href="https://www.youtube.com/watch?v=N2rt5U2h5SY" target="_blank" rel="noopener noreferrer">Cyd and Ry ↗</a></h4></div></div><p class="channel-takeaway">Video: &quot;Calcot &amp; Spa Walkthrough + Room Tour   ||   Cyd and Ry&quot;</p></article>
             </div>
           </div>
         </div>
@@ -646,7 +646,7 @@
       }
     });
 
-    const placeId = "";
+    const placeId = "ChIJ800hQbB0cUgRfpdsU6D3mUw";
     const firstHand = false;
     const ours100 = null;
     const personalLabel = null;
@@ -852,7 +852,7 @@
       showMapsFallback("");
     }
 
-    const shareCardState = {"hotel": {"id": "calcot-manor", "name": "Calcot Manor & Spa", "location": "Tetbury", "country": "United Kingdom", "brand": "Independent", "priceRange": "", "standout": "", "watchOut": "", "keyFacts": {"poolHeating": "", "beachOrReef": "", "renovationYear": null, "transferLogistics": ""}, "thumbnail": "assets/card-photos/calcot-manor.webp", "cardPhoto": "assets/card-photos/calcot-manor.webp", "videoId": "", "coverageType": "Global Directory", "propertyStatus": null}, "odds": {"greatStayOdds": null, "statusBadge": "Global Directory", "tierLabel": "Global Directory", "firstHand": false, "visited": false, "personalScoreLabel": null, "critic100": null, "scoredEditorial": [], "unverifiedEditorial": [], "editorialCount": 0, "youtubeCount": 0, "verifiedGuest": null, "officialAwards": [], "opinionGap": {"title": "Critics & Awards vs. Real Guest Score", "headline": "Live Google guest reviews check on this page..", "deltaLabel": "—"}}};
+    const shareCardState = {"hotel": {"id": "calcot-manor", "name": "Calcot Manor & Spa", "location": "Tetbury", "country": "United Kingdom", "brand": "Independent", "priceRange": "", "standout": "", "watchOut": "", "keyFacts": {"poolHeating": "", "beachOrReef": "", "renovationYear": null, "transferLogistics": ""}, "thumbnail": "assets/card-photos/calcot-manor.webp", "cardPhoto": "assets/card-photos/calcot-manor.webp", "videoId": "", "coverageType": "Global Directory", "propertyStatus": null}, "odds": {"greatStayOdds": null, "statusBadge": "Global Directory", "tierLabel": "Global Directory", "firstHand": false, "visited": false, "personalScoreLabel": null, "critic100": null, "scoredEditorial": [], "unverifiedEditorial": [], "editorialCount": 0, "youtubeCount": 3, "verifiedGuest": null, "officialAwards": [], "opinionGap": {"title": "Critics & Awards vs. Real Guest Score", "headline": "Live Google guest reviews check on this page..", "deltaLabel": "—"}}};
     document.getElementById("shareHotelCardBtn")?.addEventListener("click", async () => {
       const mod = await import("/assets/stayodds-share-card.js?v=12");
       mod.openSingleHotelShareModal(shareCardState.hotel, shareCardState.odds);
