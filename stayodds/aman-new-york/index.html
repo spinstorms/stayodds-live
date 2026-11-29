@@ -141,10 +141,10 @@
       <div class="detail-breadcrumb">
         <a id="crumbAllLink" href="/">&larr; All StayOdds Hotels</a>
         <span>/</span>
-        <a id="crumbRegionLink" href="/?region=Los%20Angeles%20%26%20Americas">Los Angeles &amp; Americas</a>
+        <a id="crumbRegionLink" href="/?region=Americas">Americas</a>
         <span>/</span>
         <strong>Aman New York</strong>
-        <a id="crumbAltViewLink" href="/hotels/?region=Los%20Angeles%20%26%20Americas" style="margin-left:auto;font-size:12.5px;font-weight:600;color:var(--accent);white-space:nowrap;"><svg class="so-ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="2.75"/></svg> Los Angeles &amp; Americas Map &rarr;</a>
+        <a id="crumbAltViewLink" href="/hotels/?region=Americas" style="margin-left:auto;font-size:12.5px;font-weight:600;color:var(--accent);white-space:nowrap;"><svg class="so-ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="2.75"/></svg> Americas Map &rarr;</a>
       </div>
 
       <section class="detail-hero">
@@ -307,11 +307,11 @@
         <div class="section-header" style="margin-bottom:18px;flex-wrap:wrap;gap:12px;">
           <div>
             <h2 class="section-title">Compare Nearby Luxury Stays</h2>
-            <p class="section-subtitle">Explore other personally curated properties in Los Angeles &amp; Americas.</p>
+            <p class="section-subtitle">Explore other personally curated properties in Americas.</p>
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
-            <a class="btn btn-outline" id="nearbyMapLink" href="/hotels/?region=Los%20Angeles%20%26%20Americas"><svg class="so-ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="2.75"/></svg> All Los Angeles &amp; Americas on Map &rarr;</a>
-            <a class="btn btn-outline" id="nearbyListLink" href="/?region=Los%20Angeles%20%26%20Americas">All Los Angeles &amp; Americas in StayOdds &rarr;</a>
+            <a class="btn btn-outline" id="nearbyMapLink" href="/hotels/?region=Americas"><svg class="so-ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="2.75"/></svg> All Americas on Map &rarr;</a>
+            <a class="btn btn-outline" id="nearbyListLink" href="/?region=Americas">All Americas in StayOdds &rarr;</a>
             <button type="button" class="so-request-btn" data-open-resort-request>+ Request a Resort</button>
           </div>
         </div>
@@ -474,7 +474,7 @@
     });
   </script>
   <script type="module">
-    const pageRegion = "Los Angeles & Americas";
+    const pageRegion = "Americas";
     const qsParams = new URLSearchParams(window.location.search);
     const isEmbed = qsParams.get("embed") === "1";
     const fromMap = qsParams.get("from") === "map" || (document.referrer || "").includes("/hotels");
