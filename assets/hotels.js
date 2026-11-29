@@ -1467,7 +1467,7 @@ async function boot() {
   window._renderMapMonthPills = renderMapMonthPills;
 
   try {
-    const IDX_CACHE_KEY = "stayodds_index_cache_vec38587b62";
+    const IDX_CACHE_KEY = "stayodds_index_cache_v2960b30027";
     const IDX_TTL_MS = 6 * 60 * 60 * 1000;
     let payload = null;
     try {
@@ -1480,7 +1480,7 @@ async function boot() {
       }
     } catch (_) {}
     if (!payload) {
-      const res = await fetch(`/data/stayodds-index.json?v=ec38587b62`);
+      const res = await fetch(`/data/stayodds-index.json?v=2960b30027`);
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       payload = await res.json();
       try {
