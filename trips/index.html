@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light only" />
+  <link rel="icon" type="image/svg+xml" href="/assets/stayodds-favicon.svg?v=4" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/stayodds-favicon-32.png?v=4" />
+  <link rel="shortcut icon" href="/favicon.ico?v=4" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/stayodds-apple-touch-icon.png?v=3" />
+  <meta name="google-adsense-account" content="ca-pub-4618281487216833" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4618281487216833" crossorigin="anonymous"></script>
+  <title>Trip Builder &amp; Route Map | StayOdds.</title>
+  <meta name="description" content="Plan multi-hotel luxury itineraries, plot stops on an interactive route map, log flights and transfers, and save straight to Calendar (.ics)." />
+  <link rel="canonical" href="https://stayodds.com/hotels/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="World Luxury Hotel Map (All 3967 Hotels) &amp; Scorecards | StayOdds" />
+  <meta property="og:description" content="Interactive world map of all 3967 StayOdds luxury hotels — color-coded for First-Hand stays, 2026 MICHELIN Key winners, and Global Directory icons." />
+  <meta property="og:image" content="https://stayodds.com/assets/banners/bora-bora.jpg" />
+  <meta property="og:url" content="https://stayodds.com/hotels/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "StayOdds World Luxury Hotel Map (All 3967 Hotels)",
+    "url": "https://stayodds.com/hotels/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "The Uncharted Itinerary",
+      "url": "https://uncharteditinerary.com/"
+    }
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://basemaps.cartocdn.com" crossorigin />
+  <link rel="preconnect" href="https://unpkg.com" crossorigin />
+  <link rel="preload" href="/data/stayodds-index.json?v=20261125a" as="fetch" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" /></noscript>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <script>if(window.self!==window.top||location.search.includes("embed=1"))document.documentElement.classList.add("is-embedded");</script>
+  <style>.site-header{background:#071323!important;}html.is-embedded .site-header,html.is-embedded .site-footer,html.is-embedded .hub-back-link{display:none!important;}</style>
+  <link rel="stylesheet" href="/assets/styles.min.css?v=48" />
+  <script data-goatcounter="https://stayodds.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  <script type="text/javascript">
+      (function(c,l,a,r,i,t,y){
+          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+          t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "zhmuw1amoy");
+  </script>
+  <script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
+    (function () {
+        var script = document.createElement("script");
+        script.async = 1;
+        script.setAttribute("data-cmp-ab","2");
+        script.src = 'https://emrld.ltd/NjA0NzQ3.js?t=604747';
+        document.head.appendChild(script);
+    })();
+  </script>
+  <style>
+    .scope-tabs-row{flex-wrap:wrap}
+    .award-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px;width:100%;margin-top:6px;padding-top:10px;border-top:1px solid rgba(255,255,255,.12)}
+    .award-row-label{font-size:12px;font-weight:700;letter-spacing:.04em;color:#CBD5E1;margin-right:4px}
+    .award-pill{border:1px solid rgba(255,255,255,.28)!important;background:rgba(255,255,255,.06)!important;color:#E2E8F0!important;padding:7px 14px!important}
+    .award-pill:hover{border-color:#FF8A5B!important;color:#fff!important}
+    .award-pill.active{background:#FF5D22!important;border-color:#FF5D22!important;color:#fff!important;box-shadow:0 4px 12px rgba(255,93,34,.3)!important}
+    .award-clear{border:0;background:none;color:#FF8A5B;font-weight:700;font-size:13px;cursor:pointer;padding:7px 8px;min-height:36px}
+    .award-match{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:13px;color:#CBD5E1;width:100%;margin-top:2px}
+    .award-match-btn{border:1px solid rgba(255,255,255,.3);background:transparent;color:#E2E8F0;border-radius:99px;padding:5px 12px;font-size:12.5px;font-weight:600;cursor:pointer;min-height:32px}
+    .award-match-btn.active{background:#fff;color:#0F172A;border-color:#fff}
+  </style>
+
+<style>
+.tb-wrap{max-width:1220px;margin:0 auto;padding:24px 18px 64px}
+.tb-head{margin-bottom:18px}
+.tb-head .tb-kicker{font-size:11.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#C2410C}
+.tb-head h1{font-size:clamp(26px,4vw,36px);font-weight:900;letter-spacing:-.03em;margin:4px 0 6px;color:#1B1A17}
+.tb-head p{color:#4A443C;margin:0;font-size:15px}
+.tb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.tb-trip-pill{display:inline-flex;align-items:center;gap:7px;padding:9px 15px;border-radius:999px;border:1px solid #F2D7C3;background:#FFEFE4;color:#1B1A17;font-weight:800;font-size:13.5px;cursor:pointer}
+.tb-trip-pill.on{background:#E8501A;border-color:#E8501A;color:#FFFFFF}
+.tb-cnt{background:#FFFFFF;color:#C2410C;padding:1px 7px;border-radius:999px;font-size:11.5px;font-weight:800}
+.tb-trip-pill.on .tb-cnt{background:rgba(255,255,255,.22);color:#FFFFFF}
+.tb-trip-new{padding:9px 15px;border-radius:999px;border:1.5px solid #E8501A;background:#FFFFFF;color:#E8501A;font-weight:800;font-size:13.5px;cursor:pointer}
+.tb-summary{background:#FFEFE4;border:1px solid #F2D7C3;border-radius:24px;padding:20px;margin-bottom:18px;display:grid;gap:12px}
+.tb-sum-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.tb-sum-top h2{margin:2px 0 0;font-size:24px;font-weight:900;color:#1B1A17;letter-spacing:-.02em}
+.tb-kicker{font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#C2410C}
+.tb-avg{text-align:right}
+.tb-avg strong{display:block;font-size:34px;line-height:1;font-weight:900;color:#E8501A;letter-spacing:-.04em}
+.tb-avg small{font-size:9.5px;font-weight:800;letter-spacing:.08em;color:#C2410C}
+.tb-meta-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tb-date-pill,.tb-stat-pill{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:999px;background:#FFFFFF;border:1px solid #F2D7C3;font-size:13px;font-weight:700;color:#1B1A17}
+.tb-date-pill input{border:0;background:transparent;font:inherit;font-weight:800;color:#1B1A17;cursor:pointer}
+.tb-months{display:flex;flex-wrap:wrap;gap:6px}
+.tb-m{padding:6px 12px;border-radius:999px;border:1px solid #F2D7C3;background:#FFFFFF;color:#1B1A17;font-size:12.5px;font-weight:800;cursor:pointer}
+.tb-m.on{background:#E8501A;border-color:#E8501A;color:#FFFFFF}
+.tb-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tb-btn-primary,.tb-btn-deep,.tb-btn-outline,.tb-btn-icon{padding:10px 16px;border-radius:14px;font-size:13.5px;font-weight:800;cursor:pointer;border:1px solid transparent}
+.tb-btn-primary{background:#E8501A;color:#FFFFFF}
+.tb-btn-deep{background:#C2410C;color:#FFFFFF}
+.tb-btn-outline{background:#FFFFFF;border-color:#F2D7C3;color:#1B1A17}
+.tb-btn-icon{background:#FFFFFF;border-color:#F2D7C3;color:#6B6257;padding:10px 12px}
+.tb-btn-primary:disabled,.tb-btn-deep:disabled,.tb-btn-outline:disabled{opacity:.45;cursor:not-allowed}
+.tb-toast{font-size:13px;font-weight:800;color:#C2410C}
+.tb-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:20px;align-items:start}
+@media (max-width:920px){.tb-grid{grid-template-columns:1fr}}
+.tb-left{display:grid;gap:14px;position:sticky;top:84px}
+@media (max-width:920px){.tb-left{position:static}}
+.tb-map-card{position:relative;border-radius:22px;overflow:hidden;border:1px solid #F2D7C3;background:#F3ECE2}
+.tb-map{width:100%;height:420px}
+@media (max-width:920px){.tb-map{height:280px}}
+.tb-map-strip{position:absolute;left:12px;right:12px;bottom:12px;z-index:450;background:rgba(255,239,228,.96);border:1px solid #F2D7C3;border-radius:14px;padding:9px 14px;text-align:center;font-size:13px;font-weight:800;color:#1B1A17}
+.tb-pin{width:32px;height:32px;border-radius:50%;background:#E8501A;color:#FFFFFF;border:2.5px solid #FFFFFF;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:13px;box-shadow:0 4px 12px rgba(27,26,23,.25)}
+.tb-budget{background:#FFEFE4;border:1px solid #F2D7C3;border-radius:20px;padding:16px;display:grid;gap:8px}
+.tb-b-row{display:flex;justify-content:space-between;font-size:13.5px;color:#4A443C}
+.tb-b-row strong{color:#1B1A17}
+.tb-b-tot{border-top:1px solid #F2D7C3;padding-top:8px;margin-top:2px;font-weight:900;color:#1B1A17}
+.tb-b-tot strong{color:#E8501A;font-size:18px}
+.tb-stop{background:#FFEFE4;border:1px solid #F2D7C3;border-radius:22px;padding:16px;display:grid;gap:12px}
+.tb-stop-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.tb-stop-badge{background:#E8501A;color:#FFFFFF;padding:3px 10px;border-radius:999px;font-size:10.5px;font-weight:900;letter-spacing:.08em}
+.tb-stop-dates{font-size:12.5px;font-weight:800;color:#C2410C}
+.tb-stop-main{display:flex;gap:14px;align-items:center}
+.tb-thumb{width:80px;height:68px;border-radius:13px;object-fit:cover;background:#FFFFFF;flex-shrink:0}
+.tb-stop-info{flex:1;min-width:0}
+.tb-stop-name{font-size:16.5px;font-weight:800;color:#1B1A17;text-decoration:none;display:block}
+.tb-stop-name:hover{color:#E8501A}
+.tb-stop-loc{font-size:13px;color:#4A443C;margin-top:2px}
+.tb-rate-wrap{font-size:12.5px;font-weight:700;color:#C2410C;margin-top:5px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.tb-rate-lbl{display:inline-flex;align-items:center;gap:2px;background:#FFFFFF;border:1px solid #F2D7C3;border-radius:999px;padding:2px 8px}
+.tb-rate-inp{width:64px;border:0;background:transparent;font:inherit;font-weight:800;color:#1B1A17;outline:none}
+.tb-stop-odds{text-align:right;min-width:64px}
+.tb-stop-odds strong{display:block;font-size:28px;line-height:1;font-weight:900;color:#E8501A;letter-spacing:-.04em}
+.tb-stop-odds small{font-size:9px;font-weight:800;letter-spacing:.08em;color:#C2410C}
+.tb-stop-foot{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #F2D7C3;padding-top:10px}
+.tb-stepper{display:inline-flex;align-items:center;gap:10px;background:#FFFFFF;border:1px solid #F2D7C3;border-radius:999px;padding:4px 8px;font-size:13px;font-weight:800}
+.tb-stepper button,.tb-move button{border:0;background:transparent;font-weight:900;cursor:pointer;padding:4px 8px;border-radius:8px;color:#1B1A17}
+.tb-move{display:flex;gap:6px}
+.tb-move button{background:#FFFFFF;border:1px solid #F2D7C3}
+.tb-move button:disabled{opacity:.35;cursor:not-allowed}
+.tb-conn{display:flex;flex-direction:column;align-items:center;padding:0 16px}
+.tb-conn-line{width:2px;height:12px;background:#F2D7C3}
+.tb-leg{width:100%;display:flex;align-items:center;gap:12px;padding:11px 14px;border-radius:16px;border:1px solid #F2D7C3;background:#FFFFFF;cursor:pointer;text-align:left}
+.tb-leg.has-leg{border-color:#E8501A}
+.tb-leg-ico{width:34px;height:34px;border-radius:50%;background:#FFEFE4;display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0}
+.tb-leg-body{flex:1;min-width:0}
+.tb-leg-body strong{display:block;font-size:13.5px;color:#1B1A17}
+.tb-leg-body strong.tb-leg-add{color:#C2410C}
+.tb-leg-body small{display:block;font-size:12px;color:#6B6257;margin-top:2px}
+.tb-leg-arr{font-size:18px;color:#6B6257}
+.tb-empty,.tb-empty-stops{background:#FFEFE4;border:1px solid #F2D7C3;border-radius:24px;padding:30px 22px;text-align:center}
+.tb-empty-ico{font-size:32px;margin-bottom:6px}
+.tb-empty h2{margin:0 0 8px;font-size:22px;font-weight:900;color:#1B1A17}
+.tb-empty p{color:#4A443C;max-width:480px;margin:0 auto 16px;font-size:14.5px;line-height:1.55}
+.tb-starter-kicker{font-size:11px;font-weight:800;letter-spacing:.12em;color:#C2410C;margin:20px 0 10px}
+.tb-starters{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:760px;margin:0 auto}
+@media (max-width:700px){.tb-starters{grid-template-columns:1fr}}
+.tb-starter{background:#FFFFFF;border:1px solid #F2D7C3;border-radius:16px;padding:14px;text-align:left;cursor:pointer;display:grid;gap:4px}
+.tb-starter:hover{border-color:#E8501A}
+.tb-starter strong{font-size:15px;color:#1B1A17}
+.tb-starter span{font-size:12.5px;color:#4A443C}
+.tb-starter em{font-style:normal;font-size:12.5px;font-weight:800;color:#E8501A;margin-top:4px}
+.tb-modal{position:fixed;inset:0;z-index:1000;background:rgba(20,18,16,.58);display:none;align-items:center;justify-content:center;padding:20px}
+.tb-modal-card{background:#FAF6F0;border:1px solid #F2D7C3;border-radius:24px;padding:20px;width:100%;max-width:540px;max-height:85vh;display:flex;flex-direction:column;gap:12px}
+.tb-modal-head{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.tb-modal-head h3{margin:0;font-size:20px;font-weight:900;color:#1B1A17}
+.tb-inp{width:100%;box-sizing:border-box;padding:11px 14px;border-radius:14px;border:1px solid #F2D7C3;background:#FFFFFF;font-size:14.5px;color:#1B1A17}
+.tb-pick-list{overflow-y:auto;display:grid;gap:8px;max-height:55vh}
+.tb-pick-row{display:flex;align-items:center;gap:10px;padding:10px;border-radius:16px;border:1px solid #F2D7C3;background:#FFFFFF;cursor:pointer;text-align:left}
+.tb-pick-row.on{background:#FFEFE4;border-color:#E8501A}
+.tb-pick-row img,.tb-pick-ph{width:54px;height:46px;border-radius:10px;object-fit:cover;background:#FFEFE4;flex-shrink:0}
+.tb-pick-info{flex:1;min-width:0}
+.tb-pick-info strong{display:block;font-size:14px;color:#1B1A17}
+.tb-pick-info small{display:block;font-size:12px;color:#4A443C}
+.tb-pick-btn{padding:6px 12px;border-radius:999px;background:#FFEFE4;color:#C2410C;font-size:12px;font-weight:800}
+.tb-pick-row.on .tb-pick-btn{background:#E8501A;color:#FFFFFF}
+</style>
+
+  <link rel="stylesheet" href="/assets/stayodds-light.css?v=11" />
+  <script src="/assets/stayodds-i18n.js?v=3" defer></script>
+  <!-- Google tag (gtag.js) — StayOdds.com -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NR74H0P96J"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-NR74H0P96J');
+  </script>
+</head>
+<body class="stayodds-warm-canvas">
+  <header class="site-header stayodds-site-header">
+    <div class="container header-inner">
+      <div class="brand stayodds-brand-group">
+        <a href="/" class="stayodds-brand-emblem-link" aria-label="StayOdds Home">
+          <img src="/assets/stayodds-logo.png?v=3" alt="StayOdds logo" width="36" height="36" class="stayodds-header-emblem" />
+        </a>
+        <span class="stayodds-brand-stack">
+          <a class="stayodds-wordmark-lg" href="/" rel="noopener">StayOdds<span class="stayodds-dot">.</span></a>
+          <a class="stayodds-brand-by" href="https://uncharteditinerary.com/" rel="noopener">by The Uncharted Itinerary &nearr;</a>
+        </span>
+      </div>
+
+      <nav class="nav-links stayodds-clean-nav" aria-label="Main site navigation">
+        <a href="/">
+          <svg class="so-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7.5"/><line x1="20.5" y1="20.5" x2="16.35" y2="16.35"/></svg>
+          Discover
+        </a>
+        <a href="/?mode=compare">
+          <svg class="so-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="7.5" height="16" rx="1.8"/><rect x="13.5" y="4" width="7.5" height="16" rx="1.8"/></svg>
+          Compare
+        </a>
+        <a href="/hotels/" >
+          <svg class="so-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="2.75"/></svg>
+          World Map
+        </a>
+        <a href="/brands/">
+          <svg class="so-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8.5" r="5.5"/><path d="M8.5 13.5L7 21l5-2.5L17 21l-1.5-7.5"/></svg>
+          Brands
+        </a>
+        <a href="/insights/">
+          <svg class="so-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+          Insights
+        </a>
+        <a href="https://uncharteditinerary.com/" class="nav-uncharted-pill">Uncharted Videos &nearr;</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-outline nav-deals-btn" href="https://uncharteditinerary.com/links/">Deals &amp; Codes</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+      <a href="/">Discover Hotels</a>
+      <a href="/?mode=compare">Compare VS &amp; Directory</a>
+      <a href="/hotels/" >Interactive World Map</a>
+      <a href="/brands/">Brand Leaderboard</a>
+      <a href="/lists/">Award Lists</a>
+      <a href="/insights/">Guest Insights</a>
+      <a href="https://uncharteditinerary.com/links/">Travel Deals &amp; Codes</a>
+      <a href="https://uncharteditinerary.com/">Uncharted Videos &nearr;</a>
+      <a href="https://uncharteditinerary.com/about/">About</a>
+      <a href="https://uncharteditinerary.com/faq/">FAQ</a>
+      <a href="https://uncharteditinerary.com/contact/">Contact</a>
+    </nav>
+    <script>(function(){var b=document.getElementById("mobileMenuBtn"),n=document.getElementById("mobileNav");if(!b||!n||b.dataset.menuBound)return;b.dataset.menuBound="1";b.addEventListener("click",function(){var o=n.classList.toggle("open");b.setAttribute("aria-expanded",String(o));});})();</script>
+  </header>
+  <main class="tb-wrap">
+    <div class="tb-head">
+      <div class="tb-kicker">Trip Builder</div>
+      <h1>Plan &amp; Map Your Luxury Trip</h1>
+      <p>Pick hotels, plot them on the route map, add flights or transfers between stops, then save directly to Calendar (.ics) or export your itinerary.</p>
+    </div>
+    <div id="tbApp">
+      <div class="tb-empty"><p>Loading StayOdds Trip Builder…</p></div>
+    </div>
+  </main>
+
+  <div id="tbPickerModal" class="tb-modal" role="dialog" aria-modal="true" aria-label="Pick hotels">
+    <div class="tb-modal-card">
+      <div class="tb-modal-head">
+        <h3>Pick Hotels</h3>
+        <button type="button" id="tbPickerClose" class="tb-btn-primary">Done</button>
+      </div>
+      <input type="search" id="tbPickerSearch" class="tb-inp" placeholder="Search 3,967 luxury hotels, cities, brands…" />
+      <div id="tbPickerList" class="tb-pick-list"></div>
+    </div>
+  </div>
+
+  <div id="tbLegModal" class="tb-modal" role="dialog" aria-modal="true" aria-label="Transport details">
+    <div class="tb-modal-card">
+      <div class="tb-modal-head">
+        <div>
+          <div class="tb-kicker">TRANSPORT BETWEEN STOPS</div>
+          <h3 id="tbLegRoute">Transfer</h3>
+        </div>
+        <button type="button" id="tbLegClose" class="tb-btn-icon">✕</button>
+      </div>
+      <div id="tbLegModes" class="tb-months"></div>
+      <input type="text" id="tbLegCarrier" class="tb-inp" placeholder="Flight / Carrier (e.g. Bangkok Airways PG125)" />
+      <div style="display:flex;gap:10px">
+        <input type="text" id="tbLegDuration" class="tb-inp" placeholder="Duration (e.g. 1h 05m)" />
+        <input type="number" id="tbLegCost" class="tb-inp" style="max-width:140px" placeholder="Cost ($)" />
+      </div>
+      <input type="text" id="tbLegNotes" class="tb-inp" placeholder="Notes (e.g. Private airport transfer included)" />
+      <div style="display:flex;gap:8px">
+        <button type="button" id="tbLegSave" class="tb-btn-primary" style="flex:1">Save Transport</button>
+        <button type="button" id="tbLegClear" class="tb-btn-outline">Clear</button>
+      </div>
+    </div>
+  </div>
+<footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">The Uncharted Itinerary</div>
+          <p class="footer-muted">Honest, first-hand reviews of luxury resorts, boutique villas, flights, and travel gear around the world.</p>
+        </div>
+        <div class="footer-links">
+          <a href="https://uncharteditinerary.com/">uncharteditinerary.com</a>
+          <a href="https://uncharteditinerary.com/">Latest Videos</a>
+          <a href="./">Hotel Map &amp; Scores</a>
+          <a href="/">Discover</a>
+          <a href="/brands/">Brand Leaderboard</a>
+          <a href="/lists/">Award Lists</a>
+      <a href="/insights/">Guest Insights</a>
+          <a href="https://uncharteditinerary.com/cameras/">Camera Reviews</a>
+          <a href="https://uncharteditinerary.com/links/">Deals &amp; Gear</a>
+          <a href="https://uncharteditinerary.com/about/">About</a>
+          <a href="https://uncharteditinerary.com/faq/">FAQ</a>
+          <a href="https://uncharteditinerary.com/contact/">Contact</a>
+          <a href="https://uncharteditinerary.com/privacy/">Privacy Policy</a>
+          <button type="button" class="so-request-footer-link" data-open-resort-request>+ Request a Resort</button>
+          <a href="mailto:hello@uncharteditinerary.com">hello@uncharteditinerary.com</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="yearNow"></span> The Uncharted Itinerary</span>
+        <span>Disclosure: Booking &amp; gear links may earn an affiliate commission at no extra cost to you (<a href="https://uncharteditinerary.com/privacy/" style="color:inherit;text-decoration:underline;">Privacy &amp; Ad Disclosure</a>).</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="/assets/stayodds-feedback.js?v=4" defer></script>
+  <script src="/assets/stayodds-video.js?v=2" defer></script>
+  
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="/assets/stayodds-trips.js?v=1" defer></script>
+  <script src="/assets/stayodds-bands.js?v=1" defer></script>
+  <script src="/assets/stayodds-trip-nav.js?v=1" defer></script>
+</body>
+</html>
