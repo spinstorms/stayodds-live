@@ -181,7 +181,7 @@
 .tb-select-pill{display:inline-flex;align-items:center;gap:5px;padding:6px 11px;border-radius:999px;background:#FAF5EE;border:1px solid #DFCFC0;font-size:13px;font-weight:800;color:#141210}.tb-select-pill select{border:0;background:transparent;font:inherit;font-weight:800;color:#141210;cursor:pointer;outline:none}.tb-summary,.tb-stop,.tb-budget,.tb-empty,.tb-empty-stops{background:#FFFFFF!important;border-color:#DFCFC0!important;box-shadow:0 8px 22px rgba(27,26,23,.05)}.tb-live-pill{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;background:#DCFCE7;border:1px solid #86EFAC;color:#166534;font-size:12px;font-weight:800}.tb-live-pill.is-loading{background:#FFF4EC;border-color:#F2D7C3;color:#9A3412}.tb-btn-live{padding:10px 15px;border-radius:14px;font-size:13px;font-weight:800;cursor:pointer;border:1.5px solid #16A34A;background:#ECFDF5;color:#166534}.tb-btn-live:disabled{opacity:.55;cursor:wait}
 </style>
 
-  <link rel="stylesheet" href="/assets/stayodds-light.css?v=18" />
+  <link rel="stylesheet" href="/assets/stayodds-light.css?v=19" />
   <script src="/assets/stayodds-i18n.js?v=3" defer></script>
   <!-- Google tag (gtag.js) — StayOdds.com -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-NR74H0P96J"></script>
@@ -246,9 +246,9 @@
       <a href="/insights/">Guest Insights</a>
       <a href="https://uncharteditinerary.com/links/">Travel Deals &amp; Codes</a>
       <a href="https://uncharteditinerary.com/">Uncharted Videos &nearr;</a>
-      <a href="https://uncharteditinerary.com/about/">About</a>
+      <a href="/about/">About</a>
       <a href="https://uncharteditinerary.com/faq/">FAQ</a>
-      <a href="https://uncharteditinerary.com/contact/">Contact</a>
+      <a href="/contact/">Contact</a>
     </nav>
     <script>(function(){var b=document.getElementById("mobileMenuBtn"),n=document.getElementById("mobileNav");if(!b||!n||b.dataset.menuBound)return;b.dataset.menuBound="1";b.addEventListener("click",function(){var o=n.classList.toggle("open");b.setAttribute("aria-expanded",String(o));});})();</script>
   </header>
@@ -261,6 +261,21 @@
     <div id="tbApp">
       <div class="tb-empty"><p>Loading StayOdds Trip Builder…</p></div>
     </div>
+
+    <section class="tb-summary" aria-label="About the StayOdds Trip Planner" style="margin-top:28px;">
+      <div class="tb-kicker">How Trip Planning Works on StayOdds</div>
+      <h2 style="margin:0;font-size:20px;font-weight:800;color:#1B1A17;">Map Multi-Hotel Luxury Itineraries With Real StayOdds Scores</h2>
+      <p style="margin:0;font-size:14.5px;line-height:1.68;color:#4A443C;">Luxury trips rarely stop at a single hotel &mdash; whether you are pairing Bangkok with Koh Samui, Tokyo with Kyoto and Okinawa, or splitting a Maldives escape across two atolls. The StayOdds Trip Planner lets you combine any of our 3,967 luxury properties onto one satellite route map, track your average trip StayOdds percentage, estimate nightly room and transfer budgets, and export your confirmed stops straight to Apple or Google Calendar (.ics).</p>
+      <p style="margin:0;font-size:14.5px;line-height:1.68;color:#4A443C;">Every hotel added to your itinerary carries its verified guest consensus, official award status, and (where we have personally stayed) our six-category scorecard covering Value, Room, Facilities, Resort Feel, Food, and Service &amp; Communication. Start from a popular regional guide or review our <a href="/methodology/" style="color:#C2410C;font-weight:700;">scoring methodology</a>:</p>
+      <div class="tb-meta-row" style="margin-top:4px;">
+        <a class="tb-stat-pill" href="/destinations/thailand/" style="text-decoration:none;">Thailand Luxury Hotels &rarr;</a>
+        <a class="tb-stat-pill" href="/destinations/maldives/" style="text-decoration:none;">Maldives Resorts &rarr;</a>
+        <a class="tb-stat-pill" href="/destinations/japan/" style="text-decoration:none;">Japan Hotels &amp; Ryokans &rarr;</a>
+        <a class="tb-stat-pill" href="/destinations/italy/" style="text-decoration:none;">Italy Luxury Stays &rarr;</a>
+        <a class="tb-stat-pill" href="/destinations/bali-indonesia/" style="text-decoration:none;">Bali &amp; Indonesia &rarr;</a>
+        <a class="tb-stat-pill" href="/hotels/" style="text-decoration:none;">Full World Map &rarr;</a>
+      </div>
+    </section>
   </main>
 
   <div id="tbPickerModal" class="tb-modal" role="dialog" aria-modal="true" aria-label="Pick hotels">
@@ -313,17 +328,17 @@
       <a href="/insights/">Guest Insights</a>
           <a href="https://uncharteditinerary.com/cameras/">Camera Reviews</a>
           <a href="https://uncharteditinerary.com/links/">Deals &amp; Gear</a>
-          <a href="https://uncharteditinerary.com/about/">About</a>
+          <a href="/about/">About</a>
           <a href="https://uncharteditinerary.com/faq/">FAQ</a>
-          <a href="https://uncharteditinerary.com/contact/">Contact</a>
-          <a href="https://uncharteditinerary.com/privacy/">Privacy Policy</a>
+          <a href="/contact/">Contact</a>
+          <a href="/privacy/">Privacy Policy</a>
           <button type="button" class="so-request-footer-link" data-open-resort-request>+ Request a Resort</button>
           <a href="mailto:hello@uncharteditinerary.com">hello@uncharteditinerary.com</a>
         </div>
       </div>
       <div class="footer-bottom">
         <span>&copy; <span id="yearNow"></span> The Uncharted Itinerary</span>
-        <span>Disclosure: Booking &amp; gear links may earn an affiliate commission at no extra cost to you (<a href="https://uncharteditinerary.com/privacy/" style="color:inherit;text-decoration:underline;">Privacy &amp; Ad Disclosure</a>).</span>
+        <span>Disclosure: Booking &amp; gear links may earn an affiliate commission at no extra cost to you (<a href="/privacy/" style="color:inherit;text-decoration:underline;">Privacy &amp; Ad Disclosure</a>).</span>
       </div>
     </div>
   </footer>
