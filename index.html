@@ -60,6 +60,25 @@
         document.head.appendChild(script);
     })();
   </script>
+  <script>
+    (function () {
+      var M = "809581", T = "604747", P = [
+        [/(^|\.)booking\.com$/, "2076", "84"], [/(^|\.)agoda\.com$/, "2854", "104"],
+        [/(^|\.)hotels\.com$/, "9123", "637"], [/(^|\.)expedia\.[a-z.]+$/, "8645", "594"],
+        [/(^|\.)trip\.com$/, "8980", "121"], [/(^|\.)klook\.com$/, "4110", "137"],
+        [/(^|\.)getyourguide\.[a-z.]+$/, "3965", "108"], [/(^|\.)airalo\.com$/, "8310", "541"],
+        [/(^|\.)kiwitaxi\.[a-z.]+$/, "647", "1"]];
+      document.addEventListener("click", function (e) {
+        var a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
+        if (!a || !/^https?:/i.test(a.href)) return;
+        var h = a.hostname.toLowerCase();
+        for (var i = 0; i < P.length; i++) if (P[i][0].test(h)) {
+          a.href = "https://tp.media/r?marker=" + M + "&trs=" + T + "&p=" + P[i][1] + "&campaign_id=" + P[i][2] + "&u=" + encodeURIComponent(a.href);
+          return;
+        }
+      }, true);
+    })();
+  </script>
   <!-- Compare is the "choosing" zone: warm sand, matching the StayOdds app -->
   <style>body.so-compare-zone{background:#F7F0E3}</style>
   <link rel="stylesheet" href="/assets/stayodds-light.css?v=25" />
