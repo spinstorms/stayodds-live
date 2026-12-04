@@ -195,7 +195,7 @@
           
 
           
-          <div class="so2-score"><div class="so2-ring"><div><b>87%</b><span>StayOdds</span></div></div><div class="so2-verdict"><strong>A very good stay.</strong><span>Built from 1 source. No published critic score yet.</span></div></div>
+          <div class="so2-score"><div class="so2-ring"><div><b>87%</b><span>StayOdds</span></div></div><div class="so2-verdict"><strong>A very good stay.</strong><span>Built from guest scores combined. No published critic score yet.</span></div></div>
           <div class="so2-share-pills" aria-label="Quick hotel facts — tap any pill for full breakdown"><a class="so2-spill is-ours" href="#full-details" title="See our filmed stay scorecard"><b>13/15</b><span>Our stay</span></a><a class="so2-spill" href="#before-book" title="See best months &amp; room tips"><b>&#9728; May–Oct</b><span>Best weather</span></a><a class="so2-spill" href="#so2-dates" title="Check live rates for your dates"><b>£200–£300/night</b><span>Live dates</span></a><a class="so2-spill is-video" href="#more-reviews" data-open-tab="reviews" title="Watch video reviews"><b>&#9654; 1 video review</b></a></div>
           
           <div class="so2-actions">
@@ -783,15 +783,15 @@
             } else if (critic100 != null) {
               wFH = 0; wCr = 35; wGu = 65;
               odds = mkt;
-              formula = "Based on 2 sources: Published Critics (35%) + Google Reviews (65%)";
+              formula = "Critics & awards (35%) + guest scores combined (65%)";
             } else {
               wFH = 0; wCr = 0; wGu = 100;
               odds = mkt;
-              formula = "Based on 1 source (Google Reviews)";
+              formula = "Guest scores combined (Google Reviews)";
             }
 
             const active = [firstHand ? ours100 : null, critic100, g100].filter((v) => v != null);
-            let badgeText = active.length === 1 ? "1 Data Source" : "Mostly Aligned";
+            let badgeText = active.length === 1 ? "Guest scores combined" : "Mostly Aligned";
             let badgeClass = "tag-teal";
             if (active.length >= 2) {
               const spread = firstHand && ours100 != null ? Math.abs(ours100 - mkt) : Math.max(...active) - Math.min(...active);

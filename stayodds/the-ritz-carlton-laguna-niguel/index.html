@@ -176,14 +176,14 @@
           
           <div class="detail-hero-badges">
             <span class="tag tag-slate">Global Directory</span>
-            <span class="tag tag-teal" id="heroStatusBadge">1 Data Source</span>
+            <span class="tag tag-teal" id="heroStatusBadge">Guest scores combined</span>
             
           </div>
         </div>
         <div class="detail-hero-body">
           <div class="so2-hero-eyebrow">
             <span class="so2-hero-eyebrow-lbl">StayOdds Score</span>
-            <span class="so2-hero-status">1 Data Source</span>
+            <span class="so2-hero-status">Guest scores combined</span>
           </div>
           <img class="so2-brand-logo" src="/assets/brand-logos/ritz-carlton.png" alt="The Ritz-Carlton" title="The Ritz-Carlton" />
           <h1 class="detail-title">The Ritz-Carlton, Laguna Niguel</h1>
@@ -277,7 +277,7 @@
               <h3>StayOdds Weighting</h3>
               <span class="tag">StayOdds • 4,068 reviews</span>
             </div>
-            <p class="detail-panel-sub" id="weightFormulaSub">Based on 1 source (Guest Reviews)</p>
+            <p class="detail-panel-sub" id="weightFormulaSub">Guest scores combined</p>
             <div class="formula-grid" style="margin-top:14px; grid-template-columns: repeat(3, 1fr);">
               <div class="formula-step"><span class="formula-weight" id="weightFirstHandPct">0%</span><strong>—</strong><small>Uncharted Stay</small></div>
               <div class="formula-step"><span class="formula-weight" id="weightCriticsPct">0%</span><strong>—</strong><small>Published Critics</small></div>
@@ -348,7 +348,7 @@
             <div class="related-card-body">
               <div class="meta-line">
                 <span class="tag tag-slate">98% StayOdds</span>
-                <span>1 Data Source</span>
+                <span>Guest scores combined</span>
               </div>
               <h4>Villa Mara Carmel</h4>
               <p>Carmel / Monterey, United States</p>
@@ -363,7 +363,7 @@
             <div class="related-card-body">
               <div class="meta-line">
                 <span class="tag tag-slate">97% StayOdds</span>
-                <span>1 Data Source</span>
+                <span>Guest scores combined</span>
               </div>
               <h4>Hotel Emma</h4>
               <p>San Antonio, United States</p>
@@ -378,7 +378,7 @@
             <div class="related-card-body">
               <div class="meta-line">
                 <span class="tag tag-slate">97% StayOdds</span>
-                <span>1 Data Source</span>
+                <span>Guest scores combined</span>
               </div>
               <h4>Orli La Jolla</h4>
               <p>San Diego, United States</p>
@@ -796,15 +796,15 @@
             } else if (critic100 != null) {
               wFH = 0; wCr = 35; wGu = 65;
               odds = mkt;
-              formula = "Based on 2 sources: Published Critics (35%) + Google Reviews (65%)";
+              formula = "Critics & awards (35%) + guest scores combined (65%)";
             } else {
               wFH = 0; wCr = 0; wGu = 100;
               odds = mkt;
-              formula = "Based on 1 source (Google Reviews)";
+              formula = "Guest scores combined (Google Reviews)";
             }
 
             const active = [firstHand ? ours100 : null, critic100, g100].filter((v) => v != null);
-            let badgeText = active.length === 1 ? "1 Data Source" : "Mostly Aligned";
+            let badgeText = active.length === 1 ? "Guest scores combined" : "Mostly Aligned";
             let badgeClass = "tag-teal";
             if (active.length >= 2) {
               const spread = firstHand && ours100 != null ? Math.abs(ours100 - mkt) : Math.max(...active) - Math.min(...active);
@@ -891,7 +891,7 @@
       showMapsFallback("");
     }
 
-    const shareCardState = {"hotel": {"id": "the-ritz-carlton-laguna-niguel", "name": "The Ritz-Carlton, Laguna Niguel", "location": "Dana Point", "country": "United States", "brand": "The Ritz-Carlton", "priceRange": "", "standout": "Excellent location and surroundings • Good facilities/amenities", "watchOut": "Price perceived as expensive • Overcooked eggs / minor F&B issue", "keyFacts": {"poolHeating": "Outdoor pool (heating not listed)", "beachOrReef": "Direct beachfront access", "renovationYear": null, "transferLogistics": "Nearest airport code: SNA"}, "thumbnail": "assets/thumbs/the-ritz-carlton-laguna-niguel.webp", "cardPhoto": "", "videoId": "", "coverageType": "Global Directory", "propertyStatus": null}, "odds": {"greatStayOdds": 92, "statusBadge": "1 Data Source", "tierLabel": "Global Directory", "firstHand": false, "visited": false, "personalScoreLabel": null, "critic100": null, "scoredEditorial": [], "unverifiedEditorial": [], "editorialCount": 0, "youtubeCount": 3, "verifiedGuest": {"rating": 9.2, "scale": 10}, "officialAwards": [{"label": "LaListe Top 1000 2026: 90.5/100"}, {"label": "Forbes Four-Star"}], "opinionGap": {"title": "Critics & Awards vs. Real Guest Score", "headline": "Recognised with LaListe Top 1000 2026: 90.5/100 • Forbes Four-Star — compare with real guest reviews below.", "deltaLabel": "—"}}};
+    const shareCardState = {"hotel": {"id": "the-ritz-carlton-laguna-niguel", "name": "The Ritz-Carlton, Laguna Niguel", "location": "Dana Point", "country": "United States", "brand": "The Ritz-Carlton", "priceRange": "", "standout": "Excellent location and surroundings • Good facilities/amenities", "watchOut": "Price perceived as expensive • Overcooked eggs / minor F&B issue", "keyFacts": {"poolHeating": "Outdoor pool (heating not listed)", "beachOrReef": "Direct beachfront access", "renovationYear": null, "transferLogistics": "Nearest airport code: SNA"}, "thumbnail": "assets/thumbs/the-ritz-carlton-laguna-niguel.webp", "cardPhoto": "", "videoId": "", "coverageType": "Global Directory", "propertyStatus": null}, "odds": {"greatStayOdds": 92, "statusBadge": "Guest scores combined", "tierLabel": "Global Directory", "firstHand": false, "visited": false, "personalScoreLabel": null, "critic100": null, "scoredEditorial": [], "unverifiedEditorial": [], "editorialCount": 0, "youtubeCount": 3, "verifiedGuest": {"rating": 9.2, "scale": 10}, "officialAwards": [{"label": "LaListe Top 1000 2026: 90.5/100"}, {"label": "Forbes Four-Star"}], "opinionGap": {"title": "Critics & Awards vs. Real Guest Score", "headline": "Recognised with LaListe Top 1000 2026: 90.5/100 • Forbes Four-Star — compare with real guest reviews below.", "deltaLabel": "—"}}};
     document.getElementById("shareHotelCardBtn")?.addEventListener("click", async () => {
       const mod = await import("/assets/stayodds-share-card.js?v=12");
       mod.openSingleHotelShareModal(shareCardState.hotel, shareCardState.odds);

@@ -176,14 +176,14 @@
           
           <div class="detail-hero-badges">
             <span class="tag tag-slate">Global Directory</span>
-            <span class="tag tag-teal" id="heroStatusBadge">1 Data Source</span>
+            <span class="tag tag-teal" id="heroStatusBadge">Guest scores combined</span>
             
           </div>
         </div>
         <div class="detail-hero-body">
           <div class="so2-hero-eyebrow">
             <span class="so2-hero-eyebrow-lbl">StayOdds Score</span>
-            <span class="so2-hero-status">1 Data Source</span>
+            <span class="so2-hero-status">Guest scores combined</span>
           </div>
           <img class="so2-brand-logo" src="/assets/brand-logos/sandals-beaches.png" alt="Sandals / Beaches" title="Sandals / Beaches" />
           <h1 class="detail-title">Sandals Dunn&#x27;s River</h1>
@@ -284,7 +284,7 @@
               <h3>StayOdds Weighting</h3>
               <span class="tag">StayOdds • 4,251 reviews</span>
             </div>
-            <p class="detail-panel-sub" id="weightFormulaSub">Based on 1 source (Guest Reviews)</p>
+            <p class="detail-panel-sub" id="weightFormulaSub">Guest scores combined</p>
             <div class="formula-grid" style="margin-top:14px; grid-template-columns: repeat(3, 1fr);">
               <div class="formula-step"><span class="formula-weight" id="weightFirstHandPct">0%</span><strong>—</strong><small>Uncharted Stay</small></div>
               <div class="formula-step"><span class="formula-weight" id="weightCriticsPct">0%</span><strong>—</strong><small>Published Critics</small></div>
@@ -355,7 +355,7 @@
             <div class="related-card-body">
               <div class="meta-line">
                 <span class="tag tag-slate">96% StayOdds</span>
-                <span>1 Data Source</span>
+                <span>Guest scores combined</span>
               </div>
               <h4>Jamaica Inn</h4>
               <p>Ocho Rios, Jamaica</p>
@@ -385,7 +385,7 @@
             <div class="related-card-body">
               <div class="meta-line">
                 <span class="tag tag-slate">95% StayOdds</span>
-                <span>1 Data Source</span>
+                <span>Guest scores combined</span>
               </div>
               <h4>Round Hill Hotel and Villas</h4>
               <p>Montego Bay, Jamaica</p>
@@ -803,15 +803,15 @@
             } else if (critic100 != null) {
               wFH = 0; wCr = 35; wGu = 65;
               odds = mkt;
-              formula = "Based on 2 sources: Published Critics (35%) + Google Reviews (65%)";
+              formula = "Critics & awards (35%) + guest scores combined (65%)";
             } else {
               wFH = 0; wCr = 0; wGu = 100;
               odds = mkt;
-              formula = "Based on 1 source (Google Reviews)";
+              formula = "Guest scores combined (Google Reviews)";
             }
 
             const active = [firstHand ? ours100 : null, critic100, g100].filter((v) => v != null);
-            let badgeText = active.length === 1 ? "1 Data Source" : "Mostly Aligned";
+            let badgeText = active.length === 1 ? "Guest scores combined" : "Mostly Aligned";
             let badgeClass = "tag-teal";
             if (active.length >= 2) {
               const spread = firstHand && ours100 != null ? Math.abs(ours100 - mkt) : Math.max(...active) - Math.min(...active);
@@ -898,7 +898,7 @@
       showMapsFallback("");
     }
 
-    const shareCardState = {"hotel": {"id": "sandals-dunns-river", "name": "Sandals Dunn's River", "location": "Ocho Rios", "country": "Jamaica", "brand": "Sandals Resorts", "priceRange": "£650+/night (All-Inclusive)", "standout": "Completely rebuilt flagship (reopened May 2023) praised as one of Sandals' highest-rated resorts for its SkyPool suites, Coyaba Rondoval villas, 12 restaurants (including Blum Jamaican coffee shop and Dunn's Rum Club), and lively social energy", "watchOut": "Transfer from Montego Bay (MBJ) takes roughly 90 minutes (Ocho Rios OCJ is much closer if available); lively social pool vibe is less secluded than boutique villas", "keyFacts": {"poolHeating": "Full-service spa & wellness", "beachOrReef": "Direct soft-sand Ocho Rios beachfront with calm swimming cove", "renovationYear": 2023, "transferLogistics": "Approx. 90 minutes from Montego Bay (MBJ) or 25 minutes from Ian Fleming Airport (OCJ)"}, "thumbnail": "assets/thumbs/sandals-dunns-river.webp", "cardPhoto": "", "videoId": "", "coverageType": "Global Directory", "propertyStatus": {"operatingStatus": "Open", "renovationsExtensions": "Completely rebuilt and reopened in May 2023; reopened Dec 6, 2025 following post-Hurricane Melissa debris clearing and landscaping repairs.", "nearbyConstruction": "", "sourceUrl": "https://thepointsguy.com/hotel/points-hotels-closures-jamaica-hurricane-melissa/", "sourceNote": "The Points Guy Jamaica reopening status update", "verifiedAt": "2026-11-23T18:25:20.98712+00:00"}}, "odds": {"greatStayOdds": 96, "statusBadge": "1 Data Source", "tierLabel": "Global Directory", "firstHand": false, "visited": false, "personalScoreLabel": null, "critic100": null, "scoredEditorial": [], "unverifiedEditorial": [], "editorialCount": 0, "youtubeCount": 3, "verifiedGuest": {"rating": 9.6, "scale": 10}, "officialAwards": [], "opinionGap": {"title": "Critics & Awards vs. Real Guest Score", "headline": "Based on 1 source (Guest Reviews).", "deltaLabel": "—"}}};
+    const shareCardState = {"hotel": {"id": "sandals-dunns-river", "name": "Sandals Dunn's River", "location": "Ocho Rios", "country": "Jamaica", "brand": "Sandals Resorts", "priceRange": "£650+/night (All-Inclusive)", "standout": "Completely rebuilt flagship (reopened May 2023) praised as one of Sandals' highest-rated resorts for its SkyPool suites, Coyaba Rondoval villas, 12 restaurants (including Blum Jamaican coffee shop and Dunn's Rum Club), and lively social energy", "watchOut": "Transfer from Montego Bay (MBJ) takes roughly 90 minutes (Ocho Rios OCJ is much closer if available); lively social pool vibe is less secluded than boutique villas", "keyFacts": {"poolHeating": "Full-service spa & wellness", "beachOrReef": "Direct soft-sand Ocho Rios beachfront with calm swimming cove", "renovationYear": 2023, "transferLogistics": "Approx. 90 minutes from Montego Bay (MBJ) or 25 minutes from Ian Fleming Airport (OCJ)"}, "thumbnail": "assets/thumbs/sandals-dunns-river.webp", "cardPhoto": "", "videoId": "", "coverageType": "Global Directory", "propertyStatus": {"operatingStatus": "Open", "renovationsExtensions": "Completely rebuilt and reopened in May 2023; reopened Dec 6, 2025 following post-Hurricane Melissa debris clearing and landscaping repairs.", "nearbyConstruction": "", "sourceUrl": "https://thepointsguy.com/hotel/points-hotels-closures-jamaica-hurricane-melissa/", "sourceNote": "The Points Guy Jamaica reopening status update", "verifiedAt": "2026-11-23T18:25:20.98712+00:00"}}, "odds": {"greatStayOdds": 96, "statusBadge": "Guest scores combined", "tierLabel": "Global Directory", "firstHand": false, "visited": false, "personalScoreLabel": null, "critic100": null, "scoredEditorial": [], "unverifiedEditorial": [], "editorialCount": 0, "youtubeCount": 3, "verifiedGuest": {"rating": 9.6, "scale": 10}, "officialAwards": [], "opinionGap": {"title": "Critics & Awards vs. Real Guest Score", "headline": "Guest scores combined.", "deltaLabel": "—"}}};
     document.getElementById("shareHotelCardBtn")?.addEventListener("click", async () => {
       const mod = await import("/assets/stayodds-share-card.js?v=12");
       mod.openSingleHotelShareModal(shareCardState.hotel, shareCardState.odds);

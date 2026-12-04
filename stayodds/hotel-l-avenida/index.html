@@ -176,14 +176,14 @@
           
           <div class="detail-hero-badges">
             <span class="tag tag-slate">Global Directory</span>
-            <span class="tag tag-teal" id="heroStatusBadge">1 Data Source</span>
+            <span class="tag tag-teal" id="heroStatusBadge">Guest scores combined</span>
             
           </div>
         </div>
         <div class="detail-hero-body">
           <div class="so2-hero-eyebrow">
             <span class="so2-hero-eyebrow-lbl">StayOdds Score</span>
-            <span class="so2-hero-status">1 Data Source</span>
+            <span class="so2-hero-status">Guest scores combined</span>
           </div>
           
           <h1 class="detail-title">Hotel L&#x27;Avenida</h1>
@@ -277,7 +277,7 @@
               <h3>StayOdds Weighting</h3>
               <span class="tag">StayOdds • 1,396 reviews</span>
             </div>
-            <p class="detail-panel-sub" id="weightFormulaSub">Based on 1 source (Guest Reviews)</p>
+            <p class="detail-panel-sub" id="weightFormulaSub">Guest scores combined</p>
             <div class="formula-grid" style="margin-top:14px; grid-template-columns: repeat(3, 1fr);">
               <div class="formula-step"><span class="formula-weight" id="weightFirstHandPct">0%</span><strong>—</strong><small>Uncharted Stay</small></div>
               <div class="formula-step"><span class="formula-weight" id="weightCriticsPct">0%</span><strong>—</strong><small>Published Critics</small></div>
@@ -348,7 +348,7 @@
             <div class="related-card-body">
               <div class="meta-line">
                 <span class="tag tag-slate">97% StayOdds</span>
-                <span>1 Data Source</span>
+                <span>Guest scores combined</span>
               </div>
               <h4>Boutique Hotel Posada Terra Santa</h4>
               <p>Mallorca, Spain</p>
@@ -363,7 +363,7 @@
             <div class="related-card-body">
               <div class="meta-line">
                 <span class="tag tag-slate">96% StayOdds</span>
-                <span>1 Data Source</span>
+                <span>Guest scores combined</span>
               </div>
               <h4>Can Cera</h4>
               <p>Mallorca, Spain</p>
@@ -378,7 +378,7 @@
             <div class="related-card-body">
               <div class="meta-line">
                 <span class="tag tag-slate">96% StayOdds</span>
-                <span>1 Data Source</span>
+                <span>Guest scores combined</span>
               </div>
               <h4>El Llorenç Parc de la Mar</h4>
               <p>Mallorca, Spain</p>
@@ -796,15 +796,15 @@
             } else if (critic100 != null) {
               wFH = 0; wCr = 35; wGu = 65;
               odds = mkt;
-              formula = "Based on 2 sources: Published Critics (35%) + Google Reviews (65%)";
+              formula = "Critics & awards (35%) + guest scores combined (65%)";
             } else {
               wFH = 0; wCr = 0; wGu = 100;
               odds = mkt;
-              formula = "Based on 1 source (Google Reviews)";
+              formula = "Guest scores combined (Google Reviews)";
             }
 
             const active = [firstHand ? ours100 : null, critic100, g100].filter((v) => v != null);
-            let badgeText = active.length === 1 ? "1 Data Source" : "Mostly Aligned";
+            let badgeText = active.length === 1 ? "Guest scores combined" : "Mostly Aligned";
             let badgeClass = "tag-teal";
             if (active.length >= 2) {
               const spread = firstHand && ours100 != null ? Math.abs(ours100 - mkt) : Math.max(...active) - Math.min(...active);
@@ -891,7 +891,7 @@
       showMapsFallback("");
     }
 
-    const shareCardState = {"hotel": {"id": "hotel-l-avenida", "name": "Hotel L'Avenida", "location": "Mallorca", "country": "Spain", "brand": "", "priceRange": "", "standout": "Friendly staff • Great breakfast options", "watchOut": "Parking can be challenging • Some rooms need updates", "keyFacts": {"poolHeating": "Outdoor pool (heating not listed)", "beachOrReef": "", "renovationYear": null, "transferLogistics": "Nearest airport code: PMI"}, "thumbnail": "assets/thumbs/hotel-l-avenida.webp", "cardPhoto": "", "videoId": "", "coverageType": "Global Directory", "propertyStatus": null}, "odds": {"greatStayOdds": 96, "statusBadge": "1 Data Source", "tierLabel": "Global Directory", "firstHand": false, "visited": false, "personalScoreLabel": null, "critic100": null, "scoredEditorial": [], "unverifiedEditorial": [], "editorialCount": 0, "youtubeCount": 3, "verifiedGuest": {"rating": 9.6, "scale": 10}, "officialAwards": [{"label": "1 MICHELIN Key"}], "opinionGap": {"title": "Critics & Awards vs. Real Guest Score", "headline": "Recognised with 1 MICHELIN Key — compare with real guest reviews below.", "deltaLabel": "—"}}};
+    const shareCardState = {"hotel": {"id": "hotel-l-avenida", "name": "Hotel L'Avenida", "location": "Mallorca", "country": "Spain", "brand": "", "priceRange": "", "standout": "Friendly staff • Great breakfast options", "watchOut": "Parking can be challenging • Some rooms need updates", "keyFacts": {"poolHeating": "Outdoor pool (heating not listed)", "beachOrReef": "", "renovationYear": null, "transferLogistics": "Nearest airport code: PMI"}, "thumbnail": "assets/thumbs/hotel-l-avenida.webp", "cardPhoto": "", "videoId": "", "coverageType": "Global Directory", "propertyStatus": null}, "odds": {"greatStayOdds": 96, "statusBadge": "Guest scores combined", "tierLabel": "Global Directory", "firstHand": false, "visited": false, "personalScoreLabel": null, "critic100": null, "scoredEditorial": [], "unverifiedEditorial": [], "editorialCount": 0, "youtubeCount": 3, "verifiedGuest": {"rating": 9.6, "scale": 10}, "officialAwards": [{"label": "1 MICHELIN Key"}], "opinionGap": {"title": "Critics & Awards vs. Real Guest Score", "headline": "Recognised with 1 MICHELIN Key — compare with real guest reviews below.", "deltaLabel": "—"}}};
     document.getElementById("shareHotelCardBtn")?.addEventListener("click", async () => {
       const mod = await import("/assets/stayodds-share-card.js?v=12");
       mod.openSingleHotelShareModal(shareCardState.hotel, shareCardState.odds);

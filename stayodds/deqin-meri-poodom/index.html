@@ -337,7 +337,7 @@
             <div class="related-card-body">
               <div class="meta-line">
                 <span class="tag tag-slate">100% StayOdds</span>
-                <span>1 Data Source</span>
+                <span>Guest scores combined</span>
               </div>
               <h4>Banyan Tree Anji</h4>
               <p>Anji, Zhejiang, China</p>
@@ -352,7 +352,7 @@
             <div class="related-card-body">
               <div class="meta-line">
                 <span class="tag tag-slate">100% StayOdds</span>
-                <span>1 Data Source</span>
+                <span>Guest scores combined</span>
               </div>
               <h4>Mandarin Oriental, Guangzhou</h4>
               <p>Guangzhou, China</p>
@@ -367,7 +367,7 @@
             <div class="related-card-body">
               <div class="meta-line">
                 <span class="tag tag-slate">100% StayOdds</span>
-                <span>1 Data Source</span>
+                <span>Guest scores combined</span>
               </div>
               <h4>Raffles Shenzhen</h4>
               <p>Shenzhen, China</p>
@@ -785,15 +785,15 @@
             } else if (critic100 != null) {
               wFH = 0; wCr = 35; wGu = 65;
               odds = mkt;
-              formula = "Based on 2 sources: Published Critics (35%) + Google Reviews (65%)";
+              formula = "Critics & awards (35%) + guest scores combined (65%)";
             } else {
               wFH = 0; wCr = 0; wGu = 100;
               odds = mkt;
-              formula = "Based on 1 source (Google Reviews)";
+              formula = "Guest scores combined (Google Reviews)";
             }
 
             const active = [firstHand ? ours100 : null, critic100, g100].filter((v) => v != null);
-            let badgeText = active.length === 1 ? "1 Data Source" : "Mostly Aligned";
+            let badgeText = active.length === 1 ? "Guest scores combined" : "Mostly Aligned";
             let badgeClass = "tag-teal";
             if (active.length >= 2) {
               const spread = firstHand && ours100 != null ? Math.abs(ours100 - mkt) : Math.max(...active) - Math.min(...active);
