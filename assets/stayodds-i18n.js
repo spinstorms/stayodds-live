@@ -13,7 +13,7 @@
     for (var i = 0; i < LANGS.length; i++) if (n.indexOf(LANGS[i][0].toLowerCase().slice(0, 2)) === 0) return LANGS[i][0];
     return "en";
   }
-  var SO_I18N_V = "5abc955074";
+  var SO_I18N_V = "8354bd3b72";
   var lang = pick(), dict = null, lc = {}, originals = new WeakMap();
   function norm(s) { return s.replace(/\s+/g, " ").trim(); }
   // Text drawn by the page's scripts arrives with real numbers and names in it ("Check prices · from £260 ↗"),
@@ -83,6 +83,12 @@
     if (new RegExp("^(?:(?:\\d{1,2} )?(?:" + MON + ")[\\s–\\-]*)+$").test(key)) {
       return key.replace(new RegExp("(\\d{1,2} )?(" + MON + ")", "g"), function (x, d, mo) {
         return d ? (look("{0} " + mo) || x).replace("{0}", d.trim()) : (look(mo) || mo);
+      });
+    }
+    // dates drawn month first ("Feb 10 – Feb 14")
+    if (new RegExp("^(?:(?:" + MON + ") \\d{1,2}[\\s–\\-]*)+$").test(key)) {
+      return key.replace(new RegExp("(" + MON + ") (\\d{1,2})", "g"), function (x, mo, d) {
+        return (look("{0} " + mo) || x).replace("{0}", d);
       });
     }
     return null;
