@@ -22,7 +22,16 @@
     header.top .in { max-width: 860px; margin: 0 auto; padding: 12px 18px; display: flex; align-items: center; gap: 14px; }
     .brand { font-weight: 900; letter-spacing: -0.02em; font-size: 20px; color: var(--ink); text-decoration: none; }
     .brand span { color: var(--orange); }
-    .platform { margin-left: auto; display: flex; gap: 6px; }
+    .platform { display: flex; gap: 6px; margin: 0 0 18px; }
+    nav.site { margin-left: auto; }
+    header.top #so-lang-btn { color: var(--ink); border-color: var(--line); }
+    header.top .in { flex-wrap: wrap; }
+    nav.site { display: flex; gap: 4px; font-weight: 700; font-size: 14px; }
+    nav.site a { color: var(--ink); text-decoration: none; padding: 6px 10px; border-radius: 999px; }
+    nav.site a:hover { background: var(--card); color: var(--orange); }
+    nav.site a.app { background: #141210; color: #fff; }
+    nav.site a.app:hover { background: var(--orange); color: #fff; }
+    @media (max-width: 760px) { nav.site { order: 3; width: 100%; overflow-x: auto; scrollbar-width: none; margin: 0 -10px; } #so-lang { margin-left: auto !important; } nav.site a { flex: 0 0 auto; } }
     .platform button { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px; padding: 6px 12px; font-weight: 700; font-size: 13px; cursor: pointer; }
     .platform button.on { background: var(--orange); border-color: var(--orange); color: #fff; }
     main { max-width: 860px; margin: 0 auto; padding: 24px 18px 80px; }
@@ -60,25 +69,28 @@
     body.only-ios .and-only, body.only-and .ios-only { display: none; }
     footer { color: var(--sub); font-size: 13px; text-align: center; margin-top: 30px; }
   </style>
-  <script src="/assets/stayodds-i18n.js?v=42112ed952" defer></script>
+  <script src="/assets/stayodds-i18n.js?v=0aea317533" defer></script>
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/stayodds-key-icon-48.png" />
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/stayodds-key-icon-96.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/stayodds-key-icon-192.png" />
-</head>
+<style id="so-app-pill-css">.nav-app-pill{display:inline-flex;align-items:center;gap:6px;background:#141210;color:#fff!important;border-radius:999px;padding:9px 15px;font-weight:800;font-size:14px;text-decoration:none!important;white-space:nowrap;margin-right:8px;box-shadow:0 4px 12px rgba(20,18,16,.18)}.nav-app-pill:hover{background:#E8501A}@media (max-width:640px){.nav-app-pill{padding:8px 11px;font-size:13px;margin-right:6px}.nav-app-pill .t-long{display:none}}@media (min-width:641px) and (max-width:1399px){.nav-app-pill .t-long{display:none}}@media (min-width:1400px),(max-width:640px){.nav-app-pill .t-short{display:none}}.so-foot-app{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:center;margin:14px auto 0;font-weight:700}.so-foot-app a{color:inherit}</style></head>
 <body>
   <header class="top">
     <div class="in">
       <a class="brand" href="/">StayOdds<span>.</span></a>
-      <div class="platform" role="group" aria-label="Show steps for">
-        <button type="button" data-p="all" class="on">All</button>
-        <button type="button" data-p="ios">iPhone &amp; iPad</button>
-        <button type="button" data-p="and">Android</button>
-      </div>
+      <nav class="site" aria-label="StayOdds">
+        <a class="app" href="/app/">Get the app</a><a href="/compare/">Discover</a><a href="/hotels/">World Map</a><a href="/brands/">Brands</a><a href="/insights/">Insights</a><a href="/trips/">Plan Trip</a>
+      </nav>
     </div>
   </header>
   <main>
     <h1>StayOdds user guide</h1>
-    <p class="lead">Everything the app can do, step by step. Pick your phone above to hide steps that don't apply to you. In the app you can open this guide any time from <b>Home › Guide</b>.</p>
+    <p class="lead">Everything the app can do, step by step. Pick your phone to hide steps that don't apply to you. In the app you can open this guide any time from <b>Home › Guide</b>.</p>
+    <div class="platform" role="group" aria-label="Show steps for">
+        <button type="button" data-p="all" class="on">All</button>
+        <button type="button" data-p="ios">iPhone &amp; iPad</button>
+        <button type="button" data-p="and">Android</button>
+      </div>
 
     <nav class="toc" aria-label="Contents">
       <a href="#new13">New in 1.3.0</a>
@@ -454,7 +466,7 @@
     </section>
 
 
-    <footer>StayOdds · <a href="/">stayodds.com</a></footer>
+    <footer>StayOdds · <a href="/">stayodds.com</a><nav class="so-foot-app" aria-label="StayOdds"><a href="/app/">Get the app</a><a href="/guide/">User guide</a><a href="/press/">Press kit</a></nav></footer>
   </main>
   <script>
     (function () {
