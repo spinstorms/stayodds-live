@@ -13,7 +13,7 @@
     for (var i = 0; i < LANGS.length; i++) if (n.indexOf(LANGS[i][0].toLowerCase().slice(0, 2)) === 0) return LANGS[i][0];
     return "en";
   }
-  var SO_I18N_V = "8354bd3b72";
+  var SO_I18N_V = "16ffeb4fd9";
   var lang = pick(), dict = null, lc = {}, originals = new WeakMap();
   function norm(s) { return s.replace(/\s+/g, " ").trim(); }
   // Text drawn by the page's scripts arrives with real numbers and names in it ("Check prices · from £260 ↗"),
@@ -64,8 +64,9 @@
     }
     // places drawn as "Town, Country": translate when every part is known
     if (key.indexOf(", ") > 0 && !/[.!?;:]/.test(key) && key.split(", ").length <= 4) {
-      var cs = key.split(", "), all = true;
-      cs = cs.map(function (p) { var x = tr(p, depth + 1); if (!x) all = false; return x || p; });
+      // translate the parts we know (usually the country) and keep island / town names as they are
+      var cs = key.split(", "), all = false;
+      cs = cs.map(function (p) { var x = tr(p, depth + 1); if (x) all = true; return x || p; });
       if (all) return cs.join(/^(ja|zh-Hans)$/.test(lang) ? "、" : lang === "ar" || lang === "fa" ? "، " : ", ");
     }
     m = key.match(/^(.+?) \(([^()]+)\)$/);
