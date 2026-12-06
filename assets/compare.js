@@ -2976,7 +2976,7 @@ async function boot() {
   });
 
   try {
-    const IDX_CACHE_KEY = "stayodds_index_cache_v2f546100c0";
+    const IDX_CACHE_KEY = "stayodds_index_cache_v50df7e00fb";
     const IDX_TTL_MS = 6 * 60 * 60 * 1000;
     let payload = null;
     try {
@@ -2989,7 +2989,7 @@ async function boot() {
       }
     } catch (_) {}
     if (!payload) {
-      const res = await fetch(`/data/stayodds-index.json?v=2f546100c0`);
+      const res = await fetch(`/data/stayodds-index.json?v=50df7e00fb`);
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       payload = await res.json();
       try {
