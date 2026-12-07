@@ -65,7 +65,7 @@
     })();
   </script>
   <link rel="stylesheet" href="/assets/stayodds-light.css?v=29" />
-  <script src="/assets/stayodds-i18n.js?v=081a425880" defer></script>
+  <script src="/assets/stayodds-i18n.js?v=856c088b67" defer></script>
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/stayodds-key-icon-48.png" />
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/stayodds-key-icon-96.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/stayodds-key-icon-192.png" />
@@ -259,7 +259,7 @@
       <section class="so2-tabs" data-so2-tabs id="more-reviews">
         <div class="so2-tablist" role="tablist">
           <button type="button" role="tab" aria-selected="true" data-tab="comments">Guest comments</button>
-          <button type="button" role="tab" aria-selected="false" data-tab="reviews">Reviews, awards &amp; videos <span class="so2-count">5</span></button>
+          <button type="button" role="tab" aria-selected="false" data-tab="reviews">Reviews, awards &amp; videos <span class="so2-count">4</span></button>
           <button type="button" role="tab" aria-selected="false" data-tab="nearby">Compare nearby</button>
           <button type="button" role="tab" aria-selected="false" data-tab="score">How the score works</button>
         </div>
@@ -307,10 +307,10 @@
           <div class="detail-panel">
             <div class="detail-panel-head">
               <h3>Linked YouTube Video Reviews</h3>
-              <span class="tag">3 linked</span>
+              <span class="tag">2 linked</span>
             </div>
             <div class="channel-breakdown-list" style="margin-top:12px;">
-              <article class="channel-row"><div class="channel-row-head"><div><span class="tag">Review</span><h4><a href="https://www.youtube.com/watch?v=rzBDPA-XU3E" target="_blank" rel="noopener noreferrer">Traveltomtom ↗</a></h4></div></div><p class="channel-takeaway">Video: &quot;What it is Like to Stay at the Four Seasons Amman&quot;</p></article><article class="channel-row"><div class="channel-row-head"><div><span class="tag">Review</span><h4><a href="https://www.youtube.com/watch?v=K6uhrj-kSJI" target="_blank" rel="noopener noreferrer">Ryan Walker ↗</a></h4></div></div><p class="channel-takeaway">Video: &quot;Review of My Favorite Hotel in the United States (Four Seasons Lana&#x27;i)&quot;</p></article><article class="channel-row"><div class="channel-row-head"><div><span class="tag">Review</span><h4><a href="https://www.youtube.com/watch?v=ivc-64VSGko" target="_blank" rel="noopener noreferrer">Bright Sun Travels ↗</a></h4></div></div><p class="channel-takeaway">Video: &quot;Staying in a Luxury Four Seasons Mountain Resort&quot;</p></article>
+              <article class="channel-row"><div class="channel-row-head"><div><span class="tag">Review</span><h4><a href="https://www.youtube.com/watch?v=rzBDPA-XU3E" target="_blank" rel="noopener noreferrer">Traveltomtom ↗</a></h4></div></div><p class="channel-takeaway">Video: &quot;What it is Like to Stay at the Four Seasons Amman&quot;</p></article><article class="channel-row"><div class="channel-row-head"><div><span class="tag">Review</span><h4><a href="https://www.youtube.com/watch?v=ivc-64VSGko" target="_blank" rel="noopener noreferrer">Bright Sun Travels ↗</a></h4></div></div><p class="channel-takeaway">Video: &quot;Staying in a Luxury Four Seasons Mountain Resort&quot;</p></article>
             </div>
           </div>
         </div>
@@ -886,7 +886,7 @@
       showMapsFallback("");
     }
 
-    const shareCardState = {"hotel": {"id": "four-seasons-hotel-amman", "name": "Four Seasons Hotel Amman", "location": "Amman", "country": "Jordan", "brand": "Four Seasons", "priceRange": "", "standout": "Exceptional service • Comfortable accommodations", "watchOut": "Cleanliness issues in some rooms • Housekeeping reminders needed", "keyFacts": {"poolHeating": "Heated pool confirmed", "beachOrReef": "", "renovationYear": null, "transferLogistics": "Nearest airport code: AMM"}, "thumbnail": "assets/thumbs/four-seasons-hotel-amman.webp", "cardPhoto": "", "videoId": "", "coverageType": "Global Directory", "propertyStatus": null}, "odds": {"greatStayOdds": 93, "statusBadge": "Guest scores combined", "tierLabel": "Global Directory", "firstHand": false, "visited": false, "personalScoreLabel": null, "critic100": null, "scoredEditorial": [], "unverifiedEditorial": [], "editorialCount": 0, "youtubeCount": 3, "verifiedGuest": {"rating": 9.3, "scale": 10}, "officialAwards": [{"label": "Forbes Four-Star"}, {"label": "1 MICHELIN Key"}], "opinionGap": {"title": "Critics & Awards vs. Real Guest Score", "headline": "Recognised with Forbes Four-Star • 1 MICHELIN Key — compare with real guest reviews below.", "deltaLabel": "—"}}};
+    const shareCardState = {"hotel": {"id": "four-seasons-hotel-amman", "name": "Four Seasons Hotel Amman", "location": "Amman", "country": "Jordan", "brand": "Four Seasons", "priceRange": "", "standout": "Exceptional service • Comfortable accommodations", "watchOut": "Cleanliness issues in some rooms • Housekeeping reminders needed", "keyFacts": {"poolHeating": "Heated pool confirmed", "beachOrReef": "", "renovationYear": null, "transferLogistics": "Nearest airport code: AMM"}, "thumbnail": "assets/thumbs/four-seasons-hotel-amman.webp", "cardPhoto": "", "videoId": "", "coverageType": "Global Directory", "propertyStatus": null}, "odds": {"greatStayOdds": 93, "statusBadge": "Guest scores combined", "tierLabel": "Global Directory", "firstHand": false, "visited": false, "personalScoreLabel": null, "critic100": null, "scoredEditorial": [], "unverifiedEditorial": [], "editorialCount": 0, "youtubeCount": 2, "verifiedGuest": {"rating": 9.3, "scale": 10}, "officialAwards": [{"label": "Forbes Four-Star"}, {"label": "1 MICHELIN Key"}], "opinionGap": {"title": "Critics & Awards vs. Real Guest Score", "headline": "Recognised with Forbes Four-Star • 1 MICHELIN Key — compare with real guest reviews below.", "deltaLabel": "—"}}};
     document.getElementById("shareHotelCardBtn")?.addEventListener("click", async () => {
       const mod = await import("/assets/stayodds-share-card.js?v=12");
       mod.openSingleHotelShareModal(shareCardState.hotel, shareCardState.odds);
