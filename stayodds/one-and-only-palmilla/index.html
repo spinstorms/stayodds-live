@@ -27,7 +27,7 @@
   <script>if(window.self!==window.top||location.search.includes("embed=1"))document.documentElement.classList.add("is-embedded");</script>
   <style>.site-header{background:#071323!important;}html.is-embedded .site-header,html.is-embedded .site-footer,html.is-embedded .hub-back-link{display:none!important;}</style>
   <link rel="stylesheet" href="/assets/styles.min.css?v=48" />
-  <link rel="stylesheet" href="/assets/stayodds-hotel.css?v=12" />
+  <link rel="stylesheet" href="/assets/stayodds-hotel.css?v=13" />
   <script data-goatcounter="https://stayodds.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <script type="text/javascript">
       (function(c,l,a,r,i,t,y){
@@ -65,7 +65,7 @@
     })();
   </script>
   <link rel="stylesheet" href="/assets/stayodds-light.css?v=30" />
-  <script src="/assets/stayodds-i18n.js?v=802e5c8278" defer></script>
+  <script src="/assets/stayodds-i18n.js?v=b1163ff5c9" defer></script>
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/stayodds-key-icon-48.png" />
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/stayodds-key-icon-96.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/stayodds-key-icon-192.png" />
@@ -204,6 +204,7 @@
           <div class="so2-score"><div class="so2-ring"><div><b>90%</b><span>StayOdds</span></div></div><div class="so2-verdict"><strong>A great stay, but Mexico has better-rated options at this price.</strong><span>Built from 3,219 guest reviews (65%) and 1 published critic (35%).</span></div></div>
           <div class="so2-actions">
             <a class="so2-btn-price" id="detailPrimaryBookingBtn" data-base-url="https://www.booking.com/searchresults.html?ss=One%26Only+Palmilla+Mexico" href="https://www.booking.com/searchresults.html?ss=One%26Only+Palmilla+Mexico" target="_blank" rel="sponsored noopener noreferrer">Check live prices · from £1,650 &nearr;</a>
+            <a class="so2-btn-perks" id="detailPerksBtn" data-wh-id="1031" href="https://www.whatahotel.com/booking/showRates.cfm?hotelID=1031&amp;guests=2&amp;checkIn=2027-02-06&amp;checkOut=2027-02-07&amp;referCode=uncharted" target="_blank" rel="sponsored noopener noreferrer" title="Book through WhataHotel! for free extra perks; hotel points still count">Book with free VIP perks &nearr;</a>
             <div class="so2-actions-secondary">
               
               <details class="so3-more"><summary class="btn btn-outline" aria-label="More actions">More <span aria-hidden="true">&#8943;</span></summary>
@@ -615,6 +616,12 @@
     if (adEl && (qsParams.get("adults") || saved?.ad)) adEl.value = qsParams.get("adults") || saved.ad;
 
     function updateDatedBookingLink() {
+      const perksBtn = document.getElementById("detailPerksBtn");
+      if (perksBtn) {
+        let pci = ciEl?.value || "", pco = coEl?.value || "";
+        if (!(pci && pco && pco > pci)) { const d0 = addDays(today, 60); pci = fmtDate(d0); pco = fmtDate(addDays(d0, 1)); }
+        perksBtn.href = `https://www.whatahotel.com/booking/showRates.cfm?hotelID=${perksBtn.dataset.whId}&guests=${adEl?.value || "2"}&checkIn=${pci}&checkOut=${pco}&referCode=uncharted`;
+      }
       if (!bookBtn) return;
       const baseUrl = bookBtn.getAttribute("data-base-url") || bookBtn.href;
       const ci = ciEl?.value || "";
