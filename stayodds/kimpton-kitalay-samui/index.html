@@ -27,7 +27,7 @@
   <script>if(window.self!==window.top||location.search.includes("embed=1"))document.documentElement.classList.add("is-embedded");</script>
   <style>.site-header{background:#071323!important;}html.is-embedded .site-header,html.is-embedded .site-footer,html.is-embedded .hub-back-link{display:none!important;}</style>
   <link rel="stylesheet" href="/assets/styles.min.css?v=48" />
-  <link rel="stylesheet" href="/assets/stayodds-hotel.css?v=16" />
+  <link rel="stylesheet" href="/assets/stayodds-hotel.css?v=18" />
   <script data-goatcounter="https://stayodds.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <script type="text/javascript">
       (function(c,l,a,r,i,t,y){
@@ -65,7 +65,7 @@
     })();
   </script>
   <link rel="stylesheet" href="/assets/stayodds-light.css?v=31" />
-  <script src="/assets/stayodds-i18n.js?v=925dc4c65f" defer></script>
+  <script src="/assets/stayodds-i18n.js?v=052c2125ae" defer></script>
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/stayodds-key-icon-48.png" />
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/stayodds-key-icon-96.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/stayodds-key-icon-192.png" />
@@ -208,8 +208,8 @@
           
           <div class="so2-score"><div class="so2-ring"><div><b>89%</b><span>StayOdds</span></div></div><div class="so2-verdict"><strong>A very good stay, but Koh Samui has better-rated options at this price.</strong><span>Built from 3,062 guest reviews (65%) and 1 published critic (35%).</span></div></div>
           <div class="so2-actions">
-            <a class="so2-btn-price" id="detailPrimaryBookingBtn" data-base-url="https://www.booking.com/searchresults.html?ss=Kimpton+Kitalay+Samui+Koh+Samui+Thailand" href="https://www.booking.com/searchresults.html?ss=Kimpton+Kitalay+Samui+Koh+Samui+Thailand" target="_blank" rel="sponsored noopener noreferrer">Check live prices · from £345 &nearr;</a>
-            <a class="so2-btn-perks" id="detailPerksBtn" data-wh-id="6318" data-wh-name="Kimpton Kitalay Samui" data-wh-city="Koh Samui" href="https://www.whatahotel.com/booking/showRates.cfm?hotelID=6318&amp;guests=2&amp;checkIn=2027-02-06&amp;checkOut=2027-02-07&amp;referCode=uncharted" target="_blank" rel="sponsored noopener noreferrer" title="Book through WhataHotel! for free extra perks; hotel points still count">Book with free VIP perks &nearr;</a><p class="so2-perks-note">Usually breakfast for two, a hotel credit and an upgrade if available, booked through our partner WhataHotel! This rate can be higher than Booking.com, so compare both. <a href="/perks/">All hotels with perks</a></p>
+            <a class="so2-btn-price" id="detailPrimaryBookingBtn" data-base-url="https://www.booking.com/searchresults.html?ss=Kimpton+Kitalay+Samui+Koh+Samui+Thailand" href="https://www.booking.com/searchresults.html?ss=Kimpton+Kitalay+Samui+Koh+Samui+Thailand" target="_blank" rel="sponsored noopener noreferrer">Standard rate · from £345 &nearr;</a>
+            <a class="so2-btn-perks" id="detailPerksBtn" data-wh-id="6318" data-wh-name="Kimpton Kitalay Samui" data-wh-city="Koh Samui" href="https://www.whatahotel.com/booking/showRates.cfm?hotelID=6318&amp;guests=2&amp;checkIn=2027-02-06&amp;checkOut=2027-02-07&amp;referCode=uncharted" target="_blank" rel="sponsored noopener noreferrer" title="Book through WhataHotel! for free extra perks; hotel points still count">VIP perks rate &nearr;</a><p class="so2-perks-note">The VIP perks rate adds extras like breakfast and can cost more than the standard rate. <a href="#so2-dates">Compare both for your dates</a> · <a href="/perks/">All hotels with perks</a></p>
             <div class="so2-actions-secondary">
               
               <details class="so3-more"><summary class="btn btn-outline" aria-label="More actions">More <span aria-hidden="true">&#8943;</span></summary>
@@ -238,13 +238,20 @@
                 <label><span>Guests</span>
                   <select id="detailAdults"><option value="1">1 Adult</option><option value="2" selected>2 Adults</option><option value="3">3 Adults</option><option value="4">4 Adults</option></select>
                 </label>
-                <button type="button" class="btn btn-outline date-rate-check-btn" id="detailLiveRateBtn" data-nuitee-id="lp6557691b">Check Live Rate</button>
-              </div>
-              <div class="date-rate-status" id="detailLiveRateStatus">
-                Indicative: <strong>From £345/nt</strong>
+                <button type="button" class="btn btn-outline date-rate-check-btn" id="detailLiveRateBtn" data-nuitee-id="lp6557691b">Check live rates</button>
               </div>
             </div>
-            <div class="so2-perks-row" id="whLive"><div class="so2-perks-row-txt"><strong>VIP perks rate</strong><span id="whLiveTxt">Breakfast for two, a hotel credit and an upgrade if available, through our partner WhataHotel!</span></div><button type="button" class="so2-btn-perks" id="whLiveBtn">Check VIP perks price</button><a class="so2-btn-perks" id="whLiveBook" href="https://www.whatahotel.com/booking/showRates.cfm?hotelID=6318&amp;guests=2&amp;checkIn=2027-02-06&amp;checkOut=2027-02-07&amp;referCode=uncharted" target="_blank" rel="sponsored noopener noreferrer" hidden>Book with VIP perks &nearr;</a></div>
+            <div class="so2-rate-compare has-perks">
+              <div class="so2-rate-card is-std">
+                <div class="so2-rate-kicker">Standard rate</div>
+                <div class="so2-rate-sub">Room only, booked on Booking.com or our partner sites</div>
+                <div class="date-rate-status" id="detailLiveRateStatus">
+                  Indicative: <strong>From £345/nt</strong>
+                </div>
+                <a class="so2-btn-price so2-rate-book" id="detailStdBook" href="https://www.booking.com/searchresults.html?ss=Kimpton+Kitalay+Samui+Koh+Samui+Thailand" target="_blank" rel="sponsored noopener noreferrer" onclick="var b=document.getElementById('detailPrimaryBookingBtn');if(b)this.href=b.href;">Book standard rate &nearr;</a>
+              </div>
+              <div class="so2-rate-card is-vip" id="whLive"><div class="so2-rate-kicker">VIP perks rate</div><div class="so2-rate-sub">Through our partner WhataHotel!: usually breakfast for two, a hotel credit and an upgrade if available</div><div class="so2-rate-val" id="whLiveTxt">Checking the VIP perks rate for your dates…</div><button type="button" class="so2-btn-perks" id="whLiveBtn" hidden>Check VIP perks rate</button><a class="so2-btn-perks" id="whLiveBook" href="https://www.whatahotel.com/booking/showRates.cfm?hotelID=6318&amp;guests=2&amp;checkIn=2027-02-06&amp;checkOut=2027-02-07&amp;referCode=uncharted" target="_blank" rel="sponsored noopener noreferrer" hidden>Book VIP perks rate &nearr;</a></div>
+            </div>
           </section>
           <div class="detail-ota-strip" aria-label="Compare booking platforms and trip extras">
             <span class="detail-ota-label">Compare partners:</span>
@@ -601,7 +608,7 @@
       if (pickedEl) pickedEl.textContent = ci && co && co > ci ? `${shortD(new Date(ci + "T12:00"))} – ${shortD(new Date(co + "T12:00"))} · ${nights(ci, co)} night${nights(ci, co) === 1 ? "" : "s"}` : "";
       if (bookBtn && ci && co && co > ci) {
         const priceTxt = bookBtn.dataset.label || (bookBtn.dataset.label = bookBtn.textContent.replace(/\s*↗\s*$/, ""));
-        bookBtn.textContent = `Check prices · ${shortD(new Date(ci + "T12:00"))}–${shortD(new Date(co + "T12:00"))} ↗`;
+        bookBtn.textContent = `${document.getElementById("detailPerksBtn") ? "Standard rate" : "Check prices"} · ${shortD(new Date(ci + "T12:00"))}–${shortD(new Date(co + "T12:00"))} ↗`;
         bookBtn.title = priceTxt;
       }
       try { localStorage.setItem("so_dates", JSON.stringify({ ci, co, ad: adEl?.value || "2" })); } catch (_) {}
@@ -647,17 +654,18 @@
         const perks = String(best.perks || "").replace(/(WhataHotel!\s*)+/g, "WhataHotel! ").trim();
         const cxl = best.cancelBy ? new Date(best.cancelBy + "T12:00").toLocaleDateString("en-GB", { day: "numeric", month: "short" }) : "";
         pb.href = best.url;
-        if (book) { book.href = best.url; book.hidden = false; book.textContent = `Book with VIP perks · ${money(best.total)} ↗`; }
-        pb.textContent = `Book with free VIP perks · ${money(best.total)} ↗`;
+        if (book) { book.href = best.url; book.hidden = false; book.textContent = `Book VIP perks rate · ${money(best.total)} ↗`; }
+        pb.textContent = `VIP perks rate · ${money(best.total)} total ↗`;
         if (btn) btn.hidden = true;
-        txt.textContent = `${money(best.total)} total for your dates · ${best.room}${perks ? " · Includes: " + perks : ""}${cxl ? " · Free cancellation until " + cxl : ""}. This can be more than Booking.com, so compare both.`;
+        txt.innerHTML = ""; const big = document.createElement("strong"); big.textContent = `${money(best.total)} total for your dates`; txt.appendChild(big); const det = document.createElement("span"); det.textContent = ` · ${best.room}${perks ? " · Includes: " + perks : ""}${cxl ? " · Free cancellation until " + cxl : ""}`; txt.appendChild(det);
       } catch (_) { txt.textContent = "Live perks prices aren't available right now. The perks button still opens WhataHotel!."; }
     };
     document.getElementById("whLiveBtn")?.addEventListener("click", () => { window.__whLiveOn = true; window.__whFetch(); });
     // live perks price loads by itself once the price box is on screen (one small call per visit)
     (() => {
       const box = document.getElementById("whLive");
-      if (!box || !("IntersectionObserver" in window)) return;
+      if (!box) return;
+      if (!("IntersectionObserver" in window)) { window.__whLiveOn = true; window.__whFetch(); return; }
       const io = new IntersectionObserver((es) => {
         if (es.some((e) => e.isIntersecting)) { io.disconnect(); window.__whLiveOn = true; window.__whFetch(); }
       }, { rootMargin: "200px" });
@@ -746,7 +754,7 @@
         if (rateStatus) rateStatus.textContent = "Unable to check live rate right now — click Booking.com above with your dates pre-filled.";
       } finally {
         rateBtn.disabled = false;
-        rateBtn.textContent = "Check Live Rate";
+        rateBtn.textContent = "Check live rates";
       }
     });
 

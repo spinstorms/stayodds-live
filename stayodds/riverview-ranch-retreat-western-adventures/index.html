@@ -27,7 +27,7 @@
   <script>if(window.self!==window.top||location.search.includes("embed=1"))document.documentElement.classList.add("is-embedded");</script>
   <style>.site-header{background:#071323!important;}html.is-embedded .site-header,html.is-embedded .site-footer,html.is-embedded .hub-back-link{display:none!important;}</style>
   <link rel="stylesheet" href="/assets/styles.min.css?v=48" />
-  <link rel="stylesheet" href="/assets/stayodds-hotel.css?v=16" />
+  <link rel="stylesheet" href="/assets/stayodds-hotel.css?v=18" />
   <script data-goatcounter="https://stayodds.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <script type="text/javascript">
       (function(c,l,a,r,i,t,y){
@@ -65,7 +65,7 @@
     })();
   </script>
   <link rel="stylesheet" href="/assets/stayodds-light.css?v=31" />
-  <script src="/assets/stayodds-i18n.js?v=925dc4c65f" defer></script>
+  <script src="/assets/stayodds-i18n.js?v=052c2125ae" defer></script>
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/stayodds-key-icon-48.png" />
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/stayodds-key-icon-96.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/stayodds-key-icon-192.png" />
@@ -188,7 +188,7 @@
             
             
           </div>
-          
+          <div class="so2-photos" data-photos='[&quot;/assets/card-photos/riverview-ranch-retreat-western-adventures.webp?v=169&quot;, &quot;https://helvik.s3.amazonaws.com/riverview-ranch/images/home-things.jpg&quot;, &quot;https://lucidcm.vfmii.com/95182/Hotel/61318/Image/6Q0on4orgECWCppGQiDJUQ_1.jpg.jpg?h=1080&amp;w=1920&quot;, &quot;https://lucidcm.vfmii.com/95182/Hotel/61318/Image/bLtqXSEFgk62xl5248O6g_2.jpg.jpg?h=1080&amp;w=1920&quot;, &quot;https://lucidcm.vfmii.com/95182/Hotel/61318/Image/KzHvMB4E7EGNL0aascojqw_3.jpg.jpg?h=1080&amp;w=1920&quot;, &quot;https://lucidcm.vfmii.com/95182/Hotel/61318/Image/4Lk9gL9i70SStLHCy9gKDQ_25.jpg.jpg?h=1080&amp;w=1920&quot;, &quot;https://lucidcm.vfmii.com/95182/Hotel/61318/Image/Z72xxv7WREiw6NYNeZJf9A_4.jpg.jpg?h=1080&amp;w=1920&quot;, &quot;https://lucidcm.vfmii.com/95182/Hotel/61318/Image/zUtHa695iUujGwz87XvGA_5.jpg.jpg?h=1080&amp;w=1920&quot;, &quot;https://lucidcm.vfmii.com/95182/Hotel/61318/Image/cIVKWJOyh0WC6ZVj5fcryQ_4H9A0015.jpg.jpg?h=1080&amp;w=1920&quot;, &quot;https://lucidcm.vfmii.com/95182/Hotel/61318/Image/1V9uTa7G60aURyQagk3WQ_4H9A0268.jpg.jpg?h=1080&amp;w=1920&quot;]' data-name="Riverview Ranch Retreat &amp; Western Adventures"><button type="button" class="so2-ph" data-ph="1" aria-label="Riverview Ranch Retreat &amp; Western Adventures, open photo 2"><img src="https://helvik.s3.amazonaws.com/riverview-ranch/images/home-things.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></button><button type="button" class="so2-ph" data-ph="2" aria-label="Riverview Ranch Retreat &amp; Western Adventures, open photo 3"><img src="https://lucidcm.vfmii.com/95182/Hotel/61318/Image/6Q0on4orgECWCppGQiDJUQ_1.jpg.jpg?h=1080&amp;w=1920" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></button><button type="button" class="so2-ph" data-ph="3" aria-label="Riverview Ranch Retreat &amp; Western Adventures, open photo 4"><img src="https://lucidcm.vfmii.com/95182/Hotel/61318/Image/bLtqXSEFgk62xl5248O6g_2.jpg.jpg?h=1080&amp;w=1920" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" /></button><button type="button" class="so2-ph" data-ph="4" aria-label="Riverview Ranch Retreat &amp; Western Adventures, open photo 5"><img src="https://lucidcm.vfmii.com/95182/Hotel/61318/Image/KzHvMB4E7EGNL0aascojqw_3.jpg.jpg?h=1080&amp;w=1920" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" /><span class="so2-phmore">+5</span></button></div>
           
           
         </div>
@@ -238,13 +238,20 @@
                 <label><span>Guests</span>
                   <select id="detailAdults"><option value="1">1 Adult</option><option value="2" selected>2 Adults</option><option value="3">3 Adults</option><option value="4">4 Adults</option></select>
                 </label>
-                <button type="button" class="btn btn-outline date-rate-check-btn is-unavailable" id="detailLiveRateBtn" data-nuitee-id="">Check Live Rate</button>
-              </div>
-              <div class="date-rate-status" id="detailLiveRateStatus">
-                Select trip dates to pass them straight into Booking.com.
+                <button type="button" class="btn btn-outline date-rate-check-btn is-unavailable" id="detailLiveRateBtn" data-nuitee-id="">Check live rates</button>
               </div>
             </div>
-            
+            <div class="so2-rate-compare">
+              <div class="so2-rate-card is-std">
+                <div class="so2-rate-kicker">Standard rate</div>
+                <div class="so2-rate-sub">Room only, booked on Booking.com or our partner sites</div>
+                <div class="date-rate-status" id="detailLiveRateStatus">
+                  Select trip dates to pass them straight into Booking.com.
+                </div>
+                <a class="so2-btn-price so2-rate-book" id="detailStdBook" href="https://stayodds.com/stayodds/riverview-ranch-retreat-western-adventures/" target="_blank" rel="sponsored noopener noreferrer" onclick="var b=document.getElementById('detailPrimaryBookingBtn');if(b)this.href=b.href;">Book standard rate &nearr;</a>
+              </div>
+              
+            </div>
           </section>
           <div class="detail-ota-strip" aria-label="Compare booking platforms and trip extras">
             <span class="detail-ota-label">Compare partners:</span>
@@ -592,7 +599,7 @@
       if (pickedEl) pickedEl.textContent = ci && co && co > ci ? `${shortD(new Date(ci + "T12:00"))} – ${shortD(new Date(co + "T12:00"))} · ${nights(ci, co)} night${nights(ci, co) === 1 ? "" : "s"}` : "";
       if (bookBtn && ci && co && co > ci) {
         const priceTxt = bookBtn.dataset.label || (bookBtn.dataset.label = bookBtn.textContent.replace(/\s*↗\s*$/, ""));
-        bookBtn.textContent = `Check prices · ${shortD(new Date(ci + "T12:00"))}–${shortD(new Date(co + "T12:00"))} ↗`;
+        bookBtn.textContent = `${document.getElementById("detailPerksBtn") ? "Standard rate" : "Check prices"} · ${shortD(new Date(ci + "T12:00"))}–${shortD(new Date(co + "T12:00"))} ↗`;
         bookBtn.title = priceTxt;
       }
       try { localStorage.setItem("so_dates", JSON.stringify({ ci, co, ad: adEl?.value || "2" })); } catch (_) {}
@@ -638,17 +645,18 @@
         const perks = String(best.perks || "").replace(/(WhataHotel!\s*)+/g, "WhataHotel! ").trim();
         const cxl = best.cancelBy ? new Date(best.cancelBy + "T12:00").toLocaleDateString("en-GB", { day: "numeric", month: "short" }) : "";
         pb.href = best.url;
-        if (book) { book.href = best.url; book.hidden = false; book.textContent = `Book with VIP perks · ${money(best.total)} ↗`; }
-        pb.textContent = `Book with free VIP perks · ${money(best.total)} ↗`;
+        if (book) { book.href = best.url; book.hidden = false; book.textContent = `Book VIP perks rate · ${money(best.total)} ↗`; }
+        pb.textContent = `VIP perks rate · ${money(best.total)} total ↗`;
         if (btn) btn.hidden = true;
-        txt.textContent = `${money(best.total)} total for your dates · ${best.room}${perks ? " · Includes: " + perks : ""}${cxl ? " · Free cancellation until " + cxl : ""}. This can be more than Booking.com, so compare both.`;
+        txt.innerHTML = ""; const big = document.createElement("strong"); big.textContent = `${money(best.total)} total for your dates`; txt.appendChild(big); const det = document.createElement("span"); det.textContent = ` · ${best.room}${perks ? " · Includes: " + perks : ""}${cxl ? " · Free cancellation until " + cxl : ""}`; txt.appendChild(det);
       } catch (_) { txt.textContent = "Live perks prices aren't available right now. The perks button still opens WhataHotel!."; }
     };
     document.getElementById("whLiveBtn")?.addEventListener("click", () => { window.__whLiveOn = true; window.__whFetch(); });
     // live perks price loads by itself once the price box is on screen (one small call per visit)
     (() => {
       const box = document.getElementById("whLive");
-      if (!box || !("IntersectionObserver" in window)) return;
+      if (!box) return;
+      if (!("IntersectionObserver" in window)) { window.__whLiveOn = true; window.__whFetch(); return; }
       const io = new IntersectionObserver((es) => {
         if (es.some((e) => e.isIntersecting)) { io.disconnect(); window.__whLiveOn = true; window.__whFetch(); }
       }, { rootMargin: "200px" });
@@ -737,7 +745,7 @@
         if (rateStatus) rateStatus.textContent = "Unable to check live rate right now — click Booking.com above with your dates pre-filled.";
       } finally {
         rateBtn.disabled = false;
-        rateBtn.textContent = "Check Live Rate";
+        rateBtn.textContent = "Check live rates";
       }
     });
 
@@ -957,6 +965,7 @@
     });
   </script>
   <script src="/assets/stayodds-rank-list.js?v=1" defer></script>
+  <script src="/assets/stayodds-photo-viewer.js?v=3" defer></script>
   <script src="/assets/stayodds-bands.js?v=1" defer></script>
   <script src="/assets/stayodds-trip-nav.js?v=4" defer></script>
 </body>
