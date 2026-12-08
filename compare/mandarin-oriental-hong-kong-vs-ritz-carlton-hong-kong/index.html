@@ -136,10 +136,12 @@
 .mu-rel a{display:block;padding:12px 14px;border:1px solid #EDE7DF;border-radius:14px;text-decoration:none;color:#1D1916;font-weight:700;background:#fff}
 .mu-faq dt{font-weight:800;margin-top:12px}.mu-faq dd{margin:4px 0 0}
 @media (max-width:640px){.mu-vs{grid-template-columns:1fr}.mu-mid{padding:2px 0}.mu-wins{grid-template-columns:1fr}.mu-h{min-height:190px}}
-@media (prefers-color-scheme:dark){.mu-verdict{background:#2a1d14;border-color:#7c2d12}.mu-tab th,.mu-tab td{border-color:#3a332c}.mu-tab th{color:#c9bfb4}.mu-wins div,.mu-rel a{background:#1f1b18;border-color:#3a332c;color:#f3ede6}}
+/* The page stays light in Dark Mode (like the rest of stayodds.com), so these boxes do too: a dark box with
+   dark text was unreadable on iPad (Oliver, 8 Dec 2026). */
+.mu-verdict p{color:#3b302a}.mu-tab td{color:#1D1916}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "StayOdds", "item": "https://stayodds.com/"}, {"@type": "ListItem", "position": 2, "name": "Hotel matchups", "item": "https://stayodds.com/matchups/"}, {"@type": "ListItem", "position": 3, "name": "Mandarin Oriental, Hong Kong vs The Ritz-Carlton, Hong Kong", "item": "https://stayodds.com/compare/mandarin-oriental-hong-kong-vs-ritz-carlton-hong-kong/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which is better, Mandarin Oriental, Hong Kong or The Ritz-Carlton, Hong Kong?", "acceptedAnswer": {"@type": "Answer", "text": "Mandarin Oriental, Hong Kong has the higher StayOdds score (94% against 92%), which combines verified guest reviews, published critics and our own filmed stays where we have one."}}, {"@type": "Question", "name": "Which has better guest reviews, Mandarin Oriental, Hong Kong or The Ritz-Carlton, Hong Kong?", "acceptedAnswer": {"@type": "Answer", "text": "The Ritz-Carlton, Hong Kong: 97/100 against 96/100 (14,217 and 15,226 reviews)."}}]}</script>  <link rel="stylesheet" href="/assets/stayodds-light.css?v=29" />
-  <script src="/assets/stayodds-i18n.js?v=09531b605e" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "StayOdds", "item": "https://stayodds.com/"}, {"@type": "ListItem", "position": 2, "name": "Hotel matchups", "item": "https://stayodds.com/matchups/"}, {"@type": "ListItem", "position": 3, "name": "Mandarin Oriental, Hong Kong vs The Ritz-Carlton, Hong Kong", "item": "https://stayodds.com/compare/mandarin-oriental-hong-kong-vs-ritz-carlton-hong-kong/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which is better, Mandarin Oriental, Hong Kong or The Ritz-Carlton, Hong Kong?", "acceptedAnswer": {"@type": "Answer", "text": "Mandarin Oriental, Hong Kong has the higher StayOdds score (94% against 92%), which combines verified guest reviews, published critics and our own filmed stays where we have one."}}, {"@type": "Question", "name": "Which has better guest reviews, Mandarin Oriental, Hong Kong or The Ritz-Carlton, Hong Kong?", "acceptedAnswer": {"@type": "Answer", "text": "The Ritz-Carlton, Hong Kong: 97/100 against 96/100 (14,217 and 15,226 reviews)."}}]}</script>  <link rel="stylesheet" href="/assets/stayodds-light.css?v=30" />
+  <script src="/assets/stayodds-i18n.js?v=802e5c8278" defer></script>
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/stayodds-key-icon-48.png" />
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/stayodds-key-icon-96.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/stayodds-key-icon-192.png" />
@@ -176,6 +178,10 @@
           <svg class="so-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="7.5" height="16" rx="1.8"/><rect x="13.5" y="4" width="7.5" height="16" rx="1.8"/></svg>
           Compare
         </a>
+        <a href="/matchups/" class="active">
+          <svg class="so-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4l-4 4 4 4M3 8h12M17 12l4 4-4 4M21 16H9"/></svg>
+          Head-to-head
+        </a>
         <a href="/hotels/">
           <svg class="so-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="2.75"/></svg>
           World Map
@@ -204,6 +210,7 @@
       <a href="/reviews/">Hotel Reviews</a>
       <a href="/guides/">Travel Guides</a>
       <a href="/compare/?mode=compare">Compare VS &amp; Directory</a>
+      <a href="/matchups/">Head-to-head</a>
       <a href="/hotels/">Interactive World Map</a>
       <a href="/brands/">Brand Leaderboard</a>
       <a href="/lists/">Award Lists</a>
