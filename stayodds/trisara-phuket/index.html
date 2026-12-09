@@ -65,7 +65,7 @@
     })();
   </script>
   <link rel="stylesheet" href="/assets/stayodds-light.css?v=31" />
-  <script src="/assets/stayodds-i18n.js?v=eec84185a2" defer></script>
+  <script src="/assets/stayodds-i18n.js?v=f37f974585" defer></script>
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/stayodds-key-icon-48.png" />
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/stayodds-key-icon-96.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/stayodds-key-icon-192.png" />
@@ -570,6 +570,8 @@
     const bookBtn = document.getElementById("detailPrimaryBookingBtn");
     const rateBtn = document.getElementById("detailLiveRateBtn");
     const rateStatus = document.getElementById("detailLiveRateStatus");
+    const hasPerks = !!document.getElementById("detailPerksBtn");
+    const altRate = hasPerks ? "tap VIP perks rate above to check this stay on WhataHotel! (your dates are filled in)" : "click Check Live Rates on Booking.com above (your dates are already pre-filled)";
 
     const fmtDate = (d) => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
     const addDays = (d, n) => new Date(d.getFullYear(), d.getMonth(), d.getDate() + n);
@@ -738,6 +740,7 @@
       const ad = adEl?.value || "2";
       if (!nid) {
         // Not covered by live pricing: say so and point to where rates can be checked.
+        if (hasPerks) { window.__whLiveOn = true; if (window.__whFetch) window.__whFetch(); if (rateStatus) rateStatus.textContent = "Checking the VIP perks rate on WhataHotel! for your dates."; return; }
         if (rateStatus) rateStatus.innerHTML = "<span class=\"live-rate-note\"><strong>Live pricing isn&rsquo;t available<\/strong> for Trisara right now. Compare current rates on: <a href=\"https://www.booking.com/searchresults.html?ss=Trisara+Phuket\" target=\"_blank\" rel=\"sponsored noopener noreferrer\">Booking.com &nearr;<\/a> &bull; <a href=\"https://trip.tpx.lu/BbtDtE5w\" target=\"_blank\" rel=\"sponsored noopener noreferrer\">Trip.com &nearr;<\/a> &bull; <a href=\"https://agoda.tpx.lu/p5JSiiU0\" target=\"_blank\" rel=\"sponsored noopener noreferrer\">Agoda &nearr;<\/a> &bull; <a href=\"https://expedia.tpx.lu/9LHschol\" target=\"_blank\" rel=\"sponsored noopener noreferrer\">Expedia &nearr;<\/a> &bull; <a href=\"https://hotels.tpx.lu/2JsCNIZh\" target=\"_blank\" rel=\"sponsored noopener noreferrer\">Hotels.com &nearr;<\/a><\/span>";
         return;
       }
@@ -759,12 +762,12 @@
             if (window.soPriceWatch) window.soPriceWatch.button(rateStatus, { id: "trisara-phuket", name: "Trisara", nid, ci, co, ad, start: Math.round(Number(r.total)), photo: "" });
           }
         } else if (data?.status === "cap_reached") {
-          if (rateStatus) rateStatus.textContent = "Daily live-rate quota reached — click Check Live Rates on Booking.com above (your dates are already pre-filled).";
+          if (rateStatus) rateStatus.textContent = "Daily live-rate quota reached, " + altRate + ".";
         } else {
-          if (rateStatus) rateStatus.textContent = "No instant partner rooms returned for those exact dates — click Check Live Rates on Booking.com above (dates pre-filled).";
+          if (rateStatus) rateStatus.textContent = "No instant rooms returned for those exact dates, " + altRate + ".";
         }
       } catch (_) {
-        if (rateStatus) rateStatus.textContent = "Unable to check live rate right now — click Booking.com above with your dates pre-filled.";
+        if (rateStatus) rateStatus.textContent = "Unable to check live rate right now, " + altRate + ".";
       } finally {
         rateBtn.disabled = false;
         rateBtn.textContent = "Check live rates";

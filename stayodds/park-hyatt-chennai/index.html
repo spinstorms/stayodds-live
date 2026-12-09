@@ -65,7 +65,7 @@
     })();
   </script>
   <link rel="stylesheet" href="/assets/stayodds-light.css?v=31" />
-  <script src="/assets/stayodds-i18n.js?v=eec84185a2" defer></script>
+  <script src="/assets/stayodds-i18n.js?v=f37f974585" defer></script>
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/stayodds-key-icon-48.png" />
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/stayodds-key-icon-96.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/stayodds-key-icon-192.png" />
@@ -208,7 +208,7 @@
           
           <div class="so2-score"><div class="so2-ring"><div><b>91%</b><span>StayOdds</span></div></div><div class="so2-verdict"><strong>A great stay, rated 91/100 by guests, but India has better-rated options at this price.</strong><span>Built from 13,779 guest reviews. No published critic score yet.</span></div></div>
           <div class="so2-actions has-perks">
-            <a class="so2-btn-perks" id="detailPerksBtn" data-wh-id="3453" data-wh-name="Park Hyatt Chennai" data-wh-city="Chennai" data-wh-loc="Chennai" href="https://www.whatahotel.com/booking/showRates.cfm?hotelID=3453&amp;guests=2&amp;checkIn=2027-02-07&amp;checkOut=2027-02-08&amp;referCode=uncharted" target="_blank" rel="sponsored noopener noreferrer" title="Book through WhataHotel! for free extra perks; hotel points still count">VIP perks rate &nearr;</a><p class="so2-perks-note">The VIP perks rate adds extras like breakfast and can cost more than the standard rate. <a href="#so2-dates">Compare both for your dates</a> · <a href="/perks/">All hotels with perks</a></p>
+            <a class="so2-btn-perks" id="detailPerksBtn" data-wh-id="3453" data-wh-name="Park Hyatt Chennai" data-wh-city="Chennai" data-wh-loc="Chennai" href="https://www.whatahotel.com/booking/showRates.cfm?hotelID=3453&amp;guests=2&amp;checkIn=2027-02-07&amp;checkOut=2027-02-08&amp;referCode=uncharted" target="_blank" rel="sponsored noopener noreferrer" title="Book through WhataHotel! for free extra perks; hotel points still count">VIP perks rate &nearr;</a><p class="so2-perks-note">The VIP perks rate adds extras like breakfast and hotel credit. <a href="#so2-dates">Compare both for your dates</a> · <a href="/perks/">All hotels with perks</a></p>
             <a class="so2-btn-price" id="detailPrimaryBookingBtn" data-base-url="https://stayodds.com/stayodds/park-hyatt-chennai/" href="https://stayodds.com/stayodds/park-hyatt-chennai/" target="_blank" rel="sponsored noopener noreferrer">Standard rate · from £125 &nearr;</a>
             <div class="so2-actions-secondary">
               
@@ -570,6 +570,8 @@
     const bookBtn = document.getElementById("detailPrimaryBookingBtn");
     const rateBtn = document.getElementById("detailLiveRateBtn");
     const rateStatus = document.getElementById("detailLiveRateStatus");
+    const hasPerks = !!document.getElementById("detailPerksBtn");
+    const altRate = hasPerks ? "tap VIP perks rate above to check this stay on WhataHotel! (your dates are filled in)" : "click Check Live Rates on Booking.com above (your dates are already pre-filled)";
 
     const fmtDate = (d) => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
     const addDays = (d, n) => new Date(d.getFullYear(), d.getMonth(), d.getDate() + n);
@@ -738,6 +740,7 @@
       const ad = adEl?.value || "2";
       if (!nid) {
         // Not covered by live pricing: say so and point to where rates can be checked.
+        if (hasPerks) { window.__whLiveOn = true; if (window.__whFetch) window.__whFetch(); if (rateStatus) rateStatus.textContent = "Checking the VIP perks rate on WhataHotel! for your dates."; return; }
         if (rateStatus) rateStatus.innerHTML = "<span class=\"live-rate-note\"><strong>Live pricing isn&rsquo;t available<\/strong> for Park Hyatt Chennai right now. Compare current rates on: <a href=\"https://stayodds.com/stayodds/park-hyatt-chennai/\" target=\"_blank\" rel=\"sponsored noopener noreferrer\">Booking.com &nearr;<\/a> &bull; <a href=\"https://trip.tpx.lu/BbtDtE5w\" target=\"_blank\" rel=\"sponsored noopener noreferrer\">Trip.com &nearr;<\/a> &bull; <a href=\"https://agoda.tpx.lu/p5JSiiU0\" target=\"_blank\" rel=\"sponsored noopener noreferrer\">Agoda &nearr;<\/a> &bull; <a href=\"https://expedia.tpx.lu/9LHschol\" target=\"_blank\" rel=\"sponsored noopener noreferrer\">Expedia &nearr;<\/a> &bull; <a href=\"https://hotels.tpx.lu/2JsCNIZh\" target=\"_blank\" rel=\"sponsored noopener noreferrer\">Hotels.com &nearr;<\/a><\/span>";
         return;
       }
@@ -759,12 +762,12 @@
             if (window.soPriceWatch) window.soPriceWatch.button(rateStatus, { id: "park-hyatt-chennai", name: "Park Hyatt Chennai", nid, ci, co, ad, start: Math.round(Number(r.total)), photo: "" });
           }
         } else if (data?.status === "cap_reached") {
-          if (rateStatus) rateStatus.textContent = "Daily live-rate quota reached — click Check Live Rates on Booking.com above (your dates are already pre-filled).";
+          if (rateStatus) rateStatus.textContent = "Daily live-rate quota reached, " + altRate + ".";
         } else {
-          if (rateStatus) rateStatus.textContent = "No instant partner rooms returned for those exact dates — click Check Live Rates on Booking.com above (dates pre-filled).";
+          if (rateStatus) rateStatus.textContent = "No instant rooms returned for those exact dates, " + altRate + ".";
         }
       } catch (_) {
-        if (rateStatus) rateStatus.textContent = "Unable to check live rate right now — click Booking.com above with your dates pre-filled.";
+        if (rateStatus) rateStatus.textContent = "Unable to check live rate right now, " + altRate + ".";
       } finally {
         rateBtn.disabled = false;
         rateBtn.textContent = "Check live rates";
