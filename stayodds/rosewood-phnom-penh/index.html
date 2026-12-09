@@ -65,7 +65,7 @@
     })();
   </script>
   <link rel="stylesheet" href="/assets/stayodds-light.css?v=31" />
-  <script src="/assets/stayodds-i18n.js?v=fbcd81bfcf" defer></script>
+  <script src="/assets/stayodds-i18n.js?v=4afb7c0e05" defer></script>
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/stayodds-key-icon-48.png" />
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/stayodds-key-icon-96.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/stayodds-key-icon-192.png" />
@@ -208,7 +208,7 @@
           
           <div class="so2-score"><div class="so2-ring"><div><b>89%</b><span>StayOdds</span></div></div><div class="so2-verdict"><strong>A very good stay, but Cambodia has better-rated options at this price.</strong><span>Built from 2,202 guest reviews (65%) and 1 published critic (35%).</span></div></div>
           <div class="so2-actions has-perks">
-            <a class="so2-btn-perks" id="detailPerksBtn" data-wh-id="3481" data-wh-name="Rosewood Phnom Penh" data-wh-city="Phnom Penh" href="https://www.whatahotel.com/booking/showRates.cfm?hotelID=3481&amp;guests=2&amp;checkIn=2027-02-07&amp;checkOut=2027-02-08&amp;referCode=uncharted" target="_blank" rel="sponsored noopener noreferrer" title="Book through WhataHotel! for free extra perks; hotel points still count">VIP perks rate &nearr;</a><p class="so2-perks-note">The VIP perks rate adds extras like breakfast and can cost more than the standard rate. <a href="#so2-dates">Compare both for your dates</a> · <a href="/perks/">All hotels with perks</a></p>
+            <a class="so2-btn-perks" id="detailPerksBtn" data-wh-id="3481" data-wh-name="Rosewood Phnom Penh" data-wh-city="Phnom Penh" data-wh-loc="Phnom Penh" href="https://www.whatahotel.com/booking/showRates.cfm?hotelID=3481&amp;guests=2&amp;checkIn=2027-02-07&amp;checkOut=2027-02-08&amp;referCode=uncharted" target="_blank" rel="sponsored noopener noreferrer" title="Book through WhataHotel! for free extra perks; hotel points still count">VIP perks rate &nearr;</a><p class="so2-perks-note">The VIP perks rate adds extras like breakfast and can cost more than the standard rate. <a href="#so2-dates">Compare both for your dates</a> · <a href="/perks/">All hotels with perks</a></p>
             <a class="so2-btn-price" id="detailPrimaryBookingBtn" data-base-url="https://www.booking.com/searchresults.html?ss=Rosewood+Phnom+Penh+Phnom+Penh" href="https://www.booking.com/searchresults.html?ss=Rosewood+Phnom+Penh+Phnom+Penh" target="_blank" rel="sponsored noopener noreferrer">Standard rate · from £235 &nearr;</a>
             <div class="so2-actions-secondary">
               
@@ -637,9 +637,17 @@
       if (!pb || !txt || !(ci && co && co > ci)) return;
       txt.textContent = "Checking live perks prices…";
       try {
-        const q = new URLSearchParams({ id: pb.dataset.whId, name: pb.dataset.whName || "", city: pb.dataset.whCity || "", checkin: ci, checkout: co, adults: ad });
-        const r = await fetch("https://yfupehkygkkccybefuam.supabase.co/functions/v1/whatahotel-rates?" + q.toString());
-        const d = r.ok ? await r.json() : null;
+        // WhataHotel! looks hotels up by name + a place. Our first location part is often a neighbourhood or island, so try the
+        // other parts too (country first), and stop at the first one that returns rates (usually one call).
+        const parts = String(pb.dataset.whLoc || pb.dataset.whCity || "").split(",").map((x) => x.trim()).filter(Boolean);
+        const tries = Array.from(new Set(parts.length > 1 ? [...parts.slice(1).reverse(), parts[0]] : parts));
+        let d = null;
+        for (const place of tries.slice(0, 4)) {
+          const q = new URLSearchParams({ id: pb.dataset.whId, name: pb.dataset.whName || "", city: place, checkin: ci, checkout: co, adults: ad });
+          const r = await fetch("https://yfupehkygkkccybefuam.supabase.co/functions/v1/whatahotel-rates?" + q.toString());
+          d = r.ok ? await r.json() : null;
+          if (d && d.rates && d.rates[0]) break;
+        }
         const best = d && d.rates && d.rates[0];
         if (!best) { txt.textContent = "No live perks rate came back for these dates. The perks button still opens WhataHotel! to check."; return; }
         const cur = { USD: "$", EUR: "€", GBP: "£" }[best.currency] || (best.currency + " ");
