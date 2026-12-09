@@ -65,7 +65,7 @@
     })();
   </script>
   <link rel="stylesheet" href="/assets/stayodds-light.css?v=31" />
-  <script src="/assets/stayodds-i18n.js?v=bf70aa1680" defer></script>
+  <script src="/assets/stayodds-i18n.js?v=3f100796a0" defer></script>
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/stayodds-key-icon-48.png" />
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/stayodds-key-icon-96.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/stayodds-key-icon-192.png" />
@@ -253,6 +253,7 @@
               
             </div>
           </section>
+          <section id="soScout" aria-label="Rate Scout: cheapest dates" data-nid="lp65580abd" data-wh-id="" data-wh-name="InterContinental Khao Yai Resort" data-wh-loc="Nakhon Ratchasima, Thailand"></section>
           <div class="detail-ota-strip" aria-label="Compare booking platforms and trip extras">
             <span class="detail-ota-label">Compare partners:</span>
             <a href="https://expedia.tpx.lu/9LHschol" target="_blank" rel="sponsored noopener noreferrer">Expedia &nearr;</a>
@@ -500,6 +501,7 @@
   <script src="/assets/stayodds-feedback.js?v=4" defer></script>
   <script src="/assets/stayodds-video.js?v=2" defer></script>
   <script src="/assets/stayodds-price-watch.js?v=1" defer></script>
+  <script src="/assets/stayodds-rate-scout.js?v=1" defer></script>
   <script>
     document.querySelectorAll("[data-open-tab]").forEach(function (a) {
       a.addEventListener("click", function (e) {
@@ -670,7 +672,7 @@
         if (book) { book.href = best.url; book.hidden = false; book.textContent = `Book VIP perks rate · ${money(best.total)} ↗`; }
         pb.textContent = `VIP perks rate · ${money(best.total)} total ↗`;
         if (btn) btn.hidden = true;
-        txt.innerHTML = ""; const big = document.createElement("strong"); big.textContent = `${money(best.total)} total for your dates`; txt.appendChild(big); const det = document.createElement("span"); det.textContent = ` · ${best.room}${perks ? " · Includes: " + perks : ""}${cxl ? " · Free cancellation until " + cxl : ""}${charged ? " · Charged by WhataHotel! as " + charged : ""}`; txt.appendChild(det);
+        txt.innerHTML = ""; const big = document.createElement("strong"); big.textContent = `${money(best.total)} total for your dates`; txt.appendChild(big); const det = document.createElement("span"); det.textContent = ` · ${best.room}${perks ? " · Includes: " + perks : ""}${cxl ? " · Free cancellation until " + cxl : ""}${charged ? " · A close guide at today's exchange rate: click through for the exact amount" : ""}`; txt.appendChild(det);
       } catch (_) { txt.textContent = "Live perks prices aren't available right now. The perks button still opens WhataHotel!."; }
     };
     document.getElementById("whLiveBtn")?.addEventListener("click", () => { window.__whLiveOn = true; window.__whFetch(); });
