@@ -65,7 +65,7 @@
     })();
   </script>
   <link rel="stylesheet" href="/assets/stayodds-light.css?v=31" />
-  <script src="/assets/stayodds-i18n.js?v=5f6f74362e" defer></script>
+  <script src="/assets/stayodds-i18n.js?v=80adc0dae1" defer></script>
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/stayodds-key-icon-48.png" />
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/stayodds-key-icon-96.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/stayodds-key-icon-192.png" />
@@ -225,7 +225,7 @@
           
         </div>
       </section>
-      <div class="so3-stack"><section class="so3-group" id="guest-scores"><div class="so3-head"><h2>Guests</h2><p>Not enough reviews. We show a guest score only from 20+ reviews.</p></div><div class="so3-list"></div></section><section class="so3-group" id="takeaways"><div class="so3-head"><h2>Key takeaways</h2></div><div class="so3-list"><div class="so3-take is-love"><h3>Why guests love it</h3><p>Walker Hotel Index: 29/50 (Ambiance 7.5/10, Room 6/10, Dining 5/10, Service 4.5/10, It-Factor 6/10).</p></div></div></section></div>
+      <div class="so3-stack"><section class="so3-group" id="guest-scores"><div class="so3-head"><h2>Guests</h2><p>Not enough reviews. We show a guest score only from 20+ reviews.</p></div><div class="so3-list"></div></section><section class="so3-group" id="takeaways"><div class="so3-head"><h2>Key takeaways</h2></div><div class="so3-list"><div class="so3-take is-love"><h3>Why guests love it</h3><p>Walker Hotel Index: 29/50 (Ambiance 7.5/10, Room 6/10, Dining 5/10, Service 4.5/10, It-Factor 6/10).</p></div><div class="so3-take is-know"><h3>Know before you book</h3><p>The Walker Hotel Index scored it 29/50, with service at 4.5/10, and could not recommend it in its current state. Another reviewer felt signing for every meal and drink was at odds with the price.</p></div></div></section></div>
       
           <section class="so2-dates" id="so2-dates" aria-label="Choose your dates">
             <div class="so2-dates-head"><strong>When are you going?</strong><span id="soDatesPicked"></span></div>
@@ -978,7 +978,7 @@
       showMapsFallback("");
     }
 
-    const shareCardState = {"hotel": {"id": "four-seasons-yacht-i", "name": "Four Seasons I (Luxury Yacht)", "location": "Mediterranean Cruise", "country": "Monaco", "brand": "Four Seasons Yachts", "priceRange": "", "standout": "Walker Hotel Index: 29/50 (Ambiance 7.5/10, Room 6/10, Dining 5/10, Service 4.5/10, It-Factor 6/10).", "watchOut": "", "keyFacts": {"poolHeating": "", "beachOrReef": "", "renovationYear": null, "transferLogistics": ""}, "thumbnail": "assets/thumbs/four-seasons-yacht-i.webp", "cardPhoto": "", "videoId": "", "coverageType": "Global Directory", "propertyStatus": {"operatingStatus": "Open", "renovationsExtensions": "", "nearbyConstruction": "", "sourceUrl": "", "sourceNote": "", "verifiedAt": ""}}, "odds": {"greatStayOdds": 58, "statusBadge": "Critics & awards only", "tierLabel": "Global Directory", "firstHand": false, "visited": false, "personalScoreLabel": null, "critic100": 58, "scoredEditorial": [{"sourceName": "Walker Hotel Index (Ryan Walker)", "rawScore": "29/50", "normalized100": 58}], "unverifiedEditorial": [], "editorialCount": 1, "youtubeCount": 3, "verifiedGuest": null, "officialAwards": [], "opinionGap": {"title": "Critics & Awards vs. Real Guest Score", "headline": "Critics & awards only.", "deltaLabel": "—"}}};
+    const shareCardState = {"hotel": {"id": "four-seasons-yacht-i", "name": "Four Seasons I (Luxury Yacht)", "location": "Mediterranean Cruise", "country": "Monaco", "brand": "Four Seasons Yachts", "priceRange": "", "standout": "Walker Hotel Index: 29/50 (Ambiance 7.5/10, Room 6/10, Dining 5/10, Service 4.5/10, It-Factor 6/10).", "watchOut": "The Walker Hotel Index scored it 29/50, with service at 4.5/10, and could not recommend it in its current state. Another reviewer felt signing for every meal and drink was at odds with the price.", "keyFacts": {"poolHeating": "", "beachOrReef": "", "renovationYear": null, "transferLogistics": ""}, "thumbnail": "assets/thumbs/four-seasons-yacht-i.webp", "cardPhoto": "", "videoId": "", "coverageType": "Global Directory", "propertyStatus": {"operatingStatus": "Open", "renovationsExtensions": "", "nearbyConstruction": "", "sourceUrl": "", "sourceNote": "", "verifiedAt": ""}}, "odds": {"greatStayOdds": 58, "statusBadge": "Critics & awards only", "tierLabel": "Global Directory", "firstHand": false, "visited": false, "personalScoreLabel": null, "critic100": 58, "scoredEditorial": [{"sourceName": "Walker Hotel Index (Ryan Walker)", "rawScore": "29/50", "normalized100": 58}], "unverifiedEditorial": [], "editorialCount": 1, "youtubeCount": 3, "verifiedGuest": null, "officialAwards": [], "opinionGap": {"title": "Critics & Awards vs. Real Guest Score", "headline": "Critics & awards only.", "deltaLabel": "—"}}};
     document.getElementById("shareHotelCardBtn")?.addEventListener("click", async () => {
       const mod = await import("/assets/stayodds-share-card.js?v=12");
       mod.openSingleHotelShareModal(shareCardState.hotel, shareCardState.odds);
