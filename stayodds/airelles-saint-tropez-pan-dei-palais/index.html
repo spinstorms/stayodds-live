@@ -27,7 +27,7 @@
   <script>if(window.self!==window.top||location.search.includes("embed=1"))document.documentElement.classList.add("is-embedded");</script>
   <style>.site-header{background:#071323!important;}html.is-embedded .site-header,html.is-embedded .site-footer,html.is-embedded .hub-back-link{display:none!important;}</style>
   <link rel="stylesheet" href="/assets/styles.min.css?v=48" />
-  <link rel="stylesheet" href="/assets/stayodds-hotel.css?v=20" />
+  <link rel="stylesheet" href="/assets/stayodds-hotel.css?v=21" />
   <script data-goatcounter="https://stayodds.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <script type="text/javascript">
       (function(c,l,a,r,i,t,y){
@@ -65,7 +65,7 @@
     })();
   </script>
   <link rel="stylesheet" href="/assets/stayodds-light.css?v=31" />
-  <script src="/assets/stayodds-i18n.js?v=c30db79193" defer></script>
+  <script src="/assets/stayodds-i18n.js?v=00166e46d5" defer></script>
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/stayodds-key-icon-48.png" />
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/stayodds-key-icon-96.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/stayodds-key-icon-192.png" />
@@ -241,8 +241,10 @@
                 <button type="button" class="btn btn-outline date-rate-check-btn" id="detailLiveRateBtn" data-nuitee-id="lpd40fe">Check live rates</button>
               </div>
             </div>
-            <div class="so2-rate-compare">
-              <div class="so2-rate-card is-std">
+            <div class="so2-rate-compare" id="soRateCompare">
+              
+              
+              <div class="so2-rate-card is-std" id="soStdCard">
                 <div class="so2-rate-kicker">Standard rate</div>
                 <details class="so2-rate-more"><summary>What is included</summary><div class="so2-rate-sub">Room only, booked on Booking.com or our partner sites</div></details>
                 <div class="date-rate-status" id="detailLiveRateStatus">
@@ -634,6 +636,23 @@
 
     // Live WhataHotel! perks price: only after the visitor asks (button), then it follows their dates.
     // Small answers (about 1 KB) from our Supabase function, cached 30 minutes, to keep egress tiny.
+    // Oliver 10 Dec 2026, same rule as the app: the VIP perks rate leads. When it costs the same as or less than the
+    // standard rate (within £4) both sit side by side; otherwise, or until both prices are known, VIP shows alone and
+    // the standard rate waits in a drop-down underneath with its price.
+    window.__soArrange = function () {
+      const box = document.getElementById("soRateCompare"), card = document.getElementById("soStdCard");
+      const more = document.getElementById("soStdMore"), sum = document.getElementById("soStdSum");
+      if (!box || !card || !more) return;
+      const p = window.__soPerksGBP, st = window.__soStdGBP;
+      const side = p != null && st != null && st - p >= -4;
+      box.classList.toggle("is-vip-only", !side);
+      if (side && card.parentElement === more) box.appendChild(card);
+      if (!side && card.parentElement !== more) more.appendChild(card);
+      more.hidden = side;
+      if (sum) sum.textContent = st != null ? `Standard rate, room only · £${Math.round(st).toLocaleString("en-GB")} total` : "Standard rate, room only";
+      const heroStd = document.getElementById("detailPrimaryBookingBtn");
+      if (heroStd && document.getElementById("detailPerksBtn")) heroStd.hidden = !side;
+    };
     window.__whFetch = async function () {
       const pb = document.getElementById("detailPerksBtn"), txt = document.getElementById("whLiveTxt");
       const btn = document.getElementById("whLiveBtn"), book = document.getElementById("whLiveBook");
@@ -653,7 +672,7 @@
           if (d && d.rates && d.rates[0]) break;
         }
         const best = d && d.rates && d.rates[0];
-        if (!best) { txt.textContent = "No live perks rate came back for these dates. The perks button still opens WhataHotel! to check."; return; }
+        if (!best) { window.__soPerksGBP = null; window.__soArrange(); txt.textContent = "No live perks rate came back for these dates. The perks button still opens WhataHotel! to check."; return; }
         // WhataHotel! often quotes in US$ or €. The standard rate beside it is in £, so show the perks rate in £ too
         // (approximate, today's ECB rate from the free Frankfurter API) and keep what WhataHotel! charges small.
         const sym = { USD: "US$", EUR: "€", GBP: "£" };
@@ -670,6 +689,8 @@
         const charged = gbp != null ? fmt(best.currency, best.total) : "";
         const perks = String(best.perks || "").replace(/(WhataHotel!\s*)+/g, "WhataHotel! ").trim();
         const cxl = best.cancelBy ? new Date(best.cancelBy + "T12:00").toLocaleDateString("en-GB", { day: "numeric", month: "short" }) : "";
+        window.__soPerksGBP = gbp != null ? gbp : (best.currency === "GBP" ? Number(best.total) : null);
+        window.__soArrange();
         pb.href = best.url;
         if (book) { book.href = best.url; book.hidden = false; book.textContent = `Book VIP perks rate · ${money(best.total)} ↗`; }
         pb.textContent = `VIP perks rate · ${money(best.total)} total ↗`;
@@ -758,6 +779,8 @@
         const res = await fetch(url, { headers: { Accept: "application/json" } });
         const data = await res.json();
         const r = data?.rates?.[nid];
+        window.__soStdGBP = r && r.total ? Number(r.total) : null;
+        if (window.__soArrange) window.__soArrange();
         if (r && r.perNight) {
           if (rateStatus) {
             rateStatus.innerHTML = `<strong style="color:#0f766e;">Live Rate (${ci} → ${co}): £${Number(r.perNight).toLocaleString("en-GB")}/nt</strong> (£${Number(r.total).toLocaleString("en-GB")} total for ${r.nights} nt${r.refundable ? " • Refundable" : ""})`;
