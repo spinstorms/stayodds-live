@@ -1,0 +1,26 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "28FL3NRRMJ.com.stayodds.app"
+        ],
+        "components": [
+          {
+            "/": "/stayodds/?*",
+            "comment": "hotel pages: the app opens the hotel"
+          },
+          {
+            "/": "/hotel/?*",
+            "comment": "older share links from the app"
+          }
+        ]
+      }
+    ]
+  },
+  "appclips": {
+    "apps": [
+      "28FL3NRRMJ.com.stayodds.app.Clip"
+    ]
+  }
+}
