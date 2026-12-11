@@ -65,7 +65,7 @@
     })();
   </script>
   <link rel="stylesheet" href="/assets/stayodds-light.css?v=31" />
-  <script src="/assets/stayodds-i18n.js?v=ff332c827a" defer></script>
+  <script src="/assets/stayodds-i18n.js?v=7c41233d12" defer></script>
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/stayodds-key-icon-48.png" />
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/stayodds-key-icon-96.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/stayodds-key-icon-192.png" />
@@ -289,7 +289,7 @@
       <section class="so2-tabs" data-so2-tabs id="more-reviews">
         <div class="so2-tablist" role="tablist">
           <button type="button" role="tab" aria-selected="true" data-tab="comments">Guest comments</button>
-          <button type="button" role="tab" aria-selected="false" data-tab="reviews">Reviews, awards &amp; videos <span class="so2-count">1</span></button>
+          <button type="button" role="tab" aria-selected="false" data-tab="reviews">Reviews, awards &amp; videos <span class="so2-count">4</span></button>
           <button type="button" role="tab" aria-selected="false" data-tab="nearby">Compare nearby</button>
           <button type="button" role="tab" aria-selected="false" data-tab="score">How the score works</button>
         </div>
@@ -337,10 +337,10 @@
           <div class="detail-panel">
             <div class="detail-panel-head">
               <h3>Linked YouTube Video Reviews</h3>
-              <span class="tag">0 linked</span>
+              <span class="tag">3 linked</span>
             </div>
             <div class="channel-breakdown-list" style="margin-top:12px;">
-              <p class="detail-panel-sub">No video tours linked yet — we only feature full hotel walkthroughs we have personally checked.</p>
+              <article class="channel-row"><div class="channel-row-head"><div><span class="tag">Review</span><h4><a href="https://www.youtube.com/watch?v=Oq3nGwgmelg" target="_blank" rel="noopener noreferrer">LoyaltyLobby ↗</a></h4></div></div><p class="channel-takeaway">Video: &quot;Hyatt Centric Cairo West, Egypt - Review of King Premium Suite 4314&quot;</p></article><article class="channel-row"><div class="channel-row-head"><div><span class="tag">Review</span><h4><a href="https://www.youtube.com/watch?v=Z5lXhNRCBAA" target="_blank" rel="noopener noreferrer">프로출장러 앤하우스티비 AnHouseTV ↗</a></h4></div></div><p class="channel-takeaway">Video: &quot;[Hotel Review] Hyatt Regency Cairo West | 하얏트 리젠시 카이로 웨스트&quot;</p></article><article class="channel-row"><div class="channel-row-head"><div><span class="tag">Review</span><h4><a href="https://www.youtube.com/watch?v=jEOZRupSlU8" target="_blank" rel="noopener noreferrer">Choi Choi Channel ↗</a></h4></div></div><p class="channel-takeaway">Video: &quot;【Hyatt Regency Cairo West】ピラミッド観光前夜におすすめ｜静かな滞在とピラミッドビュー / A Stay Before the Pyramids&quot;</p></article>
             </div>
           </div>
         </div>
@@ -1030,7 +1030,7 @@
       showMapsFallback("");
     }
 
-    const shareCardState = {"hotel": {"id": "hyatt-regency-cairo-west", "name": "Hyatt Regency Cairo West", "location": "Giza", "country": "Egypt", "brand": "Hyatt Regency", "priceRange": "", "standout": "Helpful staff • Clean and spacious rooms", "watchOut": "Smoking room issue • High prices for food and transfers", "keyFacts": {"poolHeating": "Heated pool confirmed", "beachOrReef": "", "renovationYear": null, "transferLogistics": ""}, "thumbnail": "assets/thumbs/hyatt-regency-cairo-west.webp", "cardPhoto": "", "videoId": "", "coverageType": "Global Directory", "propertyStatus": null}, "odds": {"greatStayOdds": 94, "statusBadge": "Guest scores combined", "tierLabel": "Global Directory", "firstHand": false, "visited": false, "personalScoreLabel": null, "critic100": null, "scoredEditorial": [], "unverifiedEditorial": [], "editorialCount": 1, "youtubeCount": 0, "verifiedGuest": {"rating": 9.4, "scale": 10}, "officialAwards": [], "opinionGap": {"title": "Critics & Awards vs. Real Guest Score", "headline": "Guest scores combined.", "deltaLabel": "—"}}};
+    const shareCardState = {"hotel": {"id": "hyatt-regency-cairo-west", "name": "Hyatt Regency Cairo West", "location": "Giza", "country": "Egypt", "brand": "Hyatt Regency", "priceRange": "", "standout": "Helpful staff • Clean and spacious rooms", "watchOut": "Smoking room issue • High prices for food and transfers", "keyFacts": {"poolHeating": "Heated pool confirmed", "beachOrReef": "", "renovationYear": null, "transferLogistics": ""}, "thumbnail": "assets/thumbs/hyatt-regency-cairo-west.webp", "cardPhoto": "", "videoId": "", "coverageType": "Global Directory", "propertyStatus": null}, "odds": {"greatStayOdds": 94, "statusBadge": "Guest scores combined", "tierLabel": "Global Directory", "firstHand": false, "visited": false, "personalScoreLabel": null, "critic100": null, "scoredEditorial": [], "unverifiedEditorial": [], "editorialCount": 1, "youtubeCount": 3, "verifiedGuest": {"rating": 9.4, "scale": 10}, "officialAwards": [], "opinionGap": {"title": "Critics & Awards vs. Real Guest Score", "headline": "Guest scores combined.", "deltaLabel": "—"}}};
     document.getElementById("shareHotelCardBtn")?.addEventListener("click", async () => {
       const mod = await import("/assets/stayodds-share-card.js?v=12");
       mod.openSingleHotelShareModal(shareCardState.hotel, shareCardState.odds);
