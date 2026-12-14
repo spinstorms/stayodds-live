@@ -65,7 +65,7 @@
     })();
   </script>
   <link rel="stylesheet" href="/assets/stayodds-light.css?v=31" />
-  <script src="/assets/stayodds-i18n.js?v=0d25cc2309" defer></script>
+  <script src="/assets/stayodds-i18n.js?v=06d7550577" defer></script>
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/stayodds-key-icon-48.png" />
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/stayodds-key-icon-96.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/stayodds-key-icon-192.png" />
@@ -798,7 +798,7 @@
         if (r && r.perNight) {
           if (rateStatus) {
             rateStatus.innerHTML = `<strong style="color:#0f766e;">Live Rate (${ci} → ${co}): £${Number(r.perNight).toLocaleString("en-GB")}/nt</strong> (£${Number(r.total).toLocaleString("en-GB")} total for ${r.nights} nt${r.refundable ? " • Refundable" : ""})`;
-            if (window.soPriceWatch) window.soPriceWatch.button(rateStatus, { id: "loggers-lodge", name: "Loggers Lodge", nid, ci, co, ad, start: Math.round(Number(r.total)), photo: "" });
+            if (window.soPriceWatch) window.soPriceWatch.button(rateStatus, { id: "loggers-lodge", name: "Loggers Lodge", nid, ci, co, ad, start: Math.round(Number(r.total)), photo: "/assets/card-photos/loggers-lodge.webp" });
           }
         } else if (data?.status === "cap_reached") {
           if (rateStatus) rateStatus.textContent = "Daily live-rate quota reached, " + altRate + ".";
@@ -1019,7 +1019,7 @@
       showMapsFallback("");
     }
 
-    const shareCardState = {"hotel": {"id": "loggers-lodge", "name": "Loggers Lodge", "location": "Harads", "country": "Sweden", "brand": "", "priceRange": "", "standout": "", "watchOut": "", "keyFacts": {"poolHeating": "", "beachOrReef": "", "renovationYear": null, "transferLogistics": ""}, "thumbnail": "assets/placeholders/default-stayodds.webp", "cardPhoto": "", "videoId": "", "coverageType": "Global Directory", "propertyStatus": null}, "odds": {"greatStayOdds": 90, "statusBadge": "Critics & awards only", "tierLabel": "Global Directory", "firstHand": false, "visited": false, "personalScoreLabel": null, "critic100": 90, "scoredEditorial": [{"sourceName": "The Telegraph", "rawScore": "9/10", "normalized100": 90}], "unverifiedEditorial": [], "editorialCount": 2, "youtubeCount": 0, "verifiedGuest": null, "officialAwards": [], "opinionGap": {"title": "Critics & Awards vs. Real Guest Score", "headline": "Critics & awards only.", "deltaLabel": "—"}}};
+    const shareCardState = {"hotel": {"id": "loggers-lodge", "name": "Loggers Lodge", "location": "Harads", "country": "Sweden", "brand": "", "priceRange": "", "standout": "", "watchOut": "", "keyFacts": {"poolHeating": "", "beachOrReef": "", "renovationYear": null, "transferLogistics": ""}, "thumbnail": "assets/placeholders/default-stayodds.webp", "cardPhoto": "assets/card-photos/loggers-lodge.webp", "videoId": "", "coverageType": "Global Directory", "propertyStatus": null}, "odds": {"greatStayOdds": 90, "statusBadge": "Critics & awards only", "tierLabel": "Global Directory", "firstHand": false, "visited": false, "personalScoreLabel": null, "critic100": 90, "scoredEditorial": [{"sourceName": "The Telegraph", "rawScore": "9/10", "normalized100": 90}], "unverifiedEditorial": [], "editorialCount": 2, "youtubeCount": 0, "verifiedGuest": null, "officialAwards": [], "opinionGap": {"title": "Critics & Awards vs. Real Guest Score", "headline": "Critics & awards only.", "deltaLabel": "—"}}};
     document.getElementById("shareHotelCardBtn")?.addEventListener("click", async () => {
       const mod = await import("/assets/stayodds-share-card.js?v=12");
       mod.openSingleHotelShareModal(shareCardState.hotel, shareCardState.odds);
