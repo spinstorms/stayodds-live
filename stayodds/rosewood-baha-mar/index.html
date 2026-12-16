@@ -65,7 +65,7 @@
     })();
   </script>
   <link rel="stylesheet" href="/assets/stayodds-light.css?v=31" />
-  <script src="/assets/stayodds-i18n.js?v=df2ab9697f" defer></script>
+  <script src="/assets/stayodds-i18n.js?v=2545e44473" defer></script>
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/stayodds-key-icon-48.png" />
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/stayodds-key-icon-96.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/stayodds-key-icon-192.png" />
@@ -1032,7 +1032,7 @@
 
     const shareCardState = {"hotel": {"id": "rosewood-baha-mar", "name": "Rosewood Baha Mar", "location": "Cable Beach, Nassau", "country": "Bahamas", "brand": "Rosewood Hotels & Resorts", "priceRange": "£850+/night", "standout": "Quiet, refined 226-room sanctuary tucked at the tranquil end of Cable Beach — giving guests peaceful Rosewood pools & Café Boulud while unlocking full access to Baha Mar's Baha Bay waterpark, 40+ restaurants, and casino", "watchOut": "Stepping outside the serene Rosewood wing drops you into a bustling mega-resort complex; high Nassau food/beverage taxes and resort fees add up quickly", "keyFacts": {"poolHeating": "Full-service spa & wellness", "beachOrReef": "Direct private Cable Beach stretch with calm turquoise Bahamian water", "renovationYear": null, "transferLogistics": "Only 15 minutes from Nassau Lynden Pindling International Airport (NAS)"}, "thumbnail": "assets/thumbs/rosewood-baha-mar.webp", "cardPhoto": "", "videoId": "", "coverageType": "Global Directory", "propertyStatus": null}, "odds": {"greatStayOdds": 89, "statusBadge": "Strong Agreement", "tierLabel": "Global Directory", "firstHand": false, "visited": false, "personalScoreLabel": null, "critic100": 90, "scoredEditorial": [{"sourceName": "The Telegraph", "rawScore": "9/10", "normalized100": 90}], "unverifiedEditorial": [], "editorialCount": 2, "youtubeCount": 3, "verifiedGuest": {"rating": 8.9, "scale": 10}, "officialAwards": [{"label": "Forbes Four-Star"}, {"label": "1 MICHELIN Key"}], "opinionGap": {"title": "Critics & Awards vs. Real Guest Score", "headline": "Tight agreement (+1 pts) — The Telegraph and real guests agree.", "deltaLabel": "+1 pts"}}};
     document.getElementById("shareHotelCardBtn")?.addEventListener("click", async () => {
-      const mod = await import("/assets/stayodds-share-card.js?v=12");
+      const mod = await import("/assets/stayodds-share-card.js?v=13");
       mod.openSingleHotelShareModal(shareCardState.hotel, shareCardState.odds);
       if (typeof window.trackEvent === "function") {
         window.trackEvent("open_share_card", "single_hotel", shareCardState.hotel.name);

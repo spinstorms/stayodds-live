@@ -65,7 +65,7 @@
     })();
   </script>
   <link rel="stylesheet" href="/assets/stayodds-light.css?v=31" />
-  <script src="/assets/stayodds-i18n.js?v=df2ab9697f" defer></script>
+  <script src="/assets/stayodds-i18n.js?v=2545e44473" defer></script>
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/stayodds-key-icon-48.png" />
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/stayodds-key-icon-96.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/stayodds-key-icon-192.png" />
@@ -1039,7 +1039,7 @@
 
     const shareCardState = {"hotel": {"id": "four-seasons-hotel-las-vegas", "name": "Four Seasons Hotel Las Vegas", "location": "Las Vegas, Nevada", "country": "United States", "brand": "Four Seasons", "priceRange": "", "standout": "Walker Hotel Index: 34.5/50 (Ambiance 6.5/10, Room 6.5/10, Dining 7/10, Service 8/10, It-Factor 6.5/10).", "watchOut": "Breakfast requires booking/time restrictions; no breakfast buffet • Some inconsistency in service for a minority of guests", "keyFacts": {"poolHeating": "Heated pool confirmed", "beachOrReef": "Direct beachfront / coastal access", "renovationYear": null, "transferLogistics": "Nearest airport code: LAS"}, "thumbnail": "assets/thumbs/four-seasons-hotel-las-vegas.webp", "cardPhoto": "", "videoId": "", "coverageType": "Global Directory", "propertyStatus": {"operatingStatus": "Open", "renovationsExtensions": "", "nearbyConstruction": "", "sourceUrl": "", "sourceNote": "", "verifiedAt": ""}}, "odds": {"greatStayOdds": 88, "statusBadge": "Opinions Differ", "tierLabel": "Global Directory", "firstHand": false, "visited": false, "personalScoreLabel": null, "critic100": 80, "scoredEditorial": [{"sourceName": "Walker Hotel Index (Ryan Walker)", "rawScore": "34.5/50", "normalized100": 69}, {"sourceName": "The Telegraph", "rawScore": "9/10", "normalized100": 90}], "unverifiedEditorial": [], "editorialCount": 2, "youtubeCount": 1, "verifiedGuest": {"rating": 9.3, "scale": 10}, "officialAwards": [{"label": "Forbes Four-Star"}, {"label": "1 MICHELIN Key"}, {"label": "LaListe Top 1000 2026: 92.5/100"}], "opinionGap": {"title": "Critics & Awards vs. Real Guest Score", "headline": "Real guests rated this +13 pts higher than 2 published critics.", "deltaLabel": "-13 pts"}}};
     document.getElementById("shareHotelCardBtn")?.addEventListener("click", async () => {
-      const mod = await import("/assets/stayodds-share-card.js?v=12");
+      const mod = await import("/assets/stayodds-share-card.js?v=13");
       mod.openSingleHotelShareModal(shareCardState.hotel, shareCardState.odds);
       if (typeof window.trackEvent === "function") {
         window.trackEvent("open_share_card", "single_hotel", shareCardState.hotel.name);

@@ -65,7 +65,7 @@
     })();
   </script>
   <link rel="stylesheet" href="/assets/stayodds-light.css?v=31" />
-  <script src="/assets/stayodds-i18n.js?v=df2ab9697f" defer></script>
+  <script src="/assets/stayodds-i18n.js?v=2545e44473" defer></script>
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/stayodds-key-icon-48.png" />
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/stayodds-key-icon-96.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/stayodds-key-icon-192.png" />
@@ -1039,7 +1039,7 @@
 
     const shareCardState = {"hotel": {"id": "conrad-tulum-riviera-maya", "name": "Conrad Tulum Riviera Maya", "location": "Chemuyil, Riviera Maya", "country": "Mexico", "brand": "Conrad Hotels", "priceRange": "£500+/night (All-Inclusive)", "standout": "Architectural mangrove-and-cove luxury resort south of Akumal featuring modern ocean-view rooms with plunge tubs, five pools, strong culinary lineup (Autor, Maratea, Ukai), and Hilton's 2026 transition to a distinct All-Inclusive experience", "watchOut": "Approx. 90 minutes from Cancún airport (though closer to Tulum TQO airport); secluded rocky cove beach is smaller and less swimmable than wide sandy stretches in Playa Mujeres", "keyFacts": {"poolHeating": "Infinity pool on property", "beachOrReef": "Secluded rocky bay cove with sandy pockets and reef snorkeling", "renovationYear": 2022, "transferLogistics": "Approx. 55 minutes from Tulum Airport (TQO) or 90 minutes from Cancún (CUN)"}, "thumbnail": "assets/thumbs/conrad-tulum-riviera-maya.webp", "cardPhoto": "", "videoId": "", "coverageType": "Global Directory", "propertyStatus": {"operatingStatus": "Open", "renovationsExtensions": "Hilton announced transition to a distinct All-Inclusive resort experience effective October 1, 2026.", "nearbyConstruction": "", "sourceUrl": "https://stories.hilton.com/releases/hilton-announces-waldorf-astoria-riviera-maya-and-conrad-tulum-riviera-maya-as-distinct-all-inclusive-resorts", "sourceNote": "Hilton official announcement (Oct 1, 2026)", "verifiedAt": "2026-11-23T19:05:09.716021+00:00"}}, "odds": {"greatStayOdds": 91, "statusBadge": "Guest scores combined", "tierLabel": "Global Directory", "firstHand": false, "visited": false, "personalScoreLabel": null, "critic100": null, "scoredEditorial": [], "unverifiedEditorial": [], "editorialCount": 0, "youtubeCount": 3, "verifiedGuest": {"rating": 9.1, "scale": 10}, "officialAwards": [], "opinionGap": {"title": "Critics & Awards vs. Real Guest Score", "headline": "Guest scores combined.", "deltaLabel": "—"}}};
     document.getElementById("shareHotelCardBtn")?.addEventListener("click", async () => {
-      const mod = await import("/assets/stayodds-share-card.js?v=12");
+      const mod = await import("/assets/stayodds-share-card.js?v=13");
       mod.openSingleHotelShareModal(shareCardState.hotel, shareCardState.odds);
       if (typeof window.trackEvent === "function") {
         window.trackEvent("open_share_card", "single_hotel", shareCardState.hotel.name);

@@ -65,7 +65,7 @@
     })();
   </script>
   <link rel="stylesheet" href="/assets/stayodds-light.css?v=31" />
-  <script src="/assets/stayodds-i18n.js?v=df2ab9697f" defer></script>
+  <script src="/assets/stayodds-i18n.js?v=2545e44473" defer></script>
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/stayodds-key-icon-48.png" />
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/stayodds-key-icon-96.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/stayodds-key-icon-192.png" />
@@ -1032,7 +1032,7 @@
 
     const shareCardState = {"hotel": {"id": "mandarin-oriental-jumeira-dubai", "name": "Mandarin Oriental Jumeira, Dubai", "location": "Dubai", "country": "United Arab Emirates", "brand": "Mandarin Oriental", "priceRange": "", "standout": "Exceptional staff service and attentiveness (many mentions) • Spacious, beautiful rooms with good housekeeping", "watchOut": "Perceived high price / value for money concerns ('overrated/overpriced') • Isolated reports of poor staff/service", "keyFacts": {"poolHeating": "Outdoor pool (heating not listed)", "beachOrReef": "", "renovationYear": null, "transferLogistics": "Nearest airport code: DXB"}, "thumbnail": "assets/thumbs/mandarin-oriental-jumeira-dubai.webp", "cardPhoto": "", "videoId": "", "coverageType": "Global Directory", "propertyStatus": null}, "odds": {"greatStayOdds": 93, "statusBadge": "Mostly Aligned", "tierLabel": "Global Directory", "firstHand": false, "visited": false, "personalScoreLabel": null, "critic100": 88, "scoredEditorial": [{"sourceName": "Nonstop Dan", "rawScore": "86/100", "normalized100": 86}, {"sourceName": "Fat Voyage", "rawScore": "17.5/20", "normalized100": 88}, {"sourceName": "The Telegraph", "rawScore": "9/10", "normalized100": 90}], "unverifiedEditorial": [], "editorialCount": 3, "youtubeCount": 1, "verifiedGuest": {"rating": 9.5, "scale": 10}, "officialAwards": [{"label": "1 MICHELIN Key"}, {"label": "Forbes Five-Star"}, {"label": "LaListe Top 1000 2026: 97/100"}], "opinionGap": {"title": "Critics & Awards vs. Real Guest Score", "headline": "Real guests rated this +7 pts higher than 3 published critics.", "deltaLabel": "-7 pts"}}};
     document.getElementById("shareHotelCardBtn")?.addEventListener("click", async () => {
-      const mod = await import("/assets/stayodds-share-card.js?v=12");
+      const mod = await import("/assets/stayodds-share-card.js?v=13");
       mod.openSingleHotelShareModal(shareCardState.hotel, shareCardState.odds);
       if (typeof window.trackEvent === "function") {
         window.trackEvent("open_share_card", "single_hotel", shareCardState.hotel.name);
