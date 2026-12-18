@@ -13,6 +13,10 @@
           {
             "/": "/hotel/?*",
             "comment": "older share links from the app"
+          },
+          {
+            "/": "/link",
+            "comment": "Sync my devices QR code: the app links the two devices"
           }
         ]
       }
