@@ -171,6 +171,9 @@
 .tb-leg-body strong.tb-leg-add{color:#C2410C}
 .tb-leg-body small{display:block;font-size:12px;color:#6B6257;margin-top:2px}
 .tb-leg-arr{font-size:18px;color:#6B6257}
+.tb-transfers{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:8px 0}
+.tb-transfer{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:999px;border:0;background:#FFEFE4;color:#C2410C;font-weight:700;font-size:13px;cursor:pointer;font-family:inherit}
+.tb-transfer:hover{background:#FFE1CC}
 .tb-airline{display:inline-flex;align-items:center;background:#FFFFFF;border:1px solid #E8DDD0;border-radius:999px;padding:3px 9px;margin-bottom:4px}
 .tb-airline img{height:16px;max-width:110px;object-fit:contain;display:block}
 .tb-empty,.tb-empty-stops{background:#FFEFE4;border:1px solid #F2D7C3;border-radius:24px;padding:30px 22px;text-align:center}
@@ -203,7 +206,7 @@
 </style>
 
   <link rel="stylesheet" href="/assets/stayodds-light.css?v=31" />
-  <script src="/assets/stayodds-i18n.js?v=e0101b294b" defer></script>
+  <script src="/assets/stayodds-i18n.js?v=661f6dd82f" defer></script>
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/stayodds-key-icon-48.png" />
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/stayodds-key-icon-96.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/stayodds-key-icon-192.png" />
@@ -349,6 +352,10 @@
         <input type="text" id="tbLegDuration" class="tb-inp" placeholder="Duration (e.g. 1h 05m)" />
         <input type="number" id="tbLegCost" class="tb-inp" style="max-width:140px" placeholder="Cost ($)" />
       </div>
+      <div id="tbLegAirports" style="display:flex;gap:10px">
+        <input type="text" id="tbLegFromCode" class="tb-inp" maxlength="3" autocapitalize="characters" placeholder="Departure airport (e.g. LHR)" />
+        <input type="text" id="tbLegToCode" class="tb-inp" maxlength="3" autocapitalize="characters" placeholder="Arrival airport (e.g. DPS)" />
+      </div>
       <input type="text" id="tbLegNotes" class="tb-inp" placeholder="Notes (e.g. Private airport transfer included)" />
       <div style="display:flex;gap:8px">
         <button type="button" id="tbLegSave" class="tb-btn-primary" style="flex:1">Save Transport</button>
@@ -395,7 +402,7 @@
   <script src="/assets/stayodds-video.js?v=2" defer></script>
   
   <script src="/assets/stayodds-price-watch.js?v=1" defer></script>
-  <script src="/assets/stayodds-trips.js?v=8" defer></script>
+  <script src="/assets/stayodds-trips.js?v=9" defer></script>
   <script src="/assets/stayodds-bands.js?v=1" defer></script>
   <script src="/assets/stayodds-trip-nav.js?v=4" defer></script>
 <script id="so-new-tab">(function(){var H=location.hostname;function ext(a){try{var u=new URL(a.href,location.href);return(u.protocol==="http:"||u.protocol==="https:")&&u.hostname!==H&&u.hostname!=="www."+H&&"www."+u.hostname!==H}catch(e){return false}}function mark(a){if(a.hasAttribute("download")||a.getAttribute("target"))return;if(ext(a)){a.target="_blank";var r=(a.getAttribute("rel")||"");if(!/noopener/.test(r))a.setAttribute("rel",(r+" noopener").trim())}}document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href]"):null;if(a&&a.getAttribute("target")!=="_blank"&&!a.hasAttribute("download")&&ext(a)){a.target="_blank";var r=(a.getAttribute("rel")||"");if(!/noopener/.test(r))a.setAttribute("rel",(r+" noopener").trim())}},true);document.addEventListener("DOMContentLoaded",function(){document.querySelectorAll("a[href]").forEach(mark)})})();</script>
