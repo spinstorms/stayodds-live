@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.stayodds.app",
+      "sha256_cert_fingerprints": [
+        "87:E1:85:F5:F8:7D:4C:C7:CD:4E:70:A6:D6:81:0E:F4:E1:FA:A5:66:D1:8D:16:29:33:8A:C7:05:3C:29:C2:75"
+      ]
+    }
+  }
+]
