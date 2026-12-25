@@ -64,8 +64,8 @@
       }, true);
     })();
   </script>
-  <link rel="stylesheet" href="/assets/stayodds-light.css?v=31" />
-  <script src="/assets/stayodds-i18n.js?v=329d697592" defer></script>
+  <link rel="stylesheet" href="/assets/stayodds-light.css?v=32" />
+  <script src="/assets/stayodds-i18n.js?v=7f2ed2dcdf" defer></script>
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/stayodds-key-icon-48.png" />
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/stayodds-key-icon-96.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/stayodds-key-icon-192.png" />
@@ -1033,7 +1033,7 @@
 
     const shareCardState = {"hotel": {"id": "four-seasons-serengeti", "name": "Four Seasons Safari Lodge Serengeti", "location": "Serengeti", "country": "Tanzania", "brand": "Four Seasons", "priceRange": "", "standout": "Elevated Serengeti National Park safari lodge overlooking an active elephant watering hole from its infinity pool, combining polished Four Seasons comfort with Big Five game drives", "watchOut": "Larger 77-room lodge feels more like a luxury resort than an intimate 10-tent bush camp", "keyFacts": {"poolHeating": "Full-service spa & wellness", "beachOrReef": "", "renovationYear": null, "transferLogistics": "Nearest airport code: JRO"}, "thumbnail": "assets/thumbs/four-seasons-serengeti.webp", "cardPhoto": "", "videoId": "", "coverageType": "Global Directory", "propertyStatus": null}, "odds": {"greatStayOdds": 93, "statusBadge": "Strong Agreement", "tierLabel": "Global Directory", "firstHand": false, "visited": false, "personalScoreLabel": null, "critic100": 90, "scoredEditorial": [{"sourceName": "Fat Voyage", "rawScore": "18/20", "normalized100": 90}], "unverifiedEditorial": [], "editorialCount": 1, "youtubeCount": 3, "verifiedGuest": {"rating": 9.5, "scale": 10}, "officialAwards": [{"label": "2 MICHELIN Keys"}], "opinionGap": {"title": "Critics & Awards vs. Real Guest Score", "headline": "Tight agreement (-5 pts) — Fat Voyage and real guests agree.", "deltaLabel": "-5 pts"}}};
     document.getElementById("shareHotelCardBtn")?.addEventListener("click", async () => {
-      const mod = await import("/assets/stayodds-share-card.js?v=13");
+      const mod = await import("/assets/stayodds-share-card.js?v=14");
       mod.openSingleHotelShareModal(shareCardState.hotel, shareCardState.odds);
       if (typeof window.trackEvent === "function") {
         window.trackEvent("open_share_card", "single_hotel", shareCardState.hotel.name);

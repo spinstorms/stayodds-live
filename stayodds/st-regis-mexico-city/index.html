@@ -64,8 +64,8 @@
       }, true);
     })();
   </script>
-  <link rel="stylesheet" href="/assets/stayodds-light.css?v=31" />
-  <script src="/assets/stayodds-i18n.js?v=329d697592" defer></script>
+  <link rel="stylesheet" href="/assets/stayodds-light.css?v=32" />
+  <script src="/assets/stayodds-i18n.js?v=7f2ed2dcdf" defer></script>
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/stayodds-key-icon-48.png" />
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/stayodds-key-icon-96.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/stayodds-key-icon-192.png" />
@@ -1033,7 +1033,7 @@
 
     const shareCardState = {"hotel": {"id": "st-regis-mexico-city", "name": "The St. Regis Mexico City", "location": "Paseo de la Reforma, Mexico City", "country": "Mexico", "brand": "St. Regis", "priceRange": "£550+/night", "standout": "31-story Reforma tower overlooking the Fountain of Diana with St. Regis Butler Service, 15th-floor Remède Spa and skyline indoor pool, King Cole Bar, and strong Marriott Bonvoy luxury value in CDMX", "watchOut": "Interiors read slightly more classic/corporate than the newer Ritz-Carlton tower across Reforma or intimate boutique Casa Polanco", "keyFacts": {"poolHeating": "Outdoor pool (heating not listed)", "beachOrReef": "", "renovationYear": null, "transferLogistics": "Approx. 30–50 minutes from Mexico City International Airport (MEX)"}, "thumbnail": "assets/thumbs/st-regis-mexico-city.webp", "cardPhoto": "", "videoId": "", "coverageType": "Global Directory", "propertyStatus": null}, "odds": {"greatStayOdds": 94, "statusBadge": "Guest scores combined", "tierLabel": "Global Directory", "firstHand": false, "visited": false, "personalScoreLabel": null, "critic100": null, "scoredEditorial": [], "unverifiedEditorial": [], "editorialCount": 1, "youtubeCount": 3, "verifiedGuest": {"rating": 9.4, "scale": 10}, "officialAwards": [{"label": "Forbes Four-Star"}], "opinionGap": {"title": "Critics & Awards vs. Real Guest Score", "headline": "Recognised with Forbes Four-Star — compare with real guest reviews below.", "deltaLabel": "—"}}};
     document.getElementById("shareHotelCardBtn")?.addEventListener("click", async () => {
-      const mod = await import("/assets/stayodds-share-card.js?v=13");
+      const mod = await import("/assets/stayodds-share-card.js?v=14");
       mod.openSingleHotelShareModal(shareCardState.hotel, shareCardState.odds);
       if (typeof window.trackEvent === "function") {
         window.trackEvent("open_share_card", "single_hotel", shareCardState.hotel.name);

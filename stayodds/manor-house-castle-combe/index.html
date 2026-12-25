@@ -64,8 +64,8 @@
       }, true);
     })();
   </script>
-  <link rel="stylesheet" href="/assets/stayodds-light.css?v=31" />
-  <script src="/assets/stayodds-i18n.js?v=329d697592" defer></script>
+  <link rel="stylesheet" href="/assets/stayodds-light.css?v=32" />
+  <script src="/assets/stayodds-i18n.js?v=7f2ed2dcdf" defer></script>
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/stayodds-key-icon-48.png" />
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/stayodds-key-icon-96.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/stayodds-key-icon-192.png" />
@@ -1026,7 +1026,7 @@
 
     const shareCardState = {"hotel": {"id": "manor-house-castle-combe", "name": "The Manor House, Castle Combe", "location": "Castle Combe, Cotswolds", "country": "United Kingdom", "brand": "Exclusive Collection", "priceRange": "£350–£600/night", "standout": "", "watchOut": "", "keyFacts": {"poolHeating": "", "beachOrReef": "", "renovationYear": null, "transferLogistics": ""}, "thumbnail": "assets/card-photos/manor-house-castle-combe.webp", "cardPhoto": "assets/card-photos/manor-house-castle-combe.webp", "videoId": "X_KxJ_k9-NE", "coverageType": "Full Review", "propertyStatus": null}, "odds": {"greatStayOdds": 78, "statusBadge": "Opinions Differ", "tierLabel": "Uncharted Verified", "firstHand": true, "visited": true, "personalScoreLabel": "18 / 25", "critic100": null, "scoredEditorial": [], "unverifiedEditorial": [], "editorialCount": 3, "youtubeCount": 3, "verifiedGuest": {"rating": 9.3, "scale": 10}, "officialAwards": [], "opinionGap": {"title": "Uncharted Stay vs. Consensus", "headline": "The Uncharted Itinerary rated this -21 pts stricter than the wider consensus — see what held it back below.", "deltaLabel": "-21 pts"}}};
     document.getElementById("shareHotelCardBtn")?.addEventListener("click", async () => {
-      const mod = await import("/assets/stayodds-share-card.js?v=13");
+      const mod = await import("/assets/stayodds-share-card.js?v=14");
       mod.openSingleHotelShareModal(shareCardState.hotel, shareCardState.odds);
       if (typeof window.trackEvent === "function") {
         window.trackEvent("open_share_card", "single_hotel", shareCardState.hotel.name);
