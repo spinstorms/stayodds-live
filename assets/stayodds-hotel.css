@@ -1,0 +1,254 @@
+/* StayOdds hotel page redesign — Style 1: True 16:9 ShareCardV2 Hero (#FFEFE4 warm apricot, giant burnt-orange %, pure-white clickable pills left, clean rounded hero photo right) */
+.detail-hero{background:#FFEFE4!important;border:1px solid #F2D7C3!important;border-radius:28px!important;padding:28px!important;gap:28px!important;align-items:stretch!important;box-shadow:0 14px 36px rgba(27,26,23,.08)!important;display:grid!important;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)!important}
+.detail-hero-body{order:1;background:transparent!important;border:0!important;border-radius:0!important;padding:0!important;color:#1B1A17!important;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+.detail-hero-media{order:2;display:flex;flex-direction:column;gap:10px;justify-content:center}
+.detail-hero-media .yt-stage{border-radius:22px!important;overflow:hidden!important;box-shadow:0 10px 26px rgba(27,26,23,.12)!important}
+/* two boxes side by side: guests green, critics and writers near-black (DESIGN.md in the app) */
+html .detail-two-col .detail-panel:first-child{border-top-color:#0F7A5C;background:#FFFFFF}
+html .detail-two-col .detail-panel:last-child{border-top-color:#3A342F;background:#FFFFFF}
+html .detail-two-col .detail-panel:last-child .detail-bar-fill{background:#3A342F}
+.detail-hero-badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
+.detail-hero-badges .tag{background:#FFFFFF!important;color:#4A443C!important;border:1px solid #F2D7C3!important;border-radius:999px!important;font-weight:800!important;font-size:11.5px!important;padding:4px 11px!important}
+.detail-hero-badges .tag-accent{background:#FFFFFF!important;color:#C2410C!important}
+.so2-hero-eyebrow{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.so2-hero-eyebrow-lbl{font-size:11.5px;font-weight:900;letter-spacing:.16em;text-transform:uppercase;color:#C2410C}
+.so2-hero-status{display:inline-flex;align-items:center;padding:4px 11px;border-radius:999px;background:#FFFFFF;font-size:11.5px;font-weight:800;color:#0F7A5C;box-shadow:0 2px 6px rgba(27,26,23,.05)}
+.detail-hero-body .detail-title{color:#1B1A17!important;font-weight:900!important;letter-spacing:-.03em!important;line-height:1.1!important;margin:2px 0 4px!important;font-size:clamp(24px,2.8vw,34px)!important}
+.detail-hero-body .meta-line{color:#4A443C!important;font-size:14px;font-weight:600}
+.detail-hero-body .meta-line .tag,.detail-hero-body .tag-accent{background:#FFFFFF!important;color:#C2410C!important;border:1px solid #F2D7C3!important;border-radius:999px!important;font-weight:700!important;padding:5px 11px!important}
+.so2-score{display:flex;gap:18px;align-items:flex-end;flex-wrap:wrap;margin:4px 0 6px;padding:0;background:transparent!important;border:0!important;border-radius:0}
+.so2-ring{width:auto;height:auto;border-radius:0;background:transparent!important;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;flex:none;padding:0;border-right:0}
+.so2-ring>div{width:auto;height:auto;border-radius:0;background:transparent!important;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+.so2-ring b{font-size:clamp(58px,6vw,84px);font-weight:900;line-height:.88;letter-spacing:-.05em;color:#E8501A}
+.so2-ring span{display:none}
+.so2-verdict{flex:1 1 210px;min-width:0;display:flex;flex-direction:column;gap:3px;padding-bottom:4px}
+.so2-verdict strong{font-size:15px;line-height:1.35;color:#1B1A17;font-weight:800}
+.so2-verdict span{font-size:12.5px;color:#6B6257;line-height:1.45}
+
+/* Clickable Pure-White ShareCard info pills */
+.so2-share-pills{display:flex;flex-wrap:wrap;gap:8px;margin:2px 0 6px}
+.so2-spill{display:inline-flex;align-items:center;gap:6px;padding:8px 13px;border-radius:999px;background:#FFFFFF;border:1px solid rgba(242,215,195,.9);color:#1B1A17!important;text-decoration:none!important;font-size:13px;line-height:1.2;box-shadow:0 2px 8px rgba(27,26,23,.04);transition:border-color .15s ease,transform .15s ease,box-shadow .15s ease,background .15s ease}
+.so2-spill b{font-weight:800;color:#C2410C;display:inline-flex;align-items:center;gap:4px}
+.so2-spill span{font-size:12px;font-weight:600;color:#4A443C}
+.so2-spill::after{content:"›";font-weight:900;font-size:14px;color:#C2410C;margin-left:1px}
+.so2-spill:hover{border-color:#E8501A;background:#FFFBF8;transform:translateY(-1px);box-shadow:0 6px 14px rgba(232,80,26,.12)}
+.so2-spill.is-guest b,.so2-spill.is-ours b{color:#C2410C}
+.so2-spill.is-award{background:#FFFFFF;border-color:#F0D3BC}
+.so2-spill.is-award b{color:#C2410C}
+.so2-spill.is-video{background:#FFFFFF;border-color:#FECACA}
+.so2-spill.is-video b{color:#DC2626}
+
+.so2-gap{background:#FFFFFF;border:1px solid #F2D7C3;border-radius:16px;padding:12px 15px 11px;margin:2px 0 4px}
+.so2-gap-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.so2-gap-head span{font-size:13.5px;font-weight:800;color:#141210}
+.so2-gap-head b{font-size:18px;font-weight:900;color:#C2410C}
+.so2-gap-track{position:relative;height:9px;border-radius:99px;background:#EADFD2;margin:28px 4px 8px}
+.so2-dot{position:absolute;top:50%;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;border:3px solid #fff}
+.so2-dot.is-a{background:#E8501A;box-shadow:0 0 0 1px #E8501A}
+.so2-dot.is-b{background:#141210;box-shadow:0 0 0 1px #141210}
+.so2-lbl{position:absolute;font-style:normal;font-size:11.5px;font-weight:700;white-space:nowrap;transform:translateX(-50%)}
+.so2-lbl.is-a{top:-23px;color:#C2410C}
+.so2-lbl.is-b{top:15px;color:#141210}
+.so2-gap-scale{display:flex;justify-content:space-between;font-size:10.5px;color:#574E45;margin-top:20px}
+.so2-gap p{margin:6px 0 0;font-size:13px;line-height:1.5;color:#3A342E}
+
+/* Clean 1 Primary CTA + Tidy Secondary Row */
+.so2-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:4px}
+.so2-btn-price{background:#E8501A!important;color:#fff!important;border:0!important;text-decoration:none;font-weight:900;font-size:14.5px;padding:12px 20px;border-radius:16px!important;display:inline-flex;align-items:center;justify-content:center;min-height:44px;box-shadow:0 8px 18px rgba(232,80,26,.22);flex:1 1 190px;box-sizing:border-box}
+.so2-btn-price:hover{background:#C2410C!important}
+.so2-actions-secondary{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.so2-actions .btn-outline{background:#FFFFFF!important;border:1px solid #F2D7C3!important;color:#1B1A17!important;border-radius:16px!important;font-weight:800!important;font-size:13px!important;padding:10px 14px!important;min-height:44px}
+.so2-actions .btn-outline:hover{border-color:#E8501A!important;color:#C2410C!important}
+.so2-dates{margin-top:18px;background:#FFFFFF;border:1px solid #DFCFC0;border-radius:22px;padding:18px 20px;box-shadow:0 6px 18px rgba(27,26,23,.05)}
+.so2-dates-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px;margin-bottom:10px}
+.so2-dates-head strong{font-size:15px;color:#141210}
+.so2-dates-head span{font-size:13px;font-weight:700;color:#C2410C}
+.so2-quick{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
+.so2-qd{flex:none;display:flex;flex-direction:column;align-items:flex-start;gap:1px;background:#FAF5EE;border:1px solid #DFCFC0;border-radius:14px;padding:8px 13px;cursor:pointer;font:inherit;color:#141210;min-height:44px}
+.so2-qd b{font-size:13px}
+.so2-qd span{font-size:11.5px;color:#574E45}
+.so2-qd:hover{border-color:#E8501A}
+.so2-qd[aria-pressed="true"]{background:#E8501A;border-color:#E8501A;color:#fff}
+.so2-qd[aria-pressed="true"] span{color:#FFEFE4}
+.so2-hol-link{display:inline-block;margin:4px 0 2px;font-size:12.5px;font-weight:700;color:#C2410C}
+.so2-dates .date-rate-bar{margin-top:10px;background:transparent;border:0;padding:0}
+.so2-three{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:20px 0}
+.so2-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin:20px 0}
+.so2-card{background:#FFFFFF;border:1px solid #DFCFC0;border-radius:20px;padding:18px 20px;min-width:0;box-shadow:0 6px 18px rgba(27,26,23,.05)}
+.so2-card h3{margin:0;font-size:16px;color:#141210}
+.so2-card p{margin:8px 0 0;font-size:14px;line-height:1.58;color:#3A342E}
+.so2-card.is-love{border-top:4px solid #0F7A5C}
+.so2-card.is-know{border-top:4px solid #F59E0B}
+.so2-kicker{font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#574E45}
+.so2-kicker.is-accent{color:#C2410C}
+.so2-big{font-size:34px;font-weight:900;margin:6px 0 8px;color:#E8501A;letter-spacing:-.03em}
+.so2-big small{font-size:16px;color:#574E45;font-weight:700}
+.so2-mid{font-size:16px;font-weight:700;margin:10px 0 4px;color:#141210}
+.so2-muted{font-size:13px!important;color:#574E45!important;margin:4px 0 10px!important}
+.so2-row{display:flex;justify-content:space-between;gap:10px;font-size:13.5px;padding:6px 0;border-bottom:1px solid #F1E7DC}
+.so2-row small{font-weight:400;color:#574E45}
+.so2-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.so2-section{margin:20px 0}
+.so2-h2{font-size:20px;margin:0 0 6px;color:#141210}
+.so2-section .detail-trip-context-strip{grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin:12px 0}
+.so2-section .detail-trip-tile{background:#FFFFFF!important;border:1px solid #DFCFC0!important;border-radius:18px!important;box-shadow:0 4px 12px rgba(27,26,23,.04)!important}
+.so2-section .detail-trip-tile.is-tip{grid-column:auto}
+.so2-more{margin-top:8px}
+.so2-more summary{cursor:pointer;font-size:13.5px;font-weight:700;color:#C2410C;padding:6px 0}
+.so2-tabs{background:#FFFFFF;border:1px solid #DFCFC0;border-radius:20px;padding:6px 18px 18px;margin:20px 0 48px;box-shadow:0 6px 18px rgba(27,26,23,.05)}
+.so2-tablist{display:flex;gap:4px;border-bottom:1px solid #E7D9CA;overflow-x:auto}
+.so2-tablist button{font:inherit;font-size:14px;font-weight:700;padding:14px 14px 11px;border:0;border-bottom:3px solid transparent;background:none;color:#574E45;cursor:pointer;white-space:nowrap;min-height:44px}
+.so2-tablist button[aria-selected="true"]{color:#141210;border-bottom-color:#E8501A}
+.so2-panel{padding-top:8px}
+.so2-panel .detail-section{margin-top:12px}
+#guest-rank{margin:20px 0}
+#guest-rank .key-facts-panel{background:#FFFFFF;border:1px solid #DFCFC0;border-radius:20px;box-shadow:0 6px 18px rgba(27,26,23,.05)}
+@media (max-width:900px){
+  .detail-hero{grid-template-columns:1fr!important;padding:18px!important;gap:18px!important;border-radius:24px!important}
+  .detail-hero-body{order:1}
+  .detail-hero-media{order:2}
+  .so2-ring b{font-size:56px}
+  .so2-actions .btn-outline{flex:1 1 auto;justify-content:center}
+}
+.so2-highlights{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0 2px}
+.so2-hl-label{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#574E45;margin-right:4px}
+.so2-chip{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:5px 12px;border-radius:999px;border:1px solid #DFCFC0;background:#FAF5EE;color:#141210!important;font-size:12.5px;font-weight:700;text-decoration:none}
+.so2-chip:hover{border-color:#E8501A;color:#C2410C!important}
+.so2-chip.is-video{background:#FFF5F5;border-color:#FECACA;color:#DC2626!important}
+.so2-chip.is-award{background:#FFF8F2;border-color:#F0D3BC;color:#9A3412!important}
+.so2-count{display:inline-block;min-width:20px;padding:0 6px;margin-left:4px;border-radius:99px;background:#E8501A;color:#fff;font-size:11.5px;line-height:20px;text-align:center}
+.so2-near{margin-top:16px;padding:14px 16px;border:1px solid #DFCFC0;border-radius:16px;background:#FAF5EE}
+.so2-near-head{font-size:15px;font-weight:800;margin-bottom:8px;color:#141210}
+.so2-near-row{padding:7px 0;border-bottom:1px solid #EAE0D4}
+.so2-near-row:last-of-type{border-bottom:0}
+.so2-near-row.is-me{background:#FFF1E6;margin:0 -8px;padding:7px 8px;border-radius:10px}
+.so2-near-top{display:flex;justify-content:space-between;gap:10px;font-size:14px}
+.so2-near-top b{font-size:16px;color:#141210}
+.so2-near-bar{height:8px;border-radius:99px;background:#E7DBCE;margin:5px 0 3px;overflow:hidden}
+.so2-near-bar i{display:block;height:100%;border-radius:99px;background:#A59687}
+.so2-near-row.is-me .so2-near-bar i{background:#E8501A}
+.so2-near-meta{font-size:11.5px;color:#574E45}
+.so2-brand-logo{display:block;align-self:flex-start;max-height:44px;max-width:150px;width:auto;height:auto;margin:6px 0 2px;object-fit:contain}
+.so2-brand-logo.is-pale{background:#141210;border-radius:9px;padding:7px 11px;max-height:52px}
+html{scroll-behavior:smooth}
+/* 5 Dec 2026 redesign (matches the app): grouped lists, scores first, StayOdds Gap on the photo, one More menu */
+.so3-stack{display:grid;gap:16px;margin:20px 0}
+/* two columns that fill top to bottom, so a short card never leaves a gap beside a tall one */
+@media(min-width:980px){.so3-stack{grid-template-columns:1fr 1fr;align-items:stretch}.so3-stack>.so3-group:nth-child(3){grid-column:1 / -1}.so3-stack>.so3-group:only-child{grid-column:1 / -1}}
+.so3-group{background:#FFFFFF;border:1px solid #E7DCCD;border-radius:20px;overflow:hidden;box-shadow:0 6px 18px rgba(27,26,23,.05)}
+.so3-head{padding:16px 20px 6px}
+.so3-head h2{margin:0;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#E8501A;font-weight:800}
+.so3-head p{margin:4px 0 0;font-size:15px;color:#1B2A42;font-weight:600}
+.so3-list{padding:4px 0 8px}
+.so3-row{display:grid;grid-template-columns:minmax(110px,32%) 1fr auto;align-items:center;gap:14px;padding:11px 20px;border-top:1px solid #F1EAE0}
+.so3-row:first-child{border-top:0}
+.so3-row.is-faded{opacity:.62}
+.so3-lab{font-size:15px;font-weight:600;color:#1B2A42;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.so3-lab a{color:inherit;text-decoration:none}.so3-lab a:hover{color:#E8501A}
+.so3-track{height:8px;border-radius:99px;background:#F1EAE0;overflow:hidden}
+.so3-track i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#F29A5E,#E8501A)}
+.so3-val{text-align:right;line-height:1.2}.so3-val b{font-size:16px;color:#1B2A42}
+.so3-val small{display:block;font-size:12px;color:#6B7480;font-weight:500}
+.so3-text{margin:4px 20px 12px;color:#4A5260;font-size:14.5px;line-height:1.5}
+.so3-pad{padding:4px 20px 12px}
+.so3-take{padding:12px 20px;border-top:1px solid #F1EAE0}.so3-take:first-child{border-top:0}
+.so3-take h3{margin:0 0 4px;font-size:15px;color:#1B2A42}.so3-take p{margin:0;font-size:14.5px;line-height:1.55;color:#4A5260}
+.so3-take.is-love h3::before{content:"\2665  ";color:#E8501A}.so3-take.is-know h3::before{content:"\24D8  ";color:#8A4B0A}
+.yt-stage{position:relative}
+.so3-gap{position:absolute;left:14px;top:14px;z-index:3;display:flex;flex-direction:column;gap:1px;padding:10px 14px;border-radius:16px;
+  background:rgba(255,255,255,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 6px 20px rgba(0,0,0,.18);max-width:70%}
+.so3-gap-k{font-size:10.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#6B7480}
+.so3-gap b{font-size:22px;line-height:1.15;color:#1B2A42}
+.so3-gap-l{font-size:12.5px;color:#4A5260;font-weight:600}
+.so3-gap.is-up{background:rgba(231,246,238,.95)}.so3-gap.is-up b{color:#0F6E4E}
+.so3-gap.is-down{background:rgba(255,241,219,.95)}.so3-gap.is-down b{color:#8A4B0A}
+@media(max-width:520px){.so3-gap{left:10px;top:10px;padding:8px 11px}.so3-gap b{font-size:18px}
+  .so3-row{grid-template-columns:118px 1fr auto;gap:10px;padding:10px 16px}.so3-lab{white-space:normal;font-size:14.5px}}
+.so3-more{position:relative;display:inline-block}
+.so3-more>summary{list-style:none;cursor:pointer}.so3-more>summary::-webkit-details-marker{display:none}
+.so3-menu{position:absolute;z-index:20;top:calc(100% + 8px);right:0;min-width:200px;background:#fff;border:1px solid #E7DCCD;border-radius:14px;
+  box-shadow:0 14px 34px rgba(27,26,23,.16);padding:6px;display:flex;flex-direction:column}
+.so3-mi{display:block;width:100%;text-align:left;padding:11px 12px;border:0;background:none;border-radius:10px;font:inherit;font-size:15px;
+  font-weight:600;color:#1B2A42;text-decoration:none;cursor:pointer}
+.so3-mi:hover{background:#FBF6EF}
+/* Guest ratings, design E (Dec 2026, same as the app): guest %, an agreement strip of site logos, then a tile per site */
+.so-ge{padding:14px 20px 18px;display:grid;gap:14px}
+.so-ge-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:15px;color:#5C544C}
+.so-ge-head b{font-size:40px;font-weight:800;color:#0F7A4D;font-variant-numeric:tabular-nums;margin-right:6px;letter-spacing:-.02em}
+.so-ge-agree{font-weight:700;color:#0F7A4D;font-size:15px}.so-ge-agree.is-mixed{color:#B45309}
+.so-ge-strip{position:relative;height:84px;margin:0 17px}
+.so-ge-line{position:absolute;left:0;right:0;top:39px;height:7px;border-radius:4px;background:#ECE5DB}
+.so-ge-line i{position:absolute;top:0;bottom:0;border-radius:4px;background:#BFE3D2}
+.so-ge-pin{position:absolute;top:0;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center}
+.so-ge-pin::after{content:"";width:2px;height:6px;border-radius:1px;background:#B9AFA3;margin-top:2px}
+.so-ge-pin.is-low{top:auto;bottom:0;flex-direction:column-reverse}.so-ge-pin.is-low::after{margin:0 0 2px}
+.so-ge-pin .so-mk{border:2px solid #fff;box-shadow:0 2px 6px rgba(27,26,23,.12)}
+.so-ge-axis{display:flex;justify-content:space-between;font-size:13px;color:#6B6257;margin-top:-6px}
+.so-ge-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(min-width:900px){.so-ge-tiles.is-three{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.so-ge-tile{display:flex;align-items:center;gap:12px;padding:12px;border-radius:16px;background:#F7F3EE;color:#141210!important;text-decoration:none!important;transition:background .15s}
+a.so-ge-tile:hover{background:#F0E8DD}
+.so-ge-tile.is-faded{opacity:.75}
+.so-ge-tx{display:flex;flex-direction:column;min-width:0}
+.so-ge-tx b{font-size:23px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.1}.so-ge-tx b small{font-size:14px;font-weight:600;color:#6B6257}
+.so-ge-nm{font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.so-ge-tx>small{font-size:12.5px;color:#6B6257;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.so-mk{position:relative;flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;overflow:hidden;font-weight:800;line-height:1}
+.so-mk-l{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.so-mk img{position:relative;width:78%;height:78%;object-fit:contain;display:block}
+@media(max-width:420px){.so-ge{padding:12px 14px 16px}.so-ge-tile{gap:9px;padding:10px}.so-ge-tile .so-mk{width:36px!important;height:36px!important}.so-ge-tx b{font-size:20px}}
+.so-ge{padding-top:4px}
+.so-ge-nm{white-space:normal;line-height:1.2}
+.so-ge-tiles:not(.is-three)>.so-ge-tile:last-child:nth-child(odd){grid-column:1 / -1}
+@media(max-width:899px){.so-ge-tiles.is-three>.so-ge-tile:last-child{grid-column:1 / -1}}
+/* WhataHotel! perks booking button (8 Dec 2026): secondary to "Check live prices", same height */
+.so2-btn-perks{background:#fff!important;color:#B8400F!important;border:1.5px solid #E8501A!important;text-decoration:none;font-weight:900;font-size:14.5px;padding:11px 18px;border-radius:16px!important;display:inline-flex;align-items:center;justify-content:center;min-height:44px;flex:1 1 190px;box-sizing:border-box}
+.so2-btn-perks:hover{background:#FFF4EC!important}
+.so2-perks-live{flex:1 1 100%;margin:2px 0 0;font-size:13px;line-height:1.45;color:#3B302A}.so2-perks-live strong{color:#B8400F}.so2-perks-live button{background:none;border:0;padding:0;color:#B8400F;font:inherit;font-weight:800;text-decoration:underline;cursor:pointer;min-height:32px}
+.so2-perks-row-unused{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:12px;padding:12px 14px;border:1.5px solid #F3C9AE;border-radius:16px;background:#FFF8F2}.so2-perks-row-txt{flex:1 1 260px;font-size:13.5px;line-height:1.45;color:#3B302A}.so2-perks-row-txt strong{display:block;color:#B8400F;font-size:14.5px}.so2-perks-row .so2-btn-perks{flex:0 0 auto;cursor:pointer;font-family:inherit}
+.so2-perks-note{flex:1 1 100%;margin:2px 0 0;font-size:12.5px;line-height:1.45;color:#6B5E55}
+
+.so2-rate-compare{display:grid;grid-template-columns:1fr;gap:12px;margin-top:12px}.so2-rate-compare.has-perks{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}.so2-rate-card{border-radius:16px;padding:12px 14px;border:1.5px solid #E2DAD0;background:#fff;display:flex;flex-direction:column;gap:6px}.so2-rate-card.is-vip{border-color:#F0B48E;background:#FFF8F2}.so2-rate-kicker{font-size:11.5px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:#1D1916}.so2-rate-card.is-vip .so2-rate-kicker{color:#B8400F}.so2-rate-sub{font-size:12.5px;line-height:1.4;color:#6B5E55}.so2-rate-card .date-rate-status,.so2-rate-val{font-size:14px;line-height:1.45;color:#1D1916;margin:0}.so2-rate-val strong{font-size:16px}.so2-rate-card .so2-btn-perks{align-self:flex-start;margin-top:4px}
+.so2-rate-card .so2-btn-perks,.so2-rate-card .so2-rate-book{flex:0 0 auto;align-self:flex-start;margin-top:auto;min-height:42px;padding:10px 16px}
+
+/* Hotels with a WhataHotel! match: the VIP perks rate leads and is the filled button; the standard rate is the outlined one (Oliver, 9 Dec 2026). */
+.so2-actions.has-perks #detailPerksBtn{background:#E8501A!important;color:#fff!important;border:0!important;box-shadow:0 8px 18px rgba(232,80,26,.22)}
+.so2-actions.has-perks #detailPerksBtn:hover{background:#C2410C!important}
+.so2-actions.has-perks .so2-btn-price{background:#fff!important;color:#B8400F!important;border:1.5px solid #E8501A!important;box-shadow:none}
+.so2-actions.has-perks .so2-btn-price:hover{background:#FFF4EC!important}
+.so2-actions.has-perks .so2-perks-note{order:2}
+.so2-actions.has-perks .so2-btn-price{order:1}
+
+.so2-rate-more{margin:0}.so2-rate-more summary{cursor:pointer;font-size:13px;font-weight:700;color:#6B5E55;list-style:none;padding:2px 0}.so2-rate-more summary::-webkit-details-marker{display:none}.so2-rate-more summary::after{content:" \25BE"}.so2-rate-more[open] summary::after{content:" \25B4"}.so2-rate-card.is-vip .so2-rate-more summary{color:#B8400F}.so2-rate-more .so2-rate-sub{margin-top:4px}
+
+/* Oliver 10 Dec 2026: VIP perks rate leads; the standard rate sits in a drop-down unless VIP is the same or cheaper */
+.so2-rate-compare.is-vip-only{grid-template-columns:1fr}.so2-std-more{border-radius:16px;border:1.5px solid #E2DAD0;background:#fff}.so2-std-more>summary{cursor:pointer;list-style:none;padding:12px 14px;font-size:14px;font-weight:800;color:#1D1916}.so2-std-more>summary::-webkit-details-marker{display:none}.so2-std-more>summary::after{content:" \25BE";color:#6B5E55}.so2-std-more[open]>summary::after{content:" \25B4"}.so2-std-more>.so2-rate-card{border:0;border-top:1px solid #EFE7DD;border-radius:0 0 16px 16px}
+.so2-btn-price[data-quiet],.so2-btn-price.is-quiet{background:none!important;border:0!important;box-shadow:none!important;padding:6px 2px!important;min-height:0!important;font-size:13.5px;font-weight:700;color:#4A443C!important;text-decoration:underline;text-underline-offset:3px}
+
+/* the wall of scores (28 Dec 2026), the same colours and meaning as the app: ours orange, critics near-black, an award its owner's */
+.so-wall-sec{margin:26px 0 20px}
+/* the last row stretches to the edge; no_lone_tile() in build_stayodds_site.py keeps it from being one tile */
+.so-wall{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}
+.so-t{flex:1 1 calc(50% - 6px);min-width:0;box-sizing:border-box}
+.so-t{display:flex;flex-direction:column;justify-content:space-between;gap:16px;min-height:168px;padding:20px;border-radius:22px;text-decoration:none!important;color:#FFFFFF;transition:transform .16s ease-out}
+a.so-t:active{transform:scale(.97)}
+.so-t .so-tb{font-size:54px;line-height:1;font-weight:800;letter-spacing:-2.5px}.so-t .so-tb small{font-size:.42em;letter-spacing:0}
+.so-t .so-tb:empty{display:none}
+.so-t .so-tx b{display:block;font-size:18px;line-height:1.25;font-weight:700}.so-t .so-tx i{display:block;margin-top:3px;font-style:normal;font-size:15px;line-height:1.35;font-weight:500}
+.so-t.has-logo .so-tl{order:-1}.so-t .so-tl img{display:block;max-width:100%;height:auto;object-fit:contain;object-position:left}
+.so-t.has-logo .so-tx b{font-size:22px}
+.so-t.is-ours{position:relative;flex-basis:100%;background:#E8501A}.so-t.is-ours .so-tb{font-size:76px}.so-t.is-ours .so-tl{position:absolute;right:18px;top:18px}
+.so-t .so-mark{width:46px;height:46px;border-radius:11px;background:#FFFFFF}
+.so-t.is-critic{background:#15110F}
+.so-t.is-laliste{background:linear-gradient(to bottom right,#D3DBF9,#A4AFE4);color:#14110E}
+.so-t.is-forbes{background:linear-gradient(to bottom right,#6D5E97,#3A3449)}
+.so-t.is-fifty{background:linear-gradient(to bottom right,#45454F,#1B1B21)}
+.so-t.is-white{background:#FFFFFF;color:#14110E}
+.so-keys{display:flex;gap:8px;margin-top:14px}.so-medal svg{width:26px;height:26px;color:#C08A1E}
+.so-ourmark{display:inline-flex;align-items:center;gap:9px;font-size:20px!important;letter-spacing:-.4px!important;text-transform:none!important;color:#0F2B33!important}
+.so-ourmark img{border-radius:8px}.so-ourmark em{font-style:normal;color:#E8501A;margin-left:-9px}
+@media(min-width:900px){.so-t{flex-basis:calc(25% - 9px)}.so-t.is-ours{flex-basis:calc(50% - 6px)}.so-t.t3{flex-basis:calc(33.333% - 8px)}.so-t.t3.is-ours{flex-basis:calc(66.666% - 4px)}.so-t.t2{flex-basis:calc(50% - 6px)}}
+@media(min-width:600px) and (max-width:899px){.so-t.m3{flex-basis:calc(33.333% - 8px)}}
+.so-t.t1{flex-direction:row;align-items:center;justify-content:flex-start;gap:18px;min-height:0;padding:18px 22px}.so-t.t1 .so-tx{order:3}.so-t.t1 .so-tb,.so-t.t1 .so-tl{flex:none;max-width:45%}
+@media(max-width:599px){.so-t.p1{flex-direction:row;align-items:center;justify-content:flex-start;gap:16px;min-height:0;padding:16px 18px}.so-t.p1 .so-tx{order:3}.so-t.p1 .so-tb,.so-t.p1 .so-tl{flex:none;max-width:45%}}
+@media(max-width:420px){.so-t{padding:16px;min-height:150px}.so-t .so-tb{font-size:44px}.so-t.has-logo .so-tx b{font-size:18px}}

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="color-scheme" content="light only" />
+  <meta name="theme-color" content="#F7F0E3" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <!-- one light design: a clean photo of the plane, plain ink on cream (Oliver and Novi chose it, 30 Dec 2026) -->
+  <meta name="robots" content="noindex" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="apple-itunes-app" content="app-id=6839838086, app-clip-bundle-id=com.stayodds.app.Clip, app-clip-display=card" />
+  <link rel="icon" type="image/svg+xml" href="/assets/stayodds-favicon.svg?v=5" />
+  <title>Follow this flight · StayOdds</title>
+  <meta property="og:title" content="Follow this flight on StayOdds" />
+  <meta property="og:description" content="When it leaves, where it is now and when it lands." />
+  <meta property="og:image" content="https://stayodds.com/assets/flight/share.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <style>
+    /* one colour, one meaning, as in the app (lib/palette.ts): cream page, dark ink, teal for the journey, green for on time, orange for what you tap */
+    :root { --page: #F7F0E3; --box: #FFFFFF; --ink: #0F2B33; --soft: #4A443C; --line: #E4DAC8; --teal: #0B6E73; --orange: #E8501A; --tap: #C2410C; --green: #0F7A5C; --sky: #6FA3D0; }
+    * { box-sizing: border-box; }
+    html { background: var(--page); }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--page); color: var(--ink); -webkit-text-size-adjust: 100%; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; }
+    [hidden] { display: none !important; }
+    /* the photo's own sky runs on up behind the name, so nothing is ever written on the plane */
+    .sky { background: var(--sky); color: #fff; transition: background-color .5s; padding-top: env(safe-area-inset-top); } .sky.pale { color: var(--ink); }
+    header { display: flex; align-items: center; justify-content: space-between; min-height: 64px; max-width: 1184px; margin: 0 auto; padding: 0 20px; }
+    .brand { display: inline-flex; align-items: center; gap: 9px; font-weight: 900; letter-spacing: -.03em; font-size: 21px; text-decoration: none; min-height: 44px; }
+    .brand i { font-style: normal; color: #FF7A45; } .brand img { display: block; border-radius: 10px; }
+    .more { display: inline-flex; align-items: center; min-height: 44px; padding: 0 17px; border-radius: 999px; background: #fff; color: var(--tap); font-weight: 800; font-size: 16px; text-decoration: none; }
+    .photo { height: 56.25vw; max-height: 400px; background-size: cover; background-position: 50% 50%; opacity: 0; transition: opacity .35s; } .photo.on { opacity: 1; }
+    main { max-width: 600px; margin: 0 auto; padding: 22px 20px 44px; display: grid; gap: 24px; }
+    main > * { min-width: 0; }
+    .flight { display: flex; align-items: center; gap: 6px 12px; flex-wrap: wrap; font-weight: 800; font-size: 17px; }
+    .flight #day { font-weight: 600; color: var(--soft); }
+    .plate { display: inline-flex; } .plate img { display: block; height: 20px; width: auto; max-width: 140px; object-fit: contain; mix-blend-mode: multiply; }
+    h1 { font-size: clamp(34px, 9.6vw, 44px); line-height: 1; letter-spacing: -.035em; margin: 12px 0 0; font-weight: 900; overflow-wrap: anywhere; }
+    .parts { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 14px; } .parts a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; background: #fff; color: var(--tap); font-size: 16px; font-weight: 800; text-decoration: none; }
+    .state .line { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 38px; }
+    .label { font-size: 18px; font-weight: 600; color: var(--soft); }
+    .big { font-size: 34px; line-height: 1.08; font-weight: 900; letter-spacing: -.03em; max-width: 13em; }
+    .tiles { direction: ltr; text-align: start; font-size: clamp(74px, 21.5vw, 92px); line-height: .95; font-weight: 900; letter-spacing: -.05em; margin-top: 4px; white-space: nowrap; }
+    [dir=rtl] .tiles { text-align: right; }
+    .tiles small { font-size: .42em; letter-spacing: -.02em; margin: 0 .24em 0 .06em; }
+    .chip { flex: none; font-weight: 800; font-size: 16px; border-radius: 999px; padding: 9px 16px; background: #fff; color: var(--ink); }
+    .chip.ok { background: var(--green); color: #fff; } .chip.late { background: #FFA31A; color: #2B1A00; } .chip.bad { background: #C02323; color: #fff; }
+    .bar { position: relative; height: 6px; border-radius: 9px; background: #D5E3E0; margin: 13px 0 16px; }
+    .bar i { display: block; height: 100%; border-radius: 9px; background: var(--teal); min-width: 4px; }
+    .bar span { position: absolute; top: 50%; inset-inline-start: 0; width: 32px; height: 32px; margin: -16px 0 0; margin-inline-start: -16px; }
+    .bar svg { display: block; width: 32px; height: 32px; fill: var(--teal); stroke: var(--page); stroke-width: 1.8; paint-order: stroke; } [dir=rtl] .bar svg { transform: scaleX(-1); }
+    .fars { display: flex; justify-content: space-between; gap: 12px; font-size: 16px; font-weight: 700; color: var(--soft); margin-bottom: 18px; }
+    .ends { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; } .end { min-width: 0; } .end + .end { text-align: end; }
+    .place { font-weight: 800; font-size: 17px; line-height: 1.2; overflow-wrap: anywhere; }
+    .time { font-size: 38px; font-weight: 900; letter-spacing: -.035em; line-height: 1.1; margin-top: 3px; font-variant-numeric: tabular-nums; }
+    .was { color: var(--soft); font-size: 16px; font-weight: 700; }
+    .small { color: var(--soft); font-size: 16px; line-height: 1.4; margin-top: 3px; }
+    .figs { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 18px; margin-top: 24px; } .figs .old { grid-column: 1 / -1; }
+    .k { color: var(--soft); font-size: 16px; font-weight: 600; } .v { font-size: 27px; font-weight: 900; letter-spacing: -.03em; line-height: 1.15; } .s { color: var(--soft); font-size: 15px; line-height: 1.35; margin-top: 2px; }
+    .old { font-size: 16px; font-weight: 800; color: #5A2E05; background: #FFE3B8; border-radius: 14px; padding: 10px 14px; margin-bottom: 8px; }
+    .overnow { font-size: 26px; font-weight: 900; letter-spacing: -.03em; line-height: 1.15; margin-bottom: 13px; }
+    .maps { position: relative; height: 350px; direction: ltr; border-radius: 24px; overflow: hidden; background: #CFE3F2; }
+    .map { position: absolute; inset: 0; overflow: hidden; background: #0C3F69; transition: opacity .6s; } .map.off { opacity: 0; }
+    .globe { position: absolute !important; inset: 0; opacity: 0; transition: opacity .8s; font-family: inherit !important; }
+    .globe.on { opacity: 1; }
+    .globe.maplibregl-pseudo-fullscreen { position: fixed !important; inset: 0; z-index: 50; background: #CFE3F2; }
+    .maplibregl-pseudo-fullscreen .maplibregl-ctrl-top-right { top: env(safe-area-inset-top); } .maplibregl-pseudo-fullscreen .gbtn { bottom: max(18px, env(safe-area-inset-bottom)); }
+    .gport { display: flex; flex-direction: column; align-items: center; gap: 4px; pointer-events: none; }
+    .gport.here b { margin-bottom: 16px; } .gport.under.here b { margin: 16px 0 0; }
+    .gport.under { flex-direction: column-reverse; }
+    .gport b { background: #fff; color: var(--ink); font-size: 15px; font-weight: 900; border-radius: 9px; padding: 4px 10px; box-shadow: 0 2px 8px rgba(0,0,0,.3); white-space: nowrap; }
+    .gport i { width: 14px; height: 14px; border-radius: 50%; background: #fff; border: 3.5px solid var(--orange); }
+    .gplane { width: 46px; height: 46px; display: grid; place-items: center; pointer-events: none; }
+    .gplane > * { grid-area: 1 / 1; }
+    .gplane svg { width: 46px; height: 46px; fill: #fff; stroke: var(--ink); stroke-width: 1.8; paint-order: stroke; stroke-linejoin: round; overflow: visible; filter: drop-shadow(0 4px 5px rgba(0,0,0,.45)); }
+    .gplane span { width: 42px; height: 42px; border-radius: 50%; background: rgba(255,255,255,.45); opacity: 0; }
+    /* the words above the map say where it is: on the map itself only when it fills the screen */
+    .gover { display: none; color: #fff; font-size: 16px; font-weight: 900; white-space: nowrap; pointer-events: none; text-shadow: 0 0 4px #000, 0 0 4px #000, 0 1px 2px #000; } .maplibregl-pseudo-fullscreen .gover { display: block; }
+    .gplane.on span { animation: ping 2.4s ease-out infinite; }
+    @keyframes ping { from { transform: scale(.5); opacity: .8; } to { transform: scale(2); opacity: 0; } }
+    .gbtn { position: absolute; left: 12px; bottom: 12px; z-index: 3; min-height: 44px; border: 0; border-radius: 999px; padding: 0 17px; background: #fff; color: var(--tap); font-family: inherit; font-size: 16px; font-weight: 800; box-shadow: 0 2px 10px rgba(0,0,0,.25); cursor: pointer; }
+    .globe .maplibregl-ctrl-group button { width: 44px; height: 44px; } .globe .maplibregl-ctrl-group { border-radius: 14px; overflow: hidden; }
+    .globe .maplibregl-ctrl-attrib { color: #333; font-size: 12px; }
+    .globe .maplibregl-cooperative-gesture-screen { font-size: 17px; }
+    .map > * { position: absolute; }
+    .world { opacity: .5; }
+    .code { font-size: 14px; font-weight: 900; width: 44px; text-align: center; color: #fff; }
+    .ring { width: 12px; height: 12px; border-radius: 50%; background: #fff; border: 2.5px solid var(--orange); }
+    .plane { width: 32px; height: 32px; display: grid; place-items: center; } .plane svg { width: 30px; height: 30px; fill: #fff; stroke: var(--ink); stroke-width: 1.6; paint-order: stroke; }
+    .bare .gplane, .bare .plane, .bare .bar { visibility: hidden; }
+    .news { border-radius: 22px; background: #FFE3B8; color: #5A2E05; padding: 14px 18px; font-size: 16px; line-height: 1.4; } .news b { display: block; font-size: 18px; font-weight: 800; }
+    .stay { display: block; border-radius: 24px; overflow: hidden; background: var(--box); text-decoration: none; }
+    .stay img { display: block; width: 100%; aspect-ratio: 16 / 8.6; object-fit: cover; background: #DCE7E5; }
+    .stay > div { padding: 14px 18px 17px; } .stay .small { margin: 0; } .stay .n { font-weight: 800; font-size: 21px; line-height: 1.2; letter-spacing: -.01em; }
+    .acts { display: grid; gap: 12px; align-content: start; }
+    .btn, .sharef { display: grid; place-items: center; text-align: center; min-height: 58px; border: 0; border-radius: 18px; padding: 10px 16px; font-family: inherit; font-size: 18px; font-weight: 800; text-decoration: none; cursor: pointer; }
+    .btn { background: var(--orange); color: #fff; } .sharef { background: var(--box); color: var(--tap); }
+    .row { display: flex; justify-content: center; gap: 12px; margin-top: 4px; } .row img { display: block; height: 48px; width: auto; }
+    .free { margin: 0; font-size: 18px; line-height: 1.4; font-weight: 800; } .note { color: var(--soft); font-size: 16px; line-height: 1.45; margin: 0; }
+    .deep { border-top: 1.5px solid var(--line); }
+    .deep summary { list-style: none; display: flex; justify-content: space-between; align-items: center; min-height: 62px; font-size: 19px; font-weight: 800; cursor: pointer; } .deep summary::-webkit-details-marker { display: none; }
+    .deep summary::after { content: ""; width: 10px; height: 10px; margin-inline-end: 6px; border: solid var(--tap); border-width: 0 3px 3px 0; transform: translateY(-3px) rotate(45deg); transition: transform .2s; } .deep[open] summary::after { transform: translateY(3px) rotate(225deg); }
+    .cells { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 18px; } .cells .odd { grid-column: 1 / -1; } .cells .v { font-size: 23px; }
+    .facts > .fact { margin-top: 26px; } .facts .k b { color: var(--ink); } .facts > .fact > .k { display: flex; justify-content: space-between; gap: 12px; }
+    .climb { display: flex; align-items: flex-end; gap: 2px; height: 72px; margin: 8px 0 5px; direction: ltr; }
+    .climb i { flex: 1; min-width: 1px; border-radius: 3px 3px 0 0; background: #A9CBC8; } .climb i:last-child { background: var(--teal); }
+    .climb + .k { direction: ltr; }
+    .lands { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 5px 0 6px; font-size: 17px; font-weight: 800; }
+    .foot { display: grid; gap: 12px; padding: 24px 0 6px; }
+    .credit { color: var(--soft); font-size: 14px; margin: 0; }
+    a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+    @media (min-width: 760px) {
+      header { padding: 0 32px; min-height: 72px; }
+      .photo { height: 27vw; max-height: 520px; background-position: 50% var(--y, 47%); }
+      main { max-width: 1184px; padding: 32px 32px 56px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 48px; row-gap: 26px; grid-template-areas: "who state" "news news" "when where" "stay where" "stay acts" "more more"; align-items: start; }
+      .who { grid-area: who; } .state { grid-area: state; } .news { grid-area: news; } .when { grid-area: when; } .where { grid-area: where; } .stay { grid-area: stay; } .acts { grid-area: acts; } .deep { grid-area: more; }
+      h1 { font-size: clamp(36px, 3.9vw, 52px); } .tiles { font-size: clamp(76px, 8.6vw, 108px); }
+      .maps { height: 440px; }
+      .cells { grid-template-columns: repeat(4, 1fr); } .cells .odd { grid-column: auto; }
+    }
+    @media (min-width: 760px) and (max-width: 899px) { .cells { grid-template-columns: 1fr 1fr; } }
+    @media (prefers-reduced-motion: reduce) { .photo, .map, .globe, .sky, summary::after { transition: none; } .gplane.on span { animation: none; } }
+  </style>
+<script src="/assets/stayodds-utm.js?v=1" defer></script>
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/stayodds-key-icon-48.png?v=5" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/stayodds-key-icon-96.png?v=5" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/stayodds-key-icon-192.png?v=5" />
+<style id="so-app-pill-css">.nav-app-pill{display:inline-flex;align-items:center;gap:6px;background:#141210;color:#fff!important;border-radius:999px;padding:9px 15px;font-weight:800;font-size:14px;text-decoration:none!important;white-space:nowrap;margin-right:8px;box-shadow:0 4px 12px rgba(20,18,16,.18)}.nav-app-pill:hover{background:#E8501A}.nav-app-pill .so-apple-ic{display:inline-flex}.nav-app-pill .so-play-ic{display:none;height:15px;width:auto}.so-android .nav-app-pill .so-apple-ic{display:none}.so-android .nav-app-pill .so-play-ic{display:block}@media (max-width:640px){.nav-app-pill{padding:8px 11px;font-size:13px;margin-right:6px}.nav-app-pill .t-long{display:none}}@media (min-width:641px) and (max-width:1399px){.nav-app-pill .t-long{display:none}}@media (min-width:1400px),(max-width:640px){.nav-app-pill .t-short{display:none}}.so-foot-app{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:center;margin:14px auto 0;font-weight:700}.so-foot-app a{color:inherit}</style></head>
+<body>
+  <div class="sky" id="sky">
+    <header><a class="brand" href="/"><img src="/assets/stayodds-logo.png?v=5" alt="" width="36" height="36" /><b translate="no" dir="ltr">StayOdds<i>.</i></b></a><a class="more" href="/flight-tracker/" data-t>Track a flight</a></header>
+    <div class="photo" id="photo" role="img"></div>
+  </div>
+  <main>
+    <section class="who">
+      <div class="flight"><span class="plate" id="plate" hidden><img id="logo" alt="" /></span><span id="num"></span><span id="day"></span></div>
+      <h1 id="title" data-t>Follow this flight</h1>
+      <div class="parts" id="parts" hidden></div>
+      <p class="note" id="bad" hidden data-t>This link is missing part of the flight. Ask for it to be sent again.</p>
+    </section>
+    <section class="state" id="state" hidden>
+      <div class="line"><div class="label" id="label"></div><div class="chip" id="chip"></div></div>
+      <div class="tiles" id="tiles" role="timer"></div>
+    </section>
+    <div class="news" id="news" hidden></div>
+    <section class="when" id="when" hidden>
+      <div id="far" hidden><div class="bar" id="bar"><i></i><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12c0-.8-.7-1.5-1.5-1.5H14L8.5 2h-2l2.8 8.5H4.6L2.8 8H1.4l1 4-1 4h1.4l1.800-2.500h4.700L6.500 22h2l5.500-8.500h6.500c.8 0 1.500-.7 1.500-1.500z"/></svg></span></div><div class="fars"><span id="far0"></span><span id="far1"></span></div></div>
+      <div class="ends">
+        <div class="end"><div class="place" id="p0"></div><div class="time" id="t0"></div><div class="was" id="w0" hidden></div><div class="small" id="s0"></div></div>
+        <div class="end"><div class="place" id="p1"></div><div class="time" id="t1"></div><div class="was" id="w1" hidden></div><div class="small" id="s1"></div></div>
+      </div>
+      <div class="figs" id="figs" hidden></div>
+    </section>
+    <section class="where" id="where" hidden>
+      <div class="overnow" id="overnow" hidden></div>
+      <div class="maps"><div class="map off" id="map" aria-hidden="true"></div><div class="globe" id="globe"></div></div>
+    </section>
+    <a class="stay" id="stay" hidden><img id="hp" alt="" /><div><div class="small" data-t>Staying at</div><div class="n" id="hn" translate="no"></div></div></a>
+    <section class="acts" id="acts" hidden>
+      <p class="free" id="free" hidden data-t>This website only uses free flight searches. The app can look up the times and gate for this flight.</p>
+      <a class="btn" id="open" href="#" data-t>Follow it in the StayOdds app</a>
+      <button class="sharef" id="share" type="button" data-t>Share this flight</button>
+      <div class="row">
+        <a href="https://apps.apple.com/app/id6839838086" target="_blank" rel="noopener"><img src="/assets/app-page/store/badge-app-store.webp" alt="App Store" width="144" height="48" /></a>
+        <a href="https://play.google.com/store/apps/details?id=com.stayodds.app" target="_blank" rel="noopener"><img src="/assets/app-page/store/badge-google-play.webp" alt="Google Play" width="161" height="48" /></a>
+      </div>
+    </section>
+    <details class="deep" id="deep" hidden>
+      <summary data-t>More details</summary>
+      <div class="facts" id="facts" hidden></div>
+      <div class="foot">
+        <p class="note" id="about"></p>
+        <p class="note" id="how" data-t hidden>The plane's place is worked out from its times.</p>
+        <p class="note" id="from" hidden></p>
+        <p class="note" id="why" data-t>In the app it joins your Family flights and your Home Screen widget.</p>
+        <p class="note" id="others" hidden><span data-t>See this flight on</span> <a id="fr24" target="_blank" rel="noopener" translate="no">Flightradar24</a> <a id="fa" target="_blank" rel="noopener" translate="no" style="margin-inline-start:10px">FlightAware</a></p>
+        <p class="credit" id="credit" translate="no" hidden></p>
+      </div>
+    </details>
+  </main>
+  <script src="/assets/flight/core.js?v=4"></script>
+  <script src="/assets/flight/page.js?v=22"></script>
+<script id="so-new-tab">(function(){var H=location.hostname;function ext(a){try{var u=new URL(a.href,location.href);return(u.protocol==="http:"||u.protocol==="https:")&&u.hostname!==H&&u.hostname!=="www."+H&&"www."+u.hostname!==H}catch(e){return false}}function mark(a){if(a.hasAttribute("download")||a.getAttribute("target"))return;if(ext(a)){a.target="_blank";var r=(a.getAttribute("rel")||"");if(!/noopener/.test(r))a.setAttribute("rel",(r+" noopener").trim())}}document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href]"):null;if(a&&a.getAttribute("target")!=="_blank"&&!a.hasAttribute("download")&&ext(a)){a.target="_blank";var r=(a.getAttribute("rel")||"");if(!/noopener/.test(r))a.setAttribute("rel",(r+" noopener").trim())}},true);document.addEventListener("DOMContentLoaded",function(){document.querySelectorAll("a[href]").forEach(mark)})})();</script>
+<footer class="so-foot-min" style="padding:22px 16px 30px;border-top:1px solid #E6D6C5;font-size:14px"><nav class="so-foot-app" aria-label="StayOdds"><a href="/flight-tracker/" data-t>Track a flight</a><a href="/app/" data-t>Get the app</a><a href="/guide/" data-t>User guide</a><a href="/press/" data-t>Press kit</a><a href="/top-10/" data-t>Top 10 hotels</a></nav></footer></body>
+</html>

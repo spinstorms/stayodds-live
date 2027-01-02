@@ -1,0 +1,42 @@
+[
+ {
+  "file": "laliste.webp",
+  "owner": "La Liste",
+  "source": "https://www.laliste.com/logo.svg"
+ },
+ {
+  "file": "forbes.webp",
+  "owner": "Forbes Travel Guide",
+  "source": "https://secure.s.forbestravelguide.com/images/ftg-logo-white.svg"
+ },
+ {
+  "file": "forbes-stars.webp",
+  "owner": "Forbes Travel Guide",
+  "source": "https://secure.s.forbestravelguide.com/images/5-star-white.svg"
+ },
+ {
+  "file": "michelin.webp",
+  "owner": "MICHELIN Guide",
+  "source": "https://guide.michelin.com/assets/images/michelin-guide-logo_8519-795bcb9b190ed0881789313787242675.svg"
+ },
+ {
+  "file": "michelin-key.webp",
+  "owner": "MICHELIN Guide",
+  "source": "https://guide.michelin.com/assets/images/icons/key_8519.svg"
+ },
+ {
+  "file": "fifty-best.webp",
+  "owner": "The World's 50 Best",
+  "source": "https://www.theworlds50best.com/filestore/svg/the-50-logo-white.svg"
+ },
+ {
+  "file": "travel-leisure.webp",
+  "owner": "Travel + Leisure",
+  "source": "https://commons.wikimedia.org/wiki/File:Travel_%2B_Leisure.svg"
+ },
+ {
+  "file": "michelin-star.webp",
+  "owner": "MICHELIN Guide",
+  "source": "https://guide.michelin.com/assets/images/icons/michelin-star_8519-e01f8a46cd78113499b826a74e01e7ac.svg"
+ }
+]

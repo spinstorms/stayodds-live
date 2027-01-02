@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="color-scheme" content="light only" />
+  <meta name="theme-color" content="#F7F0E3" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Safari 27.3: keep the light design; Adaptive Dark Mode would recolour photos and brand colours -->
+  <meta name="robots" content="noindex" />
+  <link rel="icon" type="image/svg+xml" href="/assets/stayodds-favicon.svg?v=5" />
+  <title>A trip shared with you · StayOdds</title>
+  <meta property="og:title" content="Plan this trip with me on StayOdds" />
+  <meta property="og:description" content="Open the trip, see every hotel's StayOdds score, and add your own picks." />
+  <style>
+    :root { --orange: #E8501A; --ink: #1F1A16; --sub: #6B6158; --sand: #FBF7F2; --card: #FFFFFF; --line: #E6D6C5; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--sand); color: var(--ink); }
+    main { max-width: 560px; margin: 0 auto; padding: 28px 18px 48px; }
+    .brand { font-weight: 900; letter-spacing: -0.02em; font-size: 22px; }
+    .brand span { color: var(--orange); }
+    h1 { font-size: 28px; margin: 22px 0 6px; line-height: 1.15; }
+    p { color: var(--sub); line-height: 1.5; margin: 6px 0; }
+    .score { display: inline-block; background: var(--orange); color: #fff; font-weight: 900; border-radius: 12px; padding: 4px 10px; font-size: 18px; }
+    .list { margin: 18px 0; display: grid; gap: 10px; }
+    .hotel { display: flex; gap: 12px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 10px; text-decoration: none; color: inherit; }
+    .hotel img { flex: none; width: 64px; height: 64px; object-fit: cover; border-radius: 12px; background: #F3E3D6; }
+    .hotel .n { font-weight: 800; }
+    .hotel .w { color: var(--sub); font-size: 13px; margin-top: 2px; }
+    .hotel .s { margin-left: auto; font-weight: 900; color: var(--orange); font-size: 20px; }
+    .open { display: block; text-align: center; background: var(--orange); color: #fff; font-weight: 800; text-decoration: none; border-radius: 16px; padding: 15px; font-size: 17px; margin-top: 14px; }
+    .stores { display: flex; gap: 10px; margin-top: 12px; }
+    .stores a { flex: 1; text-align: center; border: 1.5px solid var(--ink); color: var(--ink); border-radius: 14px; padding: 11px; font-weight: 700; text-decoration: none; font-size: 14px; }
+    .muted { font-size: 13px; }
+  </style>
+  <link rel="stylesheet" href="/assets/stayodds-tiles.css?v=3" />
+  <script src="/assets/stayodds-i18n.js?v=4921cbd8d6" defer></script>
+<meta name="apple-itunes-app" content="app-id=6839838086" />
+<script src="/assets/stayodds-utm.js?v=1" defer></script>
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/stayodds-key-icon-48.png?v=5" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/stayodds-key-icon-96.png?v=5" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/stayodds-key-icon-192.png?v=5" />
+<style id="so-app-pill-css">.nav-app-pill{display:inline-flex;align-items:center;gap:6px;background:#141210;color:#fff!important;border-radius:999px;padding:9px 15px;font-weight:800;font-size:14px;text-decoration:none!important;white-space:nowrap;margin-right:8px;box-shadow:0 4px 12px rgba(20,18,16,.18)}.nav-app-pill:hover{background:#E8501A}.nav-app-pill .so-apple-ic{display:inline-flex}.nav-app-pill .so-play-ic{display:none;height:15px;width:auto}.so-android .nav-app-pill .so-apple-ic{display:none}.so-android .nav-app-pill .so-play-ic{display:block}@media (max-width:640px){.nav-app-pill{padding:8px 11px;font-size:13px;margin-right:6px}.nav-app-pill .t-long{display:none}}@media (min-width:641px) and (max-width:1399px){.nav-app-pill .t-long{display:none}}@media (min-width:1400px),(max-width:640px){.nav-app-pill .t-short{display:none}}.so-foot-app{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:center;margin:14px auto 0;font-weight:700}.so-foot-app a{color:inherit}</style></head>
+<body class="pg-solo pg-small">
+<style id="so-appbar-css">.so-appbar{display:flex;align-items:center;gap:10px;justify-content:center;flex-wrap:wrap;background:#FFEFE4;border-bottom:1px solid #F2D7C3;color:#1B1A17;padding:8px 44px 8px 16px;position:relative;font:600 15px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;z-index:60}.so-appbar{box-sizing:border-box;max-width:100vw}.so-appbar[hidden]{display:none}.so-appbar .so-appbar-t{margin-right:4px}.so-appbar .so-appbar-t b{font-weight:800}.so-appbar .so-appbar-t span{color:#4A443C;font-weight:600}.so-appbar a.so-appbar-more{display:inline;line-height:inherit;color:#C2410C;font-weight:800;text-decoration:underline;text-underline-offset:3px;white-space:nowrap;margin-left:6px}.so-appbar a.so-appbar-more:hover{color:#1B1A17}.so-appbar a{display:block;line-height:0;border-radius:7px}.so-appbar img{display:block;height:40px;width:auto}.so-appbar button{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:32px;height:32px;border:0;border-radius:999px;background:transparent;color:#1B1A17;opacity:.75;font-size:22px;line-height:1;cursor:pointer}.so-appbar button:hover{opacity:1}@media (max-width:640px){.so-appbar{justify-content:space-between;flex-wrap:nowrap;font-size:14px;padding-left:12px}.so-appbar .so-appbar-t span{display:none}.so-appbar .so-appbar-t{display:flex;flex-direction:column;gap:2px}.so-appbar a.so-appbar-more{margin-left:0;font-size:13px}}@media (max-width:640px){.so-appbar{gap:8px!important;padding-right:38px}.so-appbar .so-appbar-t{min-width:0}.so-appbar img{height:34px}}</style><div class="so-appbar" id="soAppBar" role="region" aria-label="Get the StayOdds app" hidden><span class="so-appbar-t"><b>StayOdds is better in the app.</b> <span>Free on iPhone, iPad and Android.</span> <a class="so-appbar-more" href="/guide/">See what it can do</a></span><a class="so-ab-ios" href="https://apps.apple.com/app/id6839838086" target="_blank" rel="noopener"><img src="/assets/app-page/store/badge-app-store.webp?v=1" width="479" height="160" alt="Download on the App Store" /></a><a class="so-ab-android" href="https://play.google.com/store/apps/details?id=com.stayodds.app" target="_blank" rel="noopener"><img src="/assets/app-page/store/badge-google-play.webp?v=1" width="538" height="160" alt="Get it on Google Play" /></a><button type="button" aria-label="Close">&times;</button></div><script>(function(){var b=document.getElementById("soAppBar");if(!b)return;var u=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1),and=/Android/i.test(u),safari=ios&&!/CriOS|FxiOS|EdgiOS|OPiOS|GSA\//.test(u),closed=false;try{closed=sessionStorage.getItem("soAppBarClosed")==="1"}catch(e){}if(closed||safari||/[?&]embed=1/.test(location.search))return;if(/^\/guide\//.test(location.pathname)){var m=b.querySelector(".so-appbar-more");if(m)m.remove()}if(ios)b.querySelector(".so-ab-android").remove();if(and)b.querySelector(".so-ab-ios").remove();b.hidden=false;b.querySelector("button").addEventListener("click",function(){b.remove();try{sessionStorage.setItem("soAppBarClosed","1")}catch(e){}});})();</script>
+  <main>
+    <header class="pg-top"><a class="pg-brand" href="/"><img src="/assets/stayodds-logo.png?v=5" alt="" width="40" height="40" /><span translate="no">StayOdds<i>.</i></span></a></header>
+    <div class="pt pg-hero"><img class="pt-ph" src="/assets/pages/join.webp" alt="Four Seasons Bora Bora, French Polynesia" fetchpriority="high" decoding="async" onerror="this.remove()"><div class="pt-in"><h1 class="pt-t" id="title">A trip shared with you</h1><p class="pg-s" id="intro">Loading the trip…</p></div></div>
+    
+    <div class="list" id="list"></div>
+    <a class="open" id="open" href="#">Open in the StayOdds app</a>
+    <div class="stores">
+      <a href="https://apps.apple.com/app/id6839838086" target="_blank" rel="noopener">App Store</a>
+      <a href="https://play.google.com/store/apps/details?id=com.stayodds.app" target="_blank" rel="noopener">Google Play</a>
+    </div>
+    <p class="muted">In the app you can add hotels, flights and transfers to this trip, and everyone with the link sees the changes.</p>
+  </main>
+  <script>
+    (function () {
+      var SUPABASE = 'https://yfupehkygkkccybefuam.supabase.co';
+      var KEY = 'sb_publishable_uOxstpHWaiYEhRUnmKY4hg_o_30iq0U';
+      var q = new URLSearchParams(location.search);
+      var c = q.get('c'), k = q.get('k'), n = q.get('n');
+      var open = document.getElementById('open');
+      // A trip planned on the website ("Open in the app"): the trip is inside the link, nothing to fetch
+      var tk = q.get('t');
+      if (tk) {
+        open.href = 'stayodds://import-trip?t=' + encodeURIComponent(tk);
+        try {
+          var b = tk.replace(/-/g, '+').replace(/_/g, '/'); b += '==='.slice((b.length + 3) % 4);
+          var bin = atob(b), pct = '';
+          for (var i = 0; i < bin.length; i++) pct += '%' + ('0' + bin.charCodeAt(i).toString(16)).slice(-2);
+          var p = JSON.parse(decodeURIComponent(pct)), hs = (p && p.h) || [];
+          document.getElementById('title').textContent = p.n || 'Your trip';
+          document.getElementById('intro').textContent = hs.length + ' hotel' + (hs.length === 1 ? '' : 's') + (p.s ? ' · from ' + p.s : '') + '. Tap below to add it to the StayOdds app on this phone.';
+        } catch (e) { document.getElementById('intro').textContent = 'Tap below to add this trip to the StayOdds app on this phone.'; }
+        var mut = document.querySelector('p.muted'); if (mut) mut.textContent = 'The trip keeps its hotels, nights, dates and flights. Opening the link again later updates the same trip.';
+        return;
+      }
+      if (c && k) open.href = 'stayodds://join?c=' + encodeURIComponent(c) + '&k=' + encodeURIComponent(k) + (n ? '&n=' + encodeURIComponent(n) : '');
+      if (n) document.getElementById('title').textContent = n;
+      function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (ch) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]; }); }
+      if (!c || !k) { document.getElementById('intro').textContent = 'This link is missing part of the trip code. Ask for it to be sent again.'; return; }
+      var headers = { apikey: KEY, Authorization: 'Bearer ' + KEY, 'Content-Type': 'application/json' };
+      Promise.all([
+        fetch(SUPABASE + '/rest/v1/rpc/space_get', { method: 'POST', headers: headers, body: JSON.stringify({ p_code: c, p_key: k }) }).then(function (r) { return r.ok ? r.json() : null; }),
+        fetch('/data/share-facts.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
+      ]).then(function (res) {
+        var space = res[0], facts = res[1] || {};
+        if (facts.hotels && typeof facts.hotels === 'object') facts = facts.hotels;
+        var trip = space && space.data && space.data.trip;
+        if (!trip) { document.getElementById('intro').textContent = "We couldn't find this trip. It may have been unshared."; return; }
+        document.getElementById('title').textContent = trip.name || 'Shared trip';
+        var ids = trip.hotelIds || [];
+        var scores = [];
+        var html = ids.map(function (id) {
+          var f = facts[id] || {};
+          if (typeof f.s === 'number') scores.push(f.s);
+          var img = f.p ? '/' + f.p : '';
+          return '<a class="hotel" href="/stayodds/' + encodeURIComponent(id) + '/">' +
+            (img ? '<img src="' + esc(img) + '" alt="">' : '<img alt="">') +
+            '<div><div class="n">' + esc(f.n || id) + '</div><div class="w">' + esc(f.w || '') + '</div></div>' +
+            '<div class="s">' + (typeof f.s === 'number' ? f.s + '%' : '') + '</div></a>';
+        }).join('');
+        document.getElementById('list').innerHTML = html;
+        var avg = scores.length ? Math.round(scores.reduce(function (a, b) { return a + b; }, 0) / scores.length) : null;
+        document.getElementById('intro').innerHTML = ids.length + ' hotel' + (ids.length === 1 ? '' : 's') +
+          (avg != null ? ' · average StayOdds score <span class="score">' + avg + '%</span>' : '');
+      }).catch(function () {
+        document.getElementById('intro').textContent = "We couldn't load the trip just now. Try again in a moment.";
+      });
+    })();
+  </script>
+<script id="so-new-tab">(function(){var H=location.hostname;function ext(a){try{var u=new URL(a.href,location.href);return(u.protocol==="http:"||u.protocol==="https:")&&u.hostname!==H&&u.hostname!=="www."+H&&"www."+u.hostname!==H}catch(e){return false}}function mark(a){if(a.hasAttribute("download")||a.getAttribute("target"))return;if(ext(a)){a.target="_blank";var r=(a.getAttribute("rel")||"");if(!/noopener/.test(r))a.setAttribute("rel",(r+" noopener").trim())}}document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href]"):null;if(a&&a.getAttribute("target")!=="_blank"&&!a.hasAttribute("download")&&ext(a)){a.target="_blank";var r=(a.getAttribute("rel")||"");if(!/noopener/.test(r))a.setAttribute("rel",(r+" noopener").trim())}},true);document.addEventListener("DOMContentLoaded",function(){document.querySelectorAll("a[href]").forEach(mark)})})();</script>
+<footer class="so-foot-min" style="padding:22px 16px 30px;border-top:1px solid #E6D6C5;font-size:14px"><nav class="so-foot-app" aria-label="StayOdds"><a href="/flight-tracker/" data-t>Track a flight</a><a href="/app/" data-t>Get the app</a><a href="/guide/" data-t>User guide</a><a href="/press/" data-t>Press kit</a><a href="/top-10/" data-t>Top 10 hotels</a></nav></footer></body>
+</html>
